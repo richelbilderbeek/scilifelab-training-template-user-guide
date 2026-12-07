@@ -334,7 +334,7 @@ release for it.
    ![](images/fair-11-createrelease.png){fig-alt="The sidebar of a GitHub repository, with the link Create a new release under Releases."}
 
 2. Click **Choose a tag**, and choose the latest release tag of your
-   training instance, for example `v2706.1`. Zenodo archives the
+   training instance, for example `v2027.06.1`. Zenodo archives the
    repository as it is at this release tag, and shows the tag as the
    version of your training.
 
@@ -343,8 +343,8 @@ release for it.
    Choose the release tag you last published the training instance
    with, so Zenodo archives the materials exactly as they are on its
    website. For example, if you published the training instance of
-   June 2027 as `v2706.1`, and then corrected a typo with `v2706.2`,
-   choose `v2706.2`.
+   June 2027 as `v2027.06.1`, and then corrected a typo with `v2027.06.2`,
+   choose `v2027.06.2`.
 
    Don't type a new tag here: GitHub would then create it from the
    latest version of **main**, which may already contain changes for
@@ -452,7 +452,7 @@ the DOI.
 4. Commit and push your changes. The landing page shows the DOI as
    soon as it has been published again.
 5. To show the DOI on the website of your training instance too,
-   publish it again with the next release tag, for example `v2706.2`
+   publish it again with the next release tag, for example `v2027.06.2`
    (see [Publish a training instance](training-instances.qmd#publish)).
    You don't need to make a new release on GitHub for this.
 
@@ -481,7 +481,7 @@ Your training then has two kinds of DOI:
 
 For example, Introduction to R is given in June and again in November:
 
-| In `data/course.yml`, under `reuse` | June: release `v2706.1` | November: release `v2711.1` |
+| In `data/course.yml`, under `reuse` | June: release `v2027.06.1` | November: release `v2027.11.1` |
 |---|---|---|
 | `doi`: the DOI of all versions | `10.5281/zenodo.1111111` | `10.5281/zenodo.1111111`, the same |
 | `version_doi`: the DOI of this version | `10.5281/zenodo.2222222` | First empty, then `10.5281/zenodo.3333333` |
@@ -538,11 +538,11 @@ connected to your repository, so you can skip the first two steps of
 [Publish on Zenodo](#publish-on-zenodo).
 
 1. Publish the new training instance with its release tag, for example
-   `v2711.1`, as described in
+   `v2027.11.1`, as described in
    [Publish a training instance](training-instances.qmd#publish).
 2. Create a release on GitHub, as described in step 3 of
    [Publish on Zenodo](#publish-on-zenodo). Choose the release tag of
-   your new training instance, for example `v2711.1`.
+   your new training instance, for example `v2027.11.1`.
 3. Check the release on Zenodo, as described in step 4. Zenodo adds
    it as a new version of your training, at the top of the list in the
    **Versions** box.

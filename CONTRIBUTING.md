@@ -57,13 +57,13 @@ or Quarto. Please keep to these conventions.
 - **Folders by their full path**, for example `data/course.yml` for the
   training instance or `landing/data/course.yml` for the landing page,
   so it is always clear which part a step happens in. Release tags in
-  code, for example `v2706.1`.
+  code, for example `v2027.06.1`.
 
 ### Examples
 
 The User Guide uses one example training throughout: **Introduction to R**,
-with the training instances **2706** (June 2027, release tag `v2706.1`)
-and **2711** (November 2027, release tag `v2711.1`). Use these in new examples, so the
+with the training instances **2706** (June 2027, release tag `v2027.06.1`)
+and **2711** (November 2027, release tag `v2027.11.1`). Use these in new examples, so the
 screenshots and text match.
 
 ### Structure of a chapter

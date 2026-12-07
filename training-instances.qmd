@@ -88,7 +88,7 @@ as a **version** of your materials:
 - **Start a new training instance when you update the materials
   substantially**, for example a new module or a revised structure.
   Small fixes, such as typos, go into the current training instance:
-  publish it again with the next release tag, for example `v2705.2`.
+  publish it again with the next release tag, for example `v2027.05.2`.
 - **Earlier versions stay available.** Only the latest version is
   online, but participants who started with an earlier version can
   still find the materials they began with, as its release tag on
@@ -143,8 +143,8 @@ given, written as YYMM. For example:
 
 | Training instance | Name | Its first release tag |
 |---|---|---|
-| May 2027 | `2705` | `v2705.1` |
-| November 2027 | `2711` | `v2711.1` |
+| May 2027 | `2705` | `v2027.05.1` |
+| November 2027 | `2711` | `v2027.11.1` |
 
 : {tbl-colwidths="[34,26,40]"}
 
@@ -196,7 +196,7 @@ instance is ready to be seen, for example when you open registration,
 and publish it with a **release tag**.
 
 You can publish the same training instance as often as you like: each
-time with the next number, for example `v2706.1`, then `v2706.2`. Each
+time with the next number, for example `v2027.06.1`, then `v2027.06.2`. Each
 time, its website is replaced by the version at the new tag.
 
 Publishing a training instance also removes the website of any other
@@ -219,7 +219,7 @@ To publish your training instance:
    `CITATION.cff`. This way, your release tag includes them.
 3. Press **Cmd+Shift+P** (macOS) or **Ctrl+Shift+P** (Windows and
    Linux), type `Git: Create Tag`, and press **Enter**.
-4. Type the release tag, for example `v2706.1`, and press **Enter**.
+4. Type the release tag, for example `v2027.06.1`, and press **Enter**.
    VS Code then asks for a message: type a short description, such as
    `June 2027`, or leave it empty, and press **Enter**.
 5. Press **Cmd+Shift+P** or **Ctrl+Shift+P** again, type
@@ -237,8 +237,8 @@ Your training instance is now online, at
 
 ```bash
 git pull
-git tag v2706.1
-git push origin v2706.1
+git tag v2027.06.1
+git push origin v2027.06.1
 ```
 :::
 
@@ -247,7 +247,7 @@ git push origin v2706.1
 
 Click the run to see the error message. Most often, the year and month
 in the release tag don't match `instance` in `data/website.yml`, for
-example the tag `v2607.1` for the training instance `"2706"`. A tag for
+example the tag `v2027.07.1` for the training instance `"2706"`. A tag for
 an earlier training instance is refused too, because only the current
 one is published. Delete the tag, and make a new one with the right
 name:
@@ -344,7 +344,7 @@ the next release tag is for the new training instance.
 
 3. Commit and push your changes.
 4. When the new training instance is ready, publish it with its first
-   release tag, for example `v2711.1`, as described in
+   release tag, for example `v2027.11.1`, as described in
    [Publish a training instance](#publish). Its website replaces the
    website of the previous training instance.
 5. Open `landing/data/instances.yml`.
@@ -357,7 +357,7 @@ the next release tag is for the new training instance.
      `show_in_hero: true` to `show_in_hero: false`;
    - change `instance_url` to its latest release tag on GitHub, for
      example
-     `"https://github.com/ORGANISATION/REPOSITORY-NAME/tree/v2706.2"`:
+     `"https://github.com/ORGANISATION/REPOSITORY-NAME/tree/v2027.06.2"`:
      its website is no longer online. You find the address on GitHub:
      click **Tags**, click the tag, and copy the address from your
      browser.
@@ -384,8 +384,8 @@ they were.
 | To... | Where | What to do |
 |---|---|---|
 | Set the year and month of a training instance | `data/website.yml` | Set `instance`, for example `"2706"` |
-| Publish a training instance | VS Code, Command Palette (**Cmd/Ctrl+Shift+P**) | Sync changes, then **Git: Create Tag** with a tag such as `v2706.1`, then **Git: Push Tags** |
-| Publish it again after a change | VS Code, Command Palette | Create and push the next tag, for example `v2706.2` |
+| Publish a training instance | VS Code, Command Palette (**Cmd/Ctrl+Shift+P**) | Sync changes, then **Git: Create Tag** with a tag such as `v2027.06.1`, then **Git: Push Tags** |
+| Publish it again after a change | VS Code, Command Palette | Create and push the next tag, for example `v2027.06.2` |
 | Add your first instance to the landing page | `landing/data/instances.yml` | Change the `"0000"` entry to your training instance, and delete the example instances |
 | Prepare the next training instance | `data/website.yml`, `data/course.yml` | Change `instance`, and empty `version_doi` and `release_date` |
 | Add another instance to the landing page | `landing/data/instances.yml` | Copy the entry of the current training instance to the top, and change `slug`, `label`, `instance_url` and `sort_key` |

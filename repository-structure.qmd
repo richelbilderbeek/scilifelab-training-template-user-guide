@@ -69,20 +69,22 @@ landing page (see
 
 ### Tag names {.unnumbered}
 
-A release tag is named **v**, followed by the year and month of the
-training instance written as YYMM, a dot, and a number that goes up
-each time you publish that training instance. For example:
+A release tag is named **v**, followed by the year of the training
+instance (four digits), a dot, the month (two digits), a dot, and a
+number that goes up each time you publish that training instance. For
+example:
 
 | Release tag | What it is |
 |---|---|
-| `v2705.1` | The training instance of May 2027, published for the first time |
-| `v2705.2` | The same training instance, published again after a correction. Its website replaces the one of `v2705.1` |
-| `v2711.1` | The training instance of November 2027, published for the first time. Its website replaces the one of May 2027 |
+| `v2027.05.1` | The training instance of May 2027, published for the first time |
+| `v2027.05.2` | The same training instance, published again after a correction. Its website replaces the one of `v2027.05.1` |
+| `v2027.11.1` | The training instance of November 2027, published for the first time. Its website replaces the one of May 2027 |
 
 : {tbl-colwidths="[25,75]"}
 
-The year and month (`2705`) must be the same as the year and month you
-set for the training instance in `data/website.yml`: see
+The year and month (`2027.05`) must be the same as the year and month
+you set for the training instance in `data/website.yml`, where they are
+written shorter, as `"2705"`: see
 [Training instances](training-instances.qmd#choose-a-name). For
 self-paced training and training in cohorts, the year and month may mean
 something slightly different: see the same section.
@@ -102,9 +104,9 @@ Your repository
 │                      you're preparing.
 │
 ├── tags
-│   ├── v2605.1        The training of May 2026.
-│   ├── v2705.1        The training of May 2027, first published.
-│   └── v2705.2        The training of May 2027, with a correction.
+│   ├── v2026.05.1        The training of May 2026.
+│   ├── v2027.05.1        The training of May 2027, first published.
+│   └── v2027.05.2        The training of May 2027, with a correction.
 │                      This is the version that is online now, until
 │                      November 2027 is published.
 │
@@ -117,8 +119,8 @@ In this repository, you would work on these parts:
 | I want to... | I work on... |
 |---|---|
 | Change the landing page | The `landing` folder |
-| Prepare the November 2027 training | The main folder, and publish it with the tag `v2711.1` when it is ready |
-| Look up the materials of May 2026 | The release tag `v2605.1` on GitHub, under **Tags** |
+| Prepare the November 2027 training | The main folder, and publish it with the tag `v2027.11.1` when it is ready |
+| Look up the materials of May 2026 | The release tag `v2026.05.1` on GitHub, under **Tags** |
 
 ## Three kinds of files
 
