@@ -30,10 +30,10 @@ teach your training, for everyone who teaches or reuses it.
 [Where]{.bys-label}
 
 ::: {}
-On the branch of your training instance, for example **release-2706**.
-Your materials go in the `content` folder, and the notes for other
-instructors in the `instructors` folder. Not on that branch yet? See
-[Switch branch](training-instances.qmd#switch-branch).
+In the main folder of your repository, which holds your training
+instance. Your materials go in the `content` folder, and the notes for
+other instructors in the `instructors` folder. Preview the training
+instance with `python scripts/preview.py`.
 :::
 :::
 
@@ -63,14 +63,14 @@ materials.
 
 Before you write your training materials, you first have to decide how
 to organise them. Most of your training materials are in the `content`
-folder of your training instance branch: the content pages of your
+folder of your training instance: the content pages of your
 website are built from there. In this section, you will learn how the
 `content` folder is organised, how to divide your materials into
 sections, how to add and remove sections, and how to make them appear on
 your training instance website.
 
 ### Where your training material lives {.unnumbered}
-You write your training materials in the `content` folder of your training instance branch. The content folder contains:
+You write your training materials in the `content` folder of your training instance. The content folder contains:
 
 - `index.qmd`: the **Content introduction page**, which introduces your materials
   and gives an overview of the sections. This file must keep
@@ -290,7 +290,7 @@ your own pages.
 **Tips for adding images, PDFs and other files**
 
 To use images, PDFs, slides or data files on your pages, first put the
-files in the **`docs` folder** of your training instance branch:
+files in the **`docs` folder** of your training instance:
 
 ![](images/ipcontent-14-docsfolder.png){width=40% fig-alt="Screenshot: the docs folder in the VS Code Explorer, with images, a PDF and a data file used on the content pages."}
 

@@ -2,7 +2,7 @@
 title: "Instance pages - Data files"
 ---
 
-Now that you have created your training instance, it's time to fill it
+Now that you have set up your training instance, it's time to fill it
 with the information about your training. As on the
 [landing page](landing-page.qmd), you do this in several data files. For training instances, some of these data files are **required**: the website can't be built until
 they are filled in. Others are **optional**: which ones you use is up to
@@ -10,8 +10,8 @@ you, and depends on the type of training you give.
 
 In this chapter, you will learn how to:
 
-- [Switch off template mode](#switch-off-template-mode): replace the
-  README and remove the template banner.
+- [Switch off template mode](#switch-off-template-mode): remove the
+  template banner, and let the README and citation describe your training.
 - [Fill in the required data files](#fill-in-the-required-data-files): the
   overview page, the training and the team.
 - [Fill in the optional data files](#fill-in-the-optional-data-files): the schedule,
@@ -24,9 +24,9 @@ In this chapter, you will learn how to:
 [Where]{.bys-label}
 
 ::: {}
-On the branch of your training instance, for example **release-2706**,
-in the data files in the `data` folder. Not on that branch yet? See
-[Switch branch](training-instances.qmd#switch-branch).
+In the data files in the `data` folder of the main folder of your
+repository (not the one in `landing`). Preview the training instance
+with `python scripts/preview.py`.
 :::
 :::
 
@@ -56,58 +56,29 @@ instance website.
 ## Switch off template mode
 
 Just like the [landing page](landing-page.qmd#switch-off-template-mode),
-your training instance branch still presents itself as the template, in
-two places: the README and the template banner. You switch off template
-mode the same way as on the landing page: replace the README, and then
-remove the template banner.
+your training instance still presents itself as the template: it shows
+the template banner, and the README, `CITATION.cff` and `.zenodo.json`
+describe the template instead of your training.
 
 ::: {.callout-note}
-Do this once, on the branch of your **first** training instance: the one
-you created from **release-0000** (see
-[Create your first new training instance](training-instances.qmd#create-your-first-new-training-instance)).
-Later training instances start from your first training instance branch, so the changes you've made there come along: template mode is already switched off.
+Do this once, for your **first** training instance. Later training
+instances are prepared in the same folder (see
+[Prepare the next training instance](training-instances.qmd#prepare-the-next-training-instance)),
+so template mode stays switched off.
+
+You replaced the README already, for the landing page (see
+[Replace the README](landing-page.qmd#switch-off-template-mode)). There
+is only one README, so you don't need to do that again.
 :::
 
-### Replace the README {.unnumbered}
-
-1. In the Explorer panel, open `docs/_template-README.md`, select all
-   text, and copy it.
-
-   ![](images/ipdatafiles-01-templatereadme.png){width=85% fig-alt="Screenshot: template-README.md file in docs/ folder"}
-
-2. Open `README.md` in the main folder of your instance branch, select all
-   text, and paste, so the copied text replaces it.
-3. Delete the note at the top of the file, between `<!--` and
-   `-->`, and the line starting with `> **Template:**`.
-
-   ![](images/ipdatafiles-02-readme.png){width=75% fig-alt="Screenshot: README.md file in repository root with template-README text copied and pasted into it"}
-
-4. Fill in the parts marked **Write this yourself**, as on the landing
-   page (see [the example](landing-page.qmd#readme-sections)). The other
-   parts, between `<!-- generated:... -->` lines, are filled in
-   automatically from your data files.
-5. Save the file.
-
-::: {.callout-note collapse="true"}
-## Optional: delete docs/_template-README.md
-
-You no longer need `docs/_template-README.md`. In the Explorer panel,
-right-click the file and choose **Delete**. Keep the rest of the `docs`
-folder.
-
-   ![](images/ipdatafiles-03-deletetemplate.png){width=45% fig-alt="Screenshot: delete the template README in the docs folder"}
-
-:::
-
-### Remove the template banner {.unnumbered}
-1. Open `data/website.yml`.
+1. Open `data/website.yml`, in the `data` folder of the main folder.
 2. Change `template: true` to `template: false`.
 
    ![](images/ipdatafiles-04-templatefalse.png){width=60% fig-alt="Screenshot: changed template:true to template:false in data/website.yml."}
 
 3. Save the file.
 4. The yellow [Want to use this template?]{.template-label} banner
-disappears from the overview page, and all automatically generated files now describe your training instance's details. 
+disappears from the overview page, and all automatically generated files, such as the README and `CITATION.cff`, now describe your training instance's details.
 
    ![](images/ipdatafiles-05-templatebannergone.png){width=80% fig-alt="Screenshot: template banner gone on overview page."}
 
@@ -157,7 +128,7 @@ information.
 
 ![](images/ipdatafiles-08-websiteymloverviewpage.png){width=80% fig-alt="Screenshot: overview page with all the values for the mock course."}
 
-There are two additional fields in `data/website.yml`: `footer` and `content`. Leave them as they are for now. The boxes below explain what they are for.
+There are three additional fields in `data/website.yml`: `instance`, `footer` and `content`. `instance` is the year and month of your training instance, which you set in [Training instances](training-instances.qmd#set-up-your-first-training-instance). Leave `footer` and `content` as they are for now. The boxes below explain what they are for.
 
 ::: {.callout-note collapse="true"}
 ## About the footer
@@ -248,8 +219,8 @@ below explains what they are for.
   [FAIRification: your part](fairification.qmd#fairification-your-part).
 - `licence_id`, `version`, `website_url` and `preferred_citation` can
   stay empty for most trainings. The template works out the version and
-  the address of your website from the branch name, and creates the
-  citation from your team, title and DOI.
+  the address of your website from `instance` in `data/website.yml`, and
+  creates the citation from your team, title and DOI.
 :::
 
 Is your training self-paced or in cohorts? Here are some tips for filling out `data/course.yml`. 
@@ -335,7 +306,7 @@ and the whole team on the Team page:
 
 ## Fill in the optional data files
 
-You have now added all required information your training instance needs to built its website. As you can see in your training instance branch,  the `data` folder holds six more data files: `data/schedule.yml`, `data/announcements.yml`, `data/practicalities.yml`, `data/preparation.yml`, `data/faq.yml`, `data/resources.yml`. In these files, you can add more, non-required information about your training that might be useful for you and your training's participants. The table below shows which information goes in which file, and where it appears on the website:
+You have now added all required information your training instance needs to built its website. As you can see in your training instance, the `data` folder holds six more data files: `data/schedule.yml`, `data/announcements.yml`, `data/practicalities.yml`, `data/preparation.yml`, `data/faq.yml`, `data/resources.yml`. In these files, you can add more, non-required information about your training that might be useful for you and your training's participants. The table below shows which information goes in which file, and where it appears on the website:
 
 | Data file | What it contains | Where it appears |
 |---|---|---|
@@ -400,7 +371,7 @@ stop the website from building.
       ![](images/ipdatafiles-18-scheduleday1.png){width=70% fig-alt="Screenshot: all events with group: day 1 on schedule page."}
 
 - To link an event to a page of your materials, fill in `content` with
-  the path to that page in your instance branch, for example
+  the path to that page in your training instance, for example
   `"content/module-1/introduction.qmd"`.
 
 The **Next up** section on the overview page then always shows the next
@@ -420,9 +391,11 @@ come from the required files `team.yml` and `course.yml`.
 :::
 
 ::: {.callout-tip}
-Deleted a file, and changed your mind later? Every data file is still in the template, on
-the **release-0000** branch. Copy it from there, or from one of your
-earlier training instances.
+Deleted a file, and changed your mind later? Every data file is still in the
+[template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template/tree/main/data).
+Copy it from there, or from the release tag of one of your earlier
+training instances: on GitHub, click **Tags**, choose the tag, and open
+the `data` folder.
 :::
 
 ### Example: Introduction to R {.unnumbered}
@@ -469,7 +442,7 @@ And the **Announcements** page shows all of them, newest first:
 
 | To... | Where | What to do |
 |---|---|---|
-| Switch off template mode (first instance only) | `data/website.yml` and `README.md` | Set `template: false`, and replace the README with `docs/_template-README.md` |
+| Switch off template mode (first instance only) | `data/website.yml` | Set `template: false`. The README was already replaced for the landing page |
 | Set up the overview page | `data/website.yml` | `logos` under `navbar`, `welcome`, `registration` and `pages` |
 | Describe the training instance | `data/course.yml` | Fill in the required fields listed at the top of the file, and check the licence under `reuse` |
 | Add the team | `data/team.yml` | One entry per person. At least one person with `course_contact: true` and an `email` |

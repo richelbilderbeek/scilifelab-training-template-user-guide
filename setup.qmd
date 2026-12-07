@@ -58,7 +58,8 @@ create your own repository as a copy of the template:
    ![](images/setup-01-usethistemplate.png){fig-alt="GitHub repository page showing the Use this template button."}
 
 3. Fill in the form:
-   - Turn **Include all branches** **on**. This is required!
+   - Turn **Include all branches** **on**. This is required: it copies
+     the **gh-pages** branch, which holds your published website.
    - Under **Owner**, select the GitHub organisation or account where the
      repository should live, for example SciLifeLab-Training, NBISweden,
      or your personal account.

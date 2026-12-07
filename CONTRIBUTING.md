@@ -54,14 +54,16 @@ or Quarto. Please keep to these conventions.
 - **Chapters by name, not by number:** write *see
   [Training instances](training-instances.qmd)*, not *see chapter 6*.
   Chapter numbers change when chapters are added.
-- **Branches by their full name**, for example **main** or
-  **release-2706**, and say which branch each step happens on.
+- **Folders by their full path**, for example `data/course.yml` for the
+  training instance or `landing/data/course.yml` for the landing page,
+  so it is always clear which part a step happens in. Release tags in
+  code, for example `v2706.1`.
 
 ### Examples
 
 The User Guide uses one example training throughout: **Introduction to R**,
-with the training instances **release-2706** (June 2027) and
-**release-2711** (November 2027). Use these in new examples, so the
+with the training instances **2706** (June 2027, release tag `v2706.1`)
+and **2711** (November 2027, release tag `v2711.1`). Use these in new examples, so the
 screenshots and text match.
 
 ### Structure of a chapter
@@ -69,7 +71,7 @@ screenshots and text match.
 - **An introduction** that says what the chapter is about, followed by a
   list of what the reader will learn, linking to its sections.
 - **A "Before you start" box** in every chapter about editing files, with
-  the rows **Where** (branch and files), **How** (a link to Regular
+  the rows **Where** (folder and files), **How** (a link to Regular
   workflow) and **For experts** (a link to the cheat sheet). Copy it from
   an existing chapter, and keep the **How** row word for word the same.
 - **Numbered steps** for anything the reader does, one action per step.
