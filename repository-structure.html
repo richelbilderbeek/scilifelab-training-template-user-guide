@@ -288,8 +288,9 @@ Important
 <section id="release-tags" class="level2" data-number="4.2">
 <h2 data-number="4.2" data-anchor-id="release-tags"><span class="header-section-number">4.2</span> Release tags</h2>
 <p>The main folder always holds <strong>one</strong> training instance: the one you’re preparing. So what happens to the training instances you’ve already given? Each one is kept as a <strong>release tag</strong>.</p>
-<p>A <strong>tag</strong> is a name for your repository as it was at one moment, like a bookmark. A tag never changes: whatever you change afterwards, the tag still points to the files as they were. When you push a release tag to GitHub, GitHub publishes the training instance as it is at that tag, on its own website.</p>
-<p>So you prepare a training instance in the main folder, and when it is ready, you publish it with a release tag. When you then start preparing the next training instance, the published one stays online, exactly as it was. Participants of earlier trainings can always go back to the materials as they were.</p>
+<p>A <strong>tag</strong> is a name for your repository as it was at one moment, like a bookmark. A tag never changes: whatever you change afterwards, the tag still points to the files as they were. When you push a release tag to GitHub, GitHub publishes the training instance as it is at that tag.</p>
+<p>Only <strong>one</strong> training instance is online at a time: the current one. So you prepare a training instance in the main folder, and when it is ready, you publish it with a release tag. Its website replaces the website of the training instance before it.</p>
+<p>Earlier training instances are not online any more, but they aren’t lost: each one is kept as its release tags on GitHub. Anyone can browse the materials of an earlier training exactly as they were, on your repository’s page on GitHub under <strong>Tags</strong>, or through the link on your landing page (see <a href="./training-instances.html#prepare-the-next-training-instance">Training instances</a>).</p>
 <section id="tag-names" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="tag-names">Tag names</h3>
 <p>A release tag is named <strong>v</strong>, followed by the year and month of the training instance written as YYMM, a dot, and a number that goes up each time you publish that training instance. For example:</p>
@@ -311,11 +312,11 @@ Important
 </tr>
 <tr class="even">
 <td><code>v2705.2</code></td>
-<td>The same training instance, published again after a correction</td>
+<td>The same training instance, published again after a correction. Its website replaces the one of <code>v2705.1</code></td>
 </tr>
 <tr class="odd">
 <td><code>v2711.1</code></td>
-<td>The training instance of November 2027, published for the first time</td>
+<td>The training instance of November 2027, published for the first time. Its website replaces the one of May 2027</td>
 </tr>
 </tbody>
 </table>
@@ -336,11 +337,17 @@ Important
 │   ├── v2605.1        The training of May 2026.
 │   ├── v2705.1        The training of May 2027, first published.
 │   └── v2705.2        The training of May 2027, with a correction.
-│                      This is the version that is online now.
+│                      This is the version that is online now, until
+│                      November 2027 is published.
 │
-└── gh-pages           The published website. Updated automatically.</code></pre>
+└── gh-pages           The published website: the landing page and the
+                       current training instance. Updated automatically.</code></pre>
 <p>In this repository, you would work on these parts:</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>I want to…</th>
@@ -357,8 +364,8 @@ Important
 <td>The main folder, and publish it with the tag <code>v2711.1</code> when it is ready</td>
 </tr>
 <tr class="odd">
-<td>Fix a typo on the May 2027 website</td>
-<td>A copy of <code>v2705.2</code>: see <a href="./training-instances.html#correct">Correct a published training instance</a></td>
+<td>Look up the materials of May 2026</td>
+<td>The release tag <code>v2605.1</code> on GitHub, under <strong>Tags</strong></td>
 </tr>
 </tbody>
 </table>
