@@ -10,9 +10,9 @@ book:
     center: |
       This User Guide is maintained by the SciLifeLab Training Hub.<br>
       Questions, problems or ideas for improving the guide?
-      [Open an issue for the guide](https://github.com/richelbilderbeek/scilifelab-training-template-user-guide/issues).
+      [Open an issue for the guide](https://github.com/richelbilderbeek/simpler-scilifelab-training-template-user-guide/issues).
       Questions, problems or ideas for improving the template?
-      [Open an issue for the template](https://github.com/richelbilderbeek/scilifelab-training-template/issues).
+      [Open an issue for the template](https://github.com/richelbilderbeek/simpler-scilifelab-training-template/issues).
       Or email us at [training@scilifelab.se](mailto:training@scilifelab.se).
   chapters:
     - index.qmd

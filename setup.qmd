@@ -50,7 +50,7 @@ training: the information about it, the materials, and the website. Follow these
 create your own repository as a copy of the template:
 
 1. Open the
-   [SciLifeLab Training Webpage Template](https://github.com/richelbilderbeek/scilifelab-training-template)
+   [SciLifeLab Training Webpage Template](https://github.com/richelbilderbeek/simpler-scilifelab-training-template)
    on GitHub.
 2. In the top-right corner of the page, click the green
    **Use this template** button and select **Create a new repository**.
@@ -82,7 +82,7 @@ new features. Your repository is a copy, so it doesn't change when the
 template does. To get an email when a new version of the template comes
 out:
 
-1. Re-open the [SciLifeLab Training Webpage Template](https://github.com/richelbilderbeek/scilifelab-training-template)
+1. Re-open the [SciLifeLab Training Webpage Template](https://github.com/richelbilderbeek/simpler-scilifelab-training-template)
    on GitHub.
 2. At the top right, click **Watch**, and then **Custom**.
 
