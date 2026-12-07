@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>9&nbsp; FAIRification – Training Webpage Template – User Guide</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./instance-pages-content.html" rel="prev">
+<link href="./images/favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8141c31b12be1f67465bed69e2110aa9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./fairification.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">FAIRification</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/logo-scilifelab-green.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/logo-scilifelab-green.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Training Webpage Template – User Guide</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Introduction</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./setup.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Set up your training</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./workflow.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Regular workflow</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./repository-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Repository structure</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./landing-page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Landing page</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./training-instances.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Training instances</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./instance-pages-data-files.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Instance pages - Data files</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./instance-pages-content.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Instance pages - Content</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fairification.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#what-is-fair-and-why-should-i-care" id="toc-what-is-fair-and-why-should-i-care" class="nav-link active" data-scroll-target="#what-is-fair-and-why-should-i-care"><span class="header-section-number">9.1</span> What is FAIR and why should I care?</a></li>
+  <li><a href="#fairification-the-automated-part" id="toc-fairification-the-automated-part" class="nav-link" data-scroll-target="#fairification-the-automated-part"><span class="header-section-number">9.2</span> FAIRification: the automated part</a></li>
+  <li><a href="#fairification-your-part" id="toc-fairification-your-part" class="nav-link" data-scroll-target="#fairification-your-part"><span class="header-section-number">9.3</span> FAIRification: your part</a></li>
+  <li><a href="#new-training-instances" id="toc-new-training-instances" class="nav-link" data-scroll-target="#new-training-instances"><span class="header-section-number">9.4</span> New training instances</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">FAIRification</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Your training website is set up, and your first training instance is ready. As a final step, the SciLifeLab Training Hub encourages you to make your training <strong>FAIR: Findable, Accessible, Interoperable and Reusable</strong>. This means that others can easily find your training, open its materials in any software, and reuse and cite it.</p>
+<p>The template does most of the FAIRification for you. To complete it, fill in a few more fields in your <code>.yml</code> data files. We also recommend publishing your training on Zenodo.</p>
+<p>In this chapter, you will learn:</p>
+<ul>
+<li><a href="#what-is-fair-and-why-should-i-care">What FAIR training is, and how it can benefit you as a trainer</a>.</li>
+<li><a href="#fairification-the-automated-part">How the template automatically FAIRifies your training</a>.</li>
+<li><a href="#fairification-your-part">What you can do to complete FAIRification</a>.</li>
+</ul>
+<div id="before-you-start" class="before-you-start">
+<p><span class="bys-title">Before you start</span></p>
+<div class="bys-row">
+<p><span class="bys-label">Where</span></p>
+<div>
+<p>In the data files of your training instance, in <code>data</code>, and of your landing page, in <code>landing/data</code>.</p>
+<p>Publishing on Zenodo starts from the release tag of your training instance (see <a href="./training-instances.html#publish">Publish a training instance</a>), and takes place on GitHub and on <a href="https://zenodo.org">zenodo.org</a>.</p>
+</div>
+</div>
+<div class="bys-row">
+<p><span class="bys-label">How</span></p>
+<div>
+<p>Start the preview, make your changes, and commit and push them, as described in <a href="./workflow.html">Regular workflow</a>. You can commit several changes together.</p>
+</div>
+</div>
+</div>
+<section id="what-is-fair-and-why-should-i-care" class="level2" data-number="9.1">
+<h2 data-number="9.1" data-anchor-id="what-is-fair-and-why-should-i-care"><span class="header-section-number">9.1</span> What is FAIR and why should I care?</h2>
+<p>The FAIR principles were first written for <a href="https://www.nature.com/articles/sdata201618">research data</a>, but they apply just as well to <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007854">training materials</a>. You put a lot of work into your training. FAIR makes sure that work can be <strong>found, used and credited</strong>, including by people outside your own team, and long after the training has been given.</p>
+<p>In practice, FAIR training materials are:</p>
+<ul>
+<li><strong>Findable:</strong> people looking for a training on your topic can find yours, for example in a search engine or a training registry.</li>
+<li><strong>Accessible:</strong> anyone can open the materials, without having to ask you for them.</li>
+<li><strong>Interoperable:</strong> your materials are in open formats, such as Markdown and HTML, that anyone can work with, without paying for special software.</li>
+<li><strong>Reusable:</strong> others know what they’re allowed to do with your materials, how to credit you, and how to teach the training themselves.</li>
+</ul>
+</section>
+<section id="fairification-the-automated-part" class="level2" data-number="9.2">
+<h2 data-number="9.2" data-anchor-id="fairification-the-automated-part"><span class="header-section-number">9.2</span> FAIRification: the automated part</h2>
+<p>The template is designed to do most of the FAIRification for you, so that you can focus on the content of your training. It uses the training information you entered in your data files to generate <code>CITATION.cff</code>, <code>.zenodo.json</code>, parts of <code>README.md</code> and the Bioschemas markup. The table shows, for each part of FAIR, what the template does and which information it uses. The collapsible box below the table tells you more about the generated files, and the role each one plays.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 46%">
+<col style="width: 38%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>FAIR</th>
+<th>What the template does</th>
+<th>Information comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Findable</strong></td>
+<td>Adds Bioschemas markup to your website, so search engines and training registries such as ELIXIR TeSS can find your training.</td>
+<td><code>data/course.yml</code>, such as the title, description and <code>keywords</code>.</td>
+</tr>
+<tr class="even">
+<td><strong>Accessible</strong></td>
+<td>Publishes your website and repository openly on GitHub.</td>
+<td>No extra information needed.</td>
+</tr>
+<tr class="odd">
+<td><strong>Interoperable</strong></td>
+<td>Publishes your materials in open formats (Markdown and HTML).</td>
+<td>Your materials, as <code>.qmd</code> files in <code>content/</code>.</td>
+</tr>
+<tr class="even">
+<td><strong>Reusable</strong></td>
+<td>Shows the licence on every page, creates <code>CITATION.cff</code> and <code>.zenodo.json</code> with the authors and their ORCIDs, and includes instructor notes.</td>
+<td>The licence in <code>data/course.yml</code>, the authors and ORCIDs in <code>data/team.yml</code>, and the instructor notes in <code>instructors/</code>.</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>More about the automatically generated files
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Every time the website is built, the template updates the generated files from your data files. They give websites and tools, such as GitHub, Zenodo and training registries, the information about your training in a fixed, standard format. Each one plays a different role in FAIRification:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 35%">
+<col style="width: 65%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>File</th>
+<th>What it’s for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>CITATION.cff</code></td>
+<td>How to cite your training. GitHub shows it as a <strong>Cite this repository</strong> button, and reference managers such as Zotero can read it.</td>
+</tr>
+<tr class="even">
+<td><code>.zenodo.json</code></td>
+<td>The title, authors, licence, keywords and funding, for Zenodo.</td>
+</tr>
+<tr class="odd">
+<td>The generated parts of <code>README.md</code></td>
+<td>The training information, contributors, citation and licence.</td>
+</tr>
+<tr class="even">
+<td>Bioschemas markup, hidden in the landing page and the training instance overview page</td>
+<td>Lets training registries such as ELIXIR TeSS find your training.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Don’t edit these by hand:</strong> your changes are overwritten the next time the website is built. Change the data files instead.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="fairification-your-part" class="level2" data-number="9.3">
+<h2 data-number="9.3" data-anchor-id="fairification-your-part"><span class="header-section-number">9.3</span> FAIRification: your part</h2>
+<p>There are two main steps you can take to make sure your training is fully FAIR:</p>
+<ul>
+<li>filling in your data files carefully and keeping them up to date</li>
+<li>publishing your training on Zenodo, so that it gets a persistent identifier (DOI), is easy to find and is archived for the long term.</li>
+</ul>
+<p>This chapter goes through these steps one by one.</p>
+<section id="fill-in-the-data-files-carefully" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="fill-in-the-data-files-carefully">Fill in the data files carefully</h3>
+<p>The generated files take their information from your data files (see <a href="#fairification-the-automated-part">FAIRification: the automated part</a>), so it’s important to fill these in and keep them up to date. You probably filled in most of the FAIR information already, when you set up your training. To complete FAIRification, check these fields for your <strong>training instance</strong>, in <code>data</code>. The fields that also appear on the landing page, such as the licence and keywords, should be the same in <code>landing/data</code>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 35%">
+<col style="width: 45%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Information</th>
+<th>Where</th>
+<th>Good to know</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Licence</strong></td>
+<td><code>licence</code> and <code>licence_url</code> under <code>reuse</code> in <code>data/course.yml</code></td>
+<td>Says how others may reuse your materials. The template uses CC BY 4.0. If you choose another licence, also replace the text in <code>LICENSE.md</code></td>
+</tr>
+<tr class="even">
+<td><strong>Authors</strong></td>
+<td><code>data/team.yml</code></td>
+<td>Everyone in the team is an author in the citation and on Zenodo. To leave someone out, add <code>citation_author: false</code> to their entry: they are still shown on the website</td>
+</tr>
+<tr class="odd">
+<td><strong>ORCIDs</strong></td>
+<td><code>orcid</code> for each person in <code>data/team.yml</code></td>
+<td>An ORCID is a personal identifier for researchers, so their work is always credited to the right person. Write it like <code>"https://orcid.org/0000-0002-1825-0097"</code></td>
+</tr>
+<tr class="even">
+<td><strong>Keywords</strong></td>
+<td><code>keywords</code> in <code>data/course.yml</code></td>
+<td>Help people find your training on Zenodo and in training registries</td>
+</tr>
+<tr class="odd">
+<td><strong>Organisers and funding</strong></td>
+<td><code>organizers</code> and <code>funding</code> in <code>data/course.yml</code></td>
+<td>Credit the organisations behind the training, and the grants that paid for it</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="publish-on-zenodo" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="publish-on-zenodo">Publish on Zenodo</h3>
+<p><a href="https://zenodo.org">Zenodo</a> is a free, open repository for research outputs, such as papers, datasets, software and training materials. It is run by CERN, and it keeps what you upload available for the long term.</p>
+<p>Publishing your training on Zenodo is worth the few extra steps:</p>
+<ul>
+<li><strong>Your training becomes citable.</strong> It gets a DOI: a permanent link that others can use to cite your training, just like a research paper. The link keeps working even if your website or repository moves.</li>
+<li><strong>You get credit for your teaching.</strong> A training with a DOI is a research output you can list on your CV and add to your ORCID profile. All authors are named, with their ORCIDs.</li>
+<li><strong>You can show its impact.</strong> Zenodo shows how often your training has been viewed and downloaded, which is useful for reports and funding applications.</li>
+<li><strong>Every training instance is kept.</strong> Each release becomes a new version, so you build up a record of every time the training was given, and what it contained.</li>
+<li><strong>It stays available.</strong> Even if you leave your job, or the repository is deleted, the archived copy on Zenodo remains.</li>
+</ul>
+<p>You don’t have to upload anything to Zenodo yourself: you can simply connect Zenodo to GitHub, so you publish your training from there. Each time a training instance is ready, with all its materials and information in place, you make a <strong>release</strong> on GitHub, from the release tag you published it with. A release is a snapshot of your repository at that release tag. Zenodo then copies it automatically, and gives it a DOI. The template has already prepared the information Zenodo needs, such as the title and authors, from your data files.</p>
+<p>Publishing your training on Zenodo takes five steps:</p>
+<ol type="1">
+<li>Log in to Zenodo.</li>
+<li>Turn Zenodo on for your GitHub repository. You only do this once.</li>
+<li>Create a release on GitHub, from a release tag.</li>
+<li>Check your release on Zenodo.</li>
+<li>Add the DOIs to your data files.</li>
+</ol>
+<p><strong>1. Log in to Zenodo</strong></p>
+<p>To publish on Zenodo, you need a Zenodo account that is linked to your GitHub account.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Already have a Zenodo account?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Log in as you normally do, and link your GitHub account to your Zenodo account instead. This way, you don’t end up with a second Zenodo account.</p>
+<ol type="1">
+<li><p>Click your name at the top right.</p></li>
+<li><p>Click <strong>Linked accounts</strong>.</p>
+<p><a href="images/fair-02-linkedaccounts.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/fair-02-linkedaccounts.png" class="img-fluid" style="width:20.0%" alt="The menu under your name on Zenodo, with Linked accounts in it."></a></p></li>
+<li><p>Click <strong>Connect</strong> next to <strong>GitHub</strong>.</p>
+<p><a href="images/fair-03-githublinked.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/fair-03-githublinked.png" class="img-fluid" style="width:80.0%" alt="The Linked accounts page on Zenodo, with a Connect button next to GitHub."></a></p></li>
+</ol>
+</div>
+</div>
+</div>
+<ol type="1">
+<li><p>Go to <a href="https://zenodo.org">zenodo.org</a> and click <strong>Log in</strong>.</p></li>
+<li><p>Choose <strong>Log in with GitHub</strong>, and click <strong>Authorize</strong> when GitHub asks whether Zenodo may access your account.</p>
+<p><a href="images/fair-01-zenodologin.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/fair-01-zenodologin.png" class="img-fluid" style="width:30.0%" alt="The Zenodo login page, with the button Log in with GitHub."></a></p></li>
+<li><p>The first time, Zenodo asks for your name and email address. If it sends you an email, click the link in it to confirm your address.</p></li>
+</ol>
+<p><strong>2. Turn on Zenodo for your repository</strong></p>
+<p>Next, you connect your GitHub training repository to Zenodo. From then on, Zenodo archives every new release of your repository, and gives it a DOI.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Is your repository in an organisation?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>If your repository doesn’t belong to your personal GitHub account, but to an organisation, such as <a href="https://github.com/SciLifeLab-Training">SciLifeLab-Training</a> or <a href="https://github.com/NBISweden">NBISweden</a>, the organisation first has to give Zenodo access to its repositories.</p>
+<p>You can see whether your repository belongs to an organisation in its URL: in <code>github.com/SciLifeLab-Training/introduction-to-r</code>, the organisation is <code>SciLifeLab-Training</code>. If the first part is your own GitHub username, the repository is yours, and you can skip this box.</p>
+<p><strong>What you do:</strong></p>
+<ol type="1">
+<li><p>To check whether Zenodo has access to your organisation’s repositories, log in to GitHub. Click your profile picture at the top right, then <strong>Settings</strong>.</p>
+<p><a href="images/fair-04-githubsettings.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="images/fair-04-githubsettings.png" class="img-fluid" style="width:40.0%" alt="The menu under your profile picture on GitHub, with Settings in it."></a></p></li>
+<li><p>In the sidebar on the left, under <strong>Integrations</strong>, click <strong>Applications</strong>, and then the tab <strong>Authorized OAuth Apps</strong>.</p>
+<p><a href="images/fair-05-authorizedoauthapps.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="images/fair-05-authorizedoauthapps.png" class="img-fluid" style="width:70.0%" alt="The Applications page in the GitHub settings, with the tab Authorized OAuth Apps and Zenodo in the list."></a></p></li>
+<li><p>Click <strong>Zenodo</strong>. Under <strong>Organization access</strong>, find your organisation:</p>
+<ul>
+<li>A green check means Zenodo already has access. You’re done.</li>
+<li><strong>Request</strong> means it doesn’t have access yet. Click it, so that the owners of the organisation get an access request.</li>
+</ul>
+<p><a href="images/fair-06-organizationaccess.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="images/fair-06-organizationaccess.png" class="img-fluid" style="width:90.0%" alt="The Zenodo page in the GitHub settings. Under Organization access, each organisation has either a green check or a Request button."></a></p></li>
+</ol>
+<p><strong>What the owner of your organisation does:</strong></p>
+<p>The GitHub organisation owner(s) has to approve the request. To find out who the owners are, go to the organisation’s page on GitHub, click <strong>People</strong>, and look for <strong>Owner</strong> next to the names. Ask one of them to:</p>
+<ol type="1">
+<li>Go to the organisation’s <strong>Settings → Third-party access → OAuth app policy</strong>.</li>
+<li>Find <strong>Zenodo</strong> in the list of requests, and click <strong>Review</strong>, then <strong>Grant access</strong>.</li>
+</ol>
+<p>You only need to do this once per organisation. After that, every repository in the organisation can be connected to Zenodo.</p>
+</div>
+</div>
+</div>
+<ol type="1">
+<li><p>On Zenodo, click your name at the top right, then <strong>GitHub</strong>.</p>
+<p><a href="images/fair-07-zenodologin.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img src="images/fair-07-zenodologin.png" class="img-fluid" style="width:80.0%" alt="The menu under your name on Zenodo, with GitHub in it."></a></p></li>
+<li><p>Click <strong>Sync now</strong>, and then <strong>reload the page</strong>. Zenodo only shows the repositories it knew about the last time it synced, and the list doesn’t update by itself.</p>
+<p><a href="images/fair-08-syncnow.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img src="images/fair-08-syncnow.png" class="img-fluid" style="width:80.0%" alt="The GitHub page on Zenodo, with the Sync now button at the top right."></a></p></li>
+<li><p>Find your repository in the list, and click its switch to turn it <strong>On</strong>.</p>
+<p><a href="images/fair-09-flipswitch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img src="images/fair-09-flipswitch.png" class="img-fluid" style="width:80.0%" alt="The list of repositories on Zenodo, with the switch next to the repository turned on."></a></p></li>
+<li><p>A green banner appears, saying <strong>Repository synced successfully. Please reload the page.</strong> Reload the page. Your repository is now listed under <strong>Enabled Repositories</strong>.</p>
+<p><a href="images/fair-10-repositorysynced.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="images/fair-10-repositorysynced.png" class="img-fluid" alt="The green banner on Zenodo saying that the repository was synced successfully."></a></p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Your repository still doesn’t show up, or the switch doesn’t turn on?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Is the repository public?</strong> Zenodo can’t archive private repositories. You can check this on GitHub, under <strong>Settings → General</strong>, at the very bottom.</li>
+<li><strong>Do you have admin rights on the repository?</strong> Zenodo needs admin rights to connect to it. If the switch doesn’t turn on, ask an owner of the organisation to give you the admin role on the repository.</li>
+<li><strong>Did you sync and reload?</strong> Click <strong>Sync now</strong> again, wait a moment, and reload the page.</li>
+</ul>
+</div>
+</div>
+</div>
+<p><strong>3. Create a release on GitHub</strong></p>
+<p>A release is a snapshot of your GitHub training repository at one of your release tags, with a name. As soon as you publish a release, Zenodo archives that snapshot and gives it a DOI.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A release tag and a release are not the same: a <strong>release tag</strong> publishes your training instance on your website (see <a href="./training-instances.html#publish">Publish a training instance</a>). A <strong>release</strong> on GitHub is made from a release tag, and archives it on Zenodo. You can push several release tags for the same training instance, for example to correct a typo, but you usually make only one release for it.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Before you make a release, check that:
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Your data files are complete, especially the authors and their ORCIDs. Zenodo copies this information when you publish, and you can’t change it automatically afterwards.</li>
+<li>Two fields under <code>reuse</code> in <code>data/course.yml</code> are empty: <code>version_doi: ""</code> and <code>release_date: ""</code>. Zenodo hasn’t created the DOI for this release yet, so any DOI there would belong to an earlier release, see <a href="./fairification.html#new-training-instances">New training instances</a>.</li>
+<li>Your training instance is published with a release tag that includes all of this, as described in <a href="./training-instances.html#publish">Publish a training instance</a>.</li>
+</ul>
+</div>
+</div>
+<ol type="1">
+<li><p>Go to your repository on GitHub. In the sidebar on the right, under <strong>Releases</strong>, click <strong>Create a new release</strong>.</p>
+<p><a href="images/fair-11-createrelease.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/fair-11-createrelease.png" class="img-fluid" alt="The sidebar of a GitHub repository, with the link Create a new release under Releases."></a></p></li>
+<li><p>Click <strong>Choose a tag</strong>, and choose the latest release tag of your training instance, for example <code>v2706.1</code>. Zenodo archives the repository as it is at this release tag, and shows the tag as the version of your training.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Which tag should I choose?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Choose the release tag you last published the training instance with, so Zenodo archives the materials exactly as they are on its website. For example, if you published the training instance of June 2027 as <code>v2706.1</code>, and then corrected a typo with <code>v2706.2</code>, choose <code>v2706.2</code>.</p>
+<p>Don’t type a new tag here: GitHub would then create it from the latest version of <strong>main</strong>, which may already contain changes for your next training instance.</p>
+</div>
+</div>
+</div></li>
+<li><p>Fill in a <strong>Release title</strong>, for example <code>Introduction to R, June 2027</code>. In the description, you can write a few sentences about this release, such as what’s in it, or what’s new.</p>
+<p><a href="images/fair-14-releaseinfo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="images/fair-14-releaseinfo.png" class="img-fluid" style="width:85.0%" alt="The new release page on GitHub, with the release title Introduction to R, June 2027 and a description of the release filled in."></a></p></li>
+<li><p>Click <strong>Publish release</strong>. GitHub now opens the page of your new release. It shows your release notes and, under <strong>Assets</strong>, a zip file of your repository as it is at the release tag.</p>
+<p><a href="images/fair-15-publishrelease.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/fair-15-publishrelease.png" class="img-fluid" style="width:90.0%" alt="The page of the published release on GitHub, with the release notes and, under Assets, the source code as a zip file."></a></p>
+<p>On the main page of your repository, the release is now shown under <strong>Releases</strong>, in the sidebar on the right.</p>
+<p><a href="images/fair-16-releasedone.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img src="images/fair-16-releasedone.png" class="img-fluid" style="width:50.0%" alt="The sidebar on the main page of the repository on GitHub. Under Releases, the new release is shown and marked as Latest."></a></p></li>
+</ol>
+<p><strong>4. Check your release on Zenodo</strong></p>
+<p>As soon as you publish a release on GitHub, Zenodo gets a message about it. Within a few minutes, Zenodo archives the release, creates a record for it, and gives it a DOI. You don’t need to do anything for this, but it’s good to check that everything went well, and that the information on Zenodo is right.</p>
+<ol type="1">
+<li><p>On Zenodo, click your name at the top right, then <strong>GitHub</strong>. Your repository, listed under <strong>Enabled Repositories</strong>, now has a blue <strong>DOI</strong> badge next to it. If you don’t see the badge yet, wait a few minutes and reload the page.</p>
+<p><a href="images/fair-17-doibadge.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img src="images/fair-17-doibadge.png" class="img-fluid" alt="The list of enabled repositories on Zenodo. Next to each repository name is a blue badge with its DOI."></a></p></li>
+<li><p>Click the name of your repository. You see a list of all its releases, with the status of each one. <strong>Published</strong> means that Zenodo archived the release, and that it has a DOI.</p>
+<p><a href="images/fair-18-releasestatus.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="images/fair-18-releasestatus.png" class="img-fluid" alt="The page of one repository on Zenodo, with a list of its releases. Each release has the status Published."></a></p></li>
+<li><p>Click the DOI of the release. This opens the full Zenodo record of your release. On the left, you see the title, authors and description of your training, and all the files in your repository. On the right, you see how many people have viewed and downloaded your record, the earlier versions, the licence and how to cite it. Check that the title, authors, ORCIDs, licence and keywords are right.</p>
+<p><a href="images/fair-19-fullrecord.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img src="images/fair-19-fullrecord.png" class="img-fluid" alt="The full record of a training on Zenodo. On the left are the title, authors, description and files. On the right are the numbers of views and downloads, the versions, and the DOI."></a></p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>The status is not Published, or something is wrong in the record?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>The release doesn’t show up at all.</strong> Zenodo only archives releases that you publish <em>after</em> turning Zenodo on for your repository. Check that your repository is under <strong>Enabled Repositories</strong>, and publish a new release.</li>
+<li><strong>The status is Failed, or shows an error.</strong> Click the release to see the error message. Often, a field in <code>.zenodo.json</code> is missing or not filled in correctly. Fix it in your data files, push your changes, publish the training instance with the next release tag (see <a href="./training-instances.html#publish">Publish a training instance</a>), and make a new release from that tag.</li>
+<li><strong>Something in the record is wrong</strong>, such as a missing ORCID or a typo in a name. On the record, click <strong>Edit</strong>, correct the information, and click <strong>Publish</strong>. This changes the information only: the archived files and the DOI stay the same. Also correct it in your data files, so the next release is right too.</li>
+</ul>
+</div>
+</div>
+</div>
+<p><strong>5. Add the DOIs to your data files</strong></p>
+<p>Finally, you add the DOIs that Zenodo gave your training to your data files. The template then puts them in the citation, the README and on your website, so that everyone who wants to cite your training uses the DOI.</p>
+<ol type="1">
+<li><p>On the Zenodo record of your release, find the two DOIs of your training in the <strong>Versions</strong> box on the right:</p>
+<ul>
+<li><strong>The DOI of this version</strong> is shown below the version you just released, which is highlighted in the list. It belongs to this one release only.</li>
+<li><strong>The DOI of all versions</strong> is under <strong>Cite all versions?</strong>. It stays the same for every release of your repository, and always leads to the latest version.</li>
+</ul>
+<p><a href="images/fair-20-versions.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img src="images/fair-20-versions.png" class="img-fluid" style="width:50.0%" alt="The Versions box on a Zenodo record. Each version in the list has its own DOI. Below the list, it says that you can cite all versions with one DOI, and shows that DOI."></a></p></li>
+<li><p>Open <code>data/course.yml</code> of your training instance. Under <code>reuse</code>, fill in the two DOIs and the date of the release. Write the DOIs exactly as Zenodo shows them, and the date as YYYY-MM-DD. You find the date at the top of the Zenodo record, after <strong>Published</strong>.</p>
+<p><a href="images/fair-21-doitobranch.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img src="images/fair-21-doitobranch.png" class="img-fluid" style="width:90.0%" alt="The reuse part of data/course.yml of a training instance, with doi, version_doi and release_date filled in."></a></p>
+<p>Leave the other fields under <code>reuse</code> as they are. Save the file.</p></li>
+<li><p>Open <code>landing/data/course.yml</code>. Add the DOI <strong>of all versions</strong> and the release date. Save the file.</p>
+<p><a href="images/fair-22-doitomain.png" class="lightbox" data-gallery="quarto-lightbox-gallery-20"><img src="images/fair-22-doitomain.png" class="img-fluid" style="width:90.0%" alt="The reuse part of landing/data/course.yml, with doi and release_date filled in."></a></p></li>
+<li><p>Commit and push your changes. The landing page shows the DOI as soon as it has been published again.</p></li>
+<li><p>To show the DOI on the website of your training instance too, publish it again with the next release tag, for example <code>v2706.2</code> (see <a href="./training-instances.html#publish">Publish a training instance</a>). You don’t need to make a new release on GitHub for this.</p></li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Why isn’t the DOI in the release on Zenodo?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Zenodo only creates the DOI after you publish the release. So the release that Zenodo archived can’t contain its own DOI yet. That’s normal, and nothing to worry about: the Zenodo record itself shows the DOI, and your repository and website show it from now on.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="new-training-instances" class="level2" data-number="9.4">
+<h2 data-number="9.4" data-anchor-id="new-training-instances"><span class="header-section-number">9.4</span> New training instances</h2>
+<p>When you give your training again, you prepare a new training instance, as described in <a href="./training-instances.html#prepare-the-next-training-instance">Training instances</a>. Each training instance that you release through GitHub becomes a new version of your training on Zenodo, with its own DOI.</p>
+<p>Your training then has two kinds of DOI:</p>
+<ul>
+<li><strong>The DOI of all versions</strong> stays the same for every training instance. It always leads to the latest one.</li>
+<li><strong>The DOI of this version</strong> is different for each training instance.</li>
+</ul>
+<p>For example, Introduction to R is given in June and again in November:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 30%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>In <code>data/course.yml</code>, under <code>reuse</code></th>
+<th>June: release <code>v2706.1</code></th>
+<th>November: release <code>v2711.1</code></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>doi</code>: the DOI of all versions</td>
+<td><code>10.5281/zenodo.1111111</code></td>
+<td><code>10.5281/zenodo.1111111</code>, the same</td>
+</tr>
+<tr class="even">
+<td><code>version_doi</code>: the DOI of this version</td>
+<td><code>10.5281/zenodo.2222222</code></td>
+<td>First empty, then <code>10.5281/zenodo.3333333</code></td>
+</tr>
+<tr class="odd">
+<td><code>release_date</code></td>
+<td><code>2027-06-01</code></td>
+<td>First empty, then <code>2027-11-15</code></td>
+</tr>
+</tbody>
+</table>
+<p>Preparing a new training instance is like making a new document by updating last year’s: everything from the old one stays, including its DOIs. So for the November training instance:</p>
+<ol type="1">
+<li>You start preparing November in the main folder, which still has June’s DOI of this version and release date.</li>
+<li>You <a href="#empty-the-old-dois">empty</a> <code>version_doi</code> and <code>release_date</code>, because they belong to June. Keep <code>doi</code>.</li>
+<li>You <a href="#publish-the-new-instance">publish</a> the November training instance on Zenodo, which gives it its own DOI.</li>
+<li>You fill in that new DOI and the release date.</li>
+</ol>
+<section id="empty-the-old-dois" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="empty-the-old-dois">Empty the DOIs of the earlier instance</h3>
+<p>When you start preparing your new training instance, as described in <a href="./training-instances.html#prepare-the-next-training-instance">Training instances</a>, <code>data/course.yml</code> still has the DOIs of the earlier training instance. Empty them before you make a release of your new instance:</p>
+<ol type="1">
+<li><p>Open <code>data/course.yml</code>. Under <code>reuse</code>:</p>
+<ul>
+<li><strong>Keep</strong> <code>doi</code>, the DOI of all versions.</li>
+<li><strong>Empty</strong> <code>version_doi</code> and <code>release_date</code>, so they look like this: <code>version_doi: ""</code> and <code>release_date: ""</code>.</li>
+<li><strong>Empty</strong> <code>version</code> too, if you filled it in for the earlier instance. The template then uses <code>instance</code> from <code>data/website.yml</code>, for example <code>2711</code>.</li>
+</ul>
+<p><a href="images/fair-23-emptydois.png" class="lightbox" data-gallery="quarto-lightbox-gallery-21"><img src="images/fair-23-emptydois.png" class="img-fluid" style="width:90.0%" alt="The reuse part of data/course.yml of a new training instance, with doi filled in, and version_doi and release_date empty."></a></p></li>
+<li><p>Check the rest of the FAIR information for this training instance, as described in <a href="#fairification-your-part">FAIRification: your part</a>. The team often changes between training instances, so check the authors and their ORCIDs in <code>data/team.yml</code> in particular.</p></li>
+<li><p>Save, commit and push your changes.</p></li>
+</ol>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This doesn’t change anything for your earlier training instances: their release tags and releases never change. Their DOIs stay as they are, so the earlier releases can still be found and cited.</p>
+</div>
+</div>
+</section>
+<section id="publish-the-new-instance" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="publish-the-new-instance">Publish the new training instance</h3>
+<p>Your new training instance is now ready to publish. Zenodo is already connected to your repository, so you can skip the first two steps of <a href="#publish-on-zenodo">Publish on Zenodo</a>.</p>
+<ol type="1">
+<li><p>Publish the new training instance with its release tag, for example <code>v2711.1</code>, as described in <a href="./training-instances.html#publish">Publish a training instance</a>.</p></li>
+<li><p>Create a release on GitHub, as described in step 3 of <a href="#publish-on-zenodo">Publish on Zenodo</a>. Choose the release tag of your new training instance, for example <code>v2711.1</code>.</p></li>
+<li><p>Check the release on Zenodo, as described in step 4. Zenodo adds it as a new version of your training, at the top of the list in the <strong>Versions</strong> box.</p>
+<p><a href="images/fair-24-zenodonewinstance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img src="images/fair-24-zenodonewinstance.png" class="img-fluid" alt="The Versions box on the Zenodo record of Introduction to R, with two versions: 2711 at the top, and 2706 below it. Under Cite all versions, the DOI of all versions is the same as before."></a></p></li>
+<li><p>Add the DOI of this version and the release date to <code>data/course.yml</code>, as described in step 5. Keep the DOI of all versions as it is.</p>
+<p><a href="images/fair-25-adddois.png" class="lightbox" data-gallery="quarto-lightbox-gallery-23"><img src="images/fair-25-adddois.png" class="img-fluid" alt="The reuse part of data/course.yml of the November 2027 training instance, with doi unchanged, and version_doi and release_date filled in for the new release."></a></p></li>
+</ol>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Show the page footer (set in _quarto.yml) as a card in the content
+// column, directly below the links to the previous and next chapter.
+document.addEventListener("DOMContentLoaded", function () {
+  var text = document.querySelector(".nav-footer .nav-footer-center");
+  var navigation = document.querySelector("nav.page-navigation");
+
+  if (!text || !navigation) {
+    return;
+  }
+
+  var card = document.createElement("div");
+  card.className = "guide-page-footer";
+  card.innerHTML = text.innerHTML;
+  navigation.insertAdjacentElement("afterend", card);
+
+  document.body.classList.add("has-guide-page-footer");
+});
+</script>
+
+
+<script>
+// Clearer browser tab titles: "User Guide: <chapter>" on the chapter
+// pages, and the full name of the guide on the start page.
+document.addEventListener("DOMContentLoaded", function () {
+  var chapter = document.querySelector("h1.title .chapter-title");
+  var isStartPage = document.body.classList.contains("intro-page");
+
+  if (chapter && !isStartPage) {
+    document.title = "User Guide: " + chapter.textContent.trim();
+  } else {
+    document.title = "Training Webpage Template – User Guide";
+  }
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./instance-pages-content.html" class="pagination-link" aria-label="Instance pages - Content">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Instance pages - Content</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>This User Guide is maintained by the SciLifeLab Training Hub.<br> Questions, problems or ideas for improving the guide? <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template-user-guide/issues">Open an issue for the guide</a>. Questions, problems or ideas for improving the template? <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template/issues">Open an issue for the template</a>. Or email us at <a href="mailto:training@scilifelab.se">training@scilifelab.se</a>.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>
