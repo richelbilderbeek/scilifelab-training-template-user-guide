@@ -544,7 +544,7 @@ Note
 <ol type="1">
 <li><p>Go to your repository on GitHub. In the sidebar on the right, under <strong>Releases</strong>, click <strong>Create a new release</strong>.</p>
 <p><a href="images/fair-11-createrelease.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/fair-11-createrelease.png" class="img-fluid" alt="The sidebar of a GitHub repository, with the link Create a new release under Releases."></a></p></li>
-<li><p>Click <strong>Choose a tag</strong>, and choose the latest release tag of your training instance, for example <code>v2706.1</code>. Zenodo archives the repository as it is at this release tag, and shows the tag as the version of your training.</p>
+<li><p>Click <strong>Choose a tag</strong>, and choose the latest release tag of your training instance, for example <code>v2027.06.1</code>. Zenodo archives the repository as it is at this release tag, and shows the tag as the version of your training.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -557,7 +557,7 @@ Note
 </div>
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Choose the release tag you last published the training instance with, so Zenodo archives the materials exactly as they are on its website. For example, if you published the training instance of June 2027 as <code>v2706.1</code>, and then corrected a typo with <code>v2706.2</code>, choose <code>v2706.2</code>.</p>
+<p>Choose the release tag you last published the training instance with, so Zenodo archives the materials exactly as they are on its website. For example, if you published the training instance of June 2027 as <code>v2027.06.1</code>, and then corrected a typo with <code>v2027.06.2</code>, choose <code>v2027.06.2</code>.</p>
 <p>Don’t type a new tag here: GitHub would then create it from the latest version of <strong>main</strong>, which may already contain changes for your next training instance.</p>
 </div>
 </div>
@@ -614,7 +614,7 @@ Note
 <li><p>Open <code>landing/data/course.yml</code>. Add the DOI <strong>of all versions</strong> and the release date. Save the file.</p>
 <p><a href="images/fair-22-doitomain.png" class="lightbox" data-gallery="quarto-lightbox-gallery-20"><img src="images/fair-22-doitomain.png" class="img-fluid" style="width:90.0%" alt="The reuse part of landing/data/course.yml, with doi and release_date filled in."></a></p></li>
 <li><p>Commit and push your changes. The landing page shows the DOI as soon as it has been published again.</p></li>
-<li><p>To show the DOI on the website of your training instance too, publish it again with the next release tag, for example <code>v2706.2</code> (see <a href="./training-instances.html#publish">Publish a training instance</a>). You don’t need to make a new release on GitHub for this.</p></li>
+<li><p>To show the DOI on the website of your training instance too, publish it again with the next release tag, for example <code>v2027.06.2</code> (see <a href="./training-instances.html#publish">Publish a training instance</a>). You don’t need to make a new release on GitHub for this.</p></li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
@@ -652,8 +652,8 @@ Note
 <thead>
 <tr class="header">
 <th>In <code>data/course.yml</code>, under <code>reuse</code></th>
-<th>June: release <code>v2706.1</code></th>
-<th>November: release <code>v2711.1</code></th>
+<th>June: release <code>v2027.06.1</code></th>
+<th>November: release <code>v2027.11.1</code></th>
 </tr>
 </thead>
 <tbody>
@@ -713,8 +713,8 @@ Important
 <h3 class="unnumbered" data-anchor-id="publish-the-new-instance">Publish the new training instance</h3>
 <p>Your new training instance is now ready to publish. Zenodo is already connected to your repository, so you can skip the first two steps of <a href="#publish-on-zenodo">Publish on Zenodo</a>.</p>
 <ol type="1">
-<li><p>Publish the new training instance with its release tag, for example <code>v2711.1</code>, as described in <a href="./training-instances.html#publish">Publish a training instance</a>.</p></li>
-<li><p>Create a release on GitHub, as described in step 3 of <a href="#publish-on-zenodo">Publish on Zenodo</a>. Choose the release tag of your new training instance, for example <code>v2711.1</code>.</p></li>
+<li><p>Publish the new training instance with its release tag, for example <code>v2027.11.1</code>, as described in <a href="./training-instances.html#publish">Publish a training instance</a>.</p></li>
+<li><p>Create a release on GitHub, as described in step 3 of <a href="#publish-on-zenodo">Publish on Zenodo</a>. Choose the release tag of your new training instance, for example <code>v2027.11.1</code>.</p></li>
 <li><p>Check the release on Zenodo, as described in step 4. Zenodo adds it as a new version of your training, at the top of the list in the <strong>Versions</strong> box.</p>
 <p><a href="images/fair-24-zenodonewinstance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img src="images/fair-24-zenodonewinstance.png" class="img-fluid" alt="The Versions box on the Zenodo record of Introduction to R, with two versions: 2711 at the top, and 2706 below it. Under Cite all versions, the DOI of all versions is the same as before."></a></p></li>
 <li><p>Add the DOI of this version and the release date to <code>data/course.yml</code>, as described in step 5. Keep the DOI of all versions as it is.</p>

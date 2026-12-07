@@ -308,7 +308,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="callout-body-container callout-body">
 <p>In self-paced training, participants start whenever they like, so there is no “time the training is given”. Instead, think of a training instance as a <strong>version</strong> of your materials:</p>
 <ul>
-<li><strong>Start a new training instance when you update the materials substantially</strong>, for example a new module or a revised structure. Small fixes, such as typos, go into the current training instance: publish it again with the next release tag, for example <code>v2705.2</code>.</li>
+<li><strong>Start a new training instance when you update the materials substantially</strong>, for example a new module or a revised structure. Small fixes, such as typos, go into the current training instance: publish it again with the next release tag, for example <code>v2027.05.2</code>.</li>
 <li><strong>Earlier versions stay available.</strong> Only the latest version is online, but participants who started with an earlier version can still find the materials they began with, as its release tag on GitHub, linked from the landing page.</li>
 </ul>
 </div>
@@ -380,12 +380,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td>May 2027</td>
 <td><code>2705</code></td>
-<td><code>v2705.1</code></td>
+<td><code>v2027.05.1</code></td>
 </tr>
 <tr class="even">
 <td>November 2027</td>
 <td><code>2711</code></td>
-<td><code>v2711.1</code></td>
+<td><code>v2027.11.1</code></td>
 </tr>
 </tbody>
 </table>
@@ -440,7 +440,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="publish" class="level2" data-number="6.3">
 <h2 data-number="6.3" data-anchor-id="publish"><span class="header-section-number">6.3</span> Publish a training instance</h2>
 <p>When you push a change to a training instance, GitHub builds it to check that it works, but doesn’t publish it yet. You decide when your training instance is ready to be seen, for example when you open registration, and publish it with a <strong>release tag</strong>.</p>
-<p>You can publish the same training instance as often as you like: each time with the next number, for example <code>v2706.1</code>, then <code>v2706.2</code>. Each time, its website is replaced by the version at the new tag.</p>
+<p>You can publish the same training instance as often as you like: each time with the next number, for example <code>v2027.06.1</code>, then <code>v2027.06.2</code>. Each time, its website is replaced by the version at the new tag.</p>
 <p>Publishing a training instance also removes the website of any other training instance, such as the example <strong>0000</strong> or the training instance before it: only the current training instance is online.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -460,7 +460,7 @@ Note
 <li>Commit and push all your changes, and wait until GitHub has finished building them: on GitHub, under <strong>Actions</strong>, the last run of <strong>deploy-instance</strong> has a green check.</li>
 <li>In VS Code, click <strong>Synchronize Changes</strong> in the bottom-left corner. GitHub updates a few files by itself after each change, such as <code>CITATION.cff</code>. This way, your release tag includes them.</li>
 <li>Press <strong>Cmd+Shift+P</strong> (macOS) or <strong>Ctrl+Shift+P</strong> (Windows and Linux), type <code>Git: Create Tag</code>, and press <strong>Enter</strong>.</li>
-<li>Type the release tag, for example <code>v2706.1</code>, and press <strong>Enter</strong>. VS Code then asks for a message: type a short description, such as <code>June 2027</code>, or leave it empty, and press <strong>Enter</strong>.</li>
+<li>Type the release tag, for example <code>v2027.06.1</code>, and press <strong>Enter</strong>. VS Code then asks for a message: type a short description, such as <code>June 2027</code>, or leave it empty, and press <strong>Enter</strong>.</li>
 <li>Press <strong>Cmd+Shift+P</strong> or <strong>Ctrl+Shift+P</strong> again, type <code>Git: Push Tags</code>, and press <strong>Enter</strong>. This sends the release tag to GitHub.</li>
 <li>On GitHub, under <strong>Actions</strong>, wait until the run of <strong>deploy-instance</strong> for your tag, and then <strong>pages build and deployment</strong>, have a green check.</li>
 </ol>
@@ -478,8 +478,8 @@ Note
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> tag v2706.1</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push origin v2706.1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> tag v2027.06.1</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push origin v2027.06.1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div>
@@ -495,7 +495,7 @@ Note
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Click the run to see the error message. Most often, the year and month in the release tag don’t match <code>instance</code> in <code>data/website.yml</code>, for example the tag <code>v2607.1</code> for the training instance <code>"2706"</code>. A tag for an earlier training instance is refused too, because only the current one is published. Delete the tag, and make a new one with the right name:</p>
+<p>Click the run to see the error message. Most often, the year and month in the release tag don’t match <code>instance</code> in <code>data/website.yml</code>, for example the tag <code>v2027.07.1</code> for the training instance <code>"2706"</code>. A tag for an earlier training instance is refused too, because only the current one is published. Delete the tag, and make a new one with the right name:</p>
 <ol type="1">
 <li>In VS Code, press <strong>Cmd+Shift+P</strong> or <strong>Ctrl+Shift+P</strong>, type <code>Git: Delete Tag</code>, and choose the wrong tag.</li>
 <li>On GitHub, click <strong>Tags</strong> on your repository’s main page (next to the branch name), click the wrong tag, and delete it.</li>
@@ -572,13 +572,13 @@ Important
 </div>
 </div></li>
 <li><p>Commit and push your changes.</p></li>
-<li><p>When the new training instance is ready, publish it with its first release tag, for example <code>v2711.1</code>, as described in <a href="#publish">Publish a training instance</a>. Its website replaces the website of the previous training instance.</p></li>
+<li><p>When the new training instance is ready, publish it with its first release tag, for example <code>v2027.11.1</code>, as described in <a href="#publish">Publish a training instance</a>. Its website replaces the website of the previous training instance.</p></li>
 <li><p>Open <code>landing/data/instances.yml</code>.</p></li>
 <li><p>Add the new training instance: copy the entry of the current one, paste it at the top of the list, and change <code>slug</code>, <code>label</code>, <code>instance_url</code> and <code>sort_key</code>. Add a registration URL if registration is open.</p></li>
 <li><p>Make the new training instance the current one. In the entry of the previous training instance:</p>
 <ul>
 <li>change <code>status: current</code> to <code>status: previous</code>, and <code>show_in_hero: true</code> to <code>show_in_hero: false</code>;</li>
-<li>change <code>instance_url</code> to its latest release tag on GitHub, for example <code>"https://github.com/ORGANISATION/REPOSITORY-NAME/tree/v2706.2"</code>: its website is no longer online. You find the address on GitHub: click <strong>Tags</strong>, click the tag, and copy the address from your browser.</li>
+<li>change <code>instance_url</code> to its latest release tag on GitHub, for example <code>"https://github.com/ORGANISATION/REPOSITORY-NAME/tree/v2027.06.2"</code>: its website is no longer online. You find the address on GitHub: click <strong>Tags</strong>, click the tag, and copy the address from your browser.</li>
 </ul>
 <p><a href="images/instance-15-nexttraininginstance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="images/instance-15-nexttraininginstance.png" class="img-fluid" style="width:45.0%" alt="Screenshot: landing/data/instances.yml with a new november 2027 training instance added."></a></p>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -625,12 +625,12 @@ Note
 <tr class="even">
 <td>Publish a training instance</td>
 <td>VS Code, Command Palette (<strong>Cmd/Ctrl+Shift+P</strong>)</td>
-<td>Sync changes, then <strong>Git: Create Tag</strong> with a tag such as <code>v2706.1</code>, then <strong>Git: Push Tags</strong></td>
+<td>Sync changes, then <strong>Git: Create Tag</strong> with a tag such as <code>v2027.06.1</code>, then <strong>Git: Push Tags</strong></td>
 </tr>
 <tr class="odd">
 <td>Publish it again after a change</td>
 <td>VS Code, Command Palette</td>
-<td>Create and push the next tag, for example <code>v2706.2</code></td>
+<td>Create and push the next tag, for example <code>v2027.06.2</code></td>
 </tr>
 <tr class="even">
 <td>Add your first instance to the landing page</td>
