@@ -25,7 +25,7 @@ citable and easy to reuse.
 
 The published User Guide is available at:
 
-**[SciLifeLab Training Webpage Template User Guide](https://scilifelab-training.github.io/scilifelab-training-template-user-guide/)**
+**[SciLifeLab Training Webpage Template User Guide](https://richelbilderbeek.github.io/scilifelab-training-template-user-guide/)**
 
 The guide explains, step by step, how to:
 
