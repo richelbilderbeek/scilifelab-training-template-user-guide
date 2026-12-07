@@ -71,7 +71,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./landing-page.html" rel="next">
+<link href="./training-instances.html" rel="next">
 <link href="./workflow.html" rel="prev">
 <link href="./images/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
@@ -183,32 +183,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./landing-page.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Landing page</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./training-instances.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Training instances</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Training instances</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./instance-pages-data-files.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Instance pages - Data files</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Instance pages - Data files</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./instance-pages-content.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Instance pages - Content</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Instance pages - Content</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fairification.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
   </div>
 </li>
     </ul>
@@ -221,12 +215,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#two-parts" id="toc-two-parts" class="nav-link active" data-scroll-target="#two-parts"><span class="header-section-number">4.1</span> Two parts</a></li>
-  <li><a href="#one-training-instance" id="toc-one-training-instance" class="nav-link" data-scroll-target="#one-training-instance"><span class="header-section-number">4.2</span> One training instance</a></li>
-  <li><a href="#three-kinds-of-files" id="toc-three-kinds-of-files" class="nav-link" data-scroll-target="#three-kinds-of-files"><span class="header-section-number">4.3</span> Three kinds of files</a></li>
-  <li><a href="#files-of-the-landing-page" id="toc-files-of-the-landing-page" class="nav-link" data-scroll-target="#files-of-the-landing-page"><span class="header-section-number">4.4</span> Files of the landing page</a></li>
-  <li><a href="#files-of-the-training-instance" id="toc-files-of-the-training-instance" class="nav-link" data-scroll-target="#files-of-the-training-instance"><span class="header-section-number">4.5</span> Files of the training instance</a></li>
-  <li><a href="#data-files" id="toc-data-files" class="nav-link" data-scroll-target="#data-files"><span class="header-section-number">4.6</span> Data files</a></li>
+  <li><a href="#one-training-instance" id="toc-one-training-instance" class="nav-link active" data-scroll-target="#one-training-instance"><span class="header-section-number">4.1</span> One website, one training instance</a></li>
+  <li><a href="#three-kinds-of-files" id="toc-three-kinds-of-files" class="nav-link" data-scroll-target="#three-kinds-of-files"><span class="header-section-number">4.2</span> Three kinds of files</a></li>
+  <li><a href="#files-and-folders" id="toc-files-and-folders" class="nav-link" data-scroll-target="#files-and-folders"><span class="header-section-number">4.3</span> Files and folders</a></li>
+  <li><a href="#data-files" id="toc-data-files" class="nav-link" data-scroll-target="#data-files"><span class="header-section-number">4.4</span> Data files</a></li>
   </ul>
 </nav>
     </div>
@@ -252,24 +244,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>You now know how to make a change to your training website by changing data files in your training repository, and how to publish it. Before you replace all the template data with your training’s data and add your training materials, it helps to know how your repository is organised.<br>
-This chapter shows where each part of your website lives in the repository, so you always know where to make a change.</p>
+<p>You now know how to make a change to your training website by changing data files in your training repository, and how to publish it. Before you replace all the template data with your training’s data and add your training materials, it helps to know how your repository is organised. This chapter shows where each part of your website lives in the repository, so you always know where to make a change.</p>
 <p>You will learn about:</p>
 <ul>
-<li>the <strong>two parts</strong> of your repository: the landing page, and the training instance;</li>
-<li><strong>one training instance</strong>: why only the current one is online;</li>
-<li>the <strong>files and folders</strong> of each part: which ones you change, which ones are updated automatically, and which ones to leave alone;</li>
+<li><strong>one website, one training instance</strong>: what your repository holds, and what is online;</li>
+<li>the <strong>files and folders</strong>: which ones you change, which ones are updated automatically, and which ones to leave alone;</li>
 <li>the <strong>data files</strong>: the files you fill in to build your website.</li>
 </ul>
-<section id="two-parts" class="level2" data-number="4.1">
-<h2 data-number="4.1" data-anchor-id="two-parts"><span class="header-section-number">4.1</span> Two parts</h2>
-<p>Your training repository holds two parts of your website. Both are in the same branch, <strong>main</strong>, so everything you work on is in one place:</p>
-<ul>
-<li><p>The <strong><code>landing</code> folder</strong> holds the <strong>landing page</strong>: the general page about your training, with its description, learning outcomes and team, and a link to the current training instance.</p>
-<p><a href="images/structure-02-landingpage.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/structure-02-landingpage.png" class="img-fluid" style="width:60.0%" alt="Screenshot: landing page."></a></p></li>
-<li><p><strong>Everything outside the <code>landing</code> folder</strong> (the main folder of your repository) holds the <strong>training instance</strong>: the website for the current time the training is given, with its dates, schedule, practical information, team and training materials. A new repository made from the template comes with an example training instance, <strong>000000</strong>.</p>
-<p><a href="images/structure-03-instancepage.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/structure-03-instancepage.png" class="img-fluid" style="width:60.0%" alt="Screenshot: training instance page."></a></p></li>
-</ul>
+<section id="one-training-instance" class="level2" data-number="4.1">
+<h2 data-number="4.1" data-anchor-id="one-training-instance"><span class="header-section-number">4.1</span> One website, one training instance</h2>
+<p>Your repository holds the website of your training. It shows <strong>one</strong> training instance: the current time your training is given, with its dates, schedule, practical information, team and training materials. A new repository made from the template comes with an example training instance, <strong>000000</strong>.</p>
+<p><a href="images/structure-03-instancepage.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/structure-03-instancepage.png" class="img-fluid" style="width:60.0%" alt="Screenshot: the overview page of the training website."></a></p>
+<p>Everything you work on is in one branch, <strong>main</strong>, and what is on <strong>main</strong> is what is online: every change you push is published. When you give your training again, you don’t make a copy: you update the same files for the next training instance (see <a href="./training-instances.html#start-the-next-training-instance">Training instances</a>).</p>
 <p>Your repository has one more branch, <strong>gh-pages</strong>. It holds the <strong>published website</strong>: the finished pages that visitors see. GitHub builds them from <strong>main</strong> and updates this branch automatically.</p>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -284,41 +270,6 @@ Important
 <p>Never edit the <strong>gh-pages</strong> branch yourself. GitHub updates it automatically.</p>
 </div>
 </div>
-</section>
-<section id="one-training-instance" class="level2" data-number="4.2">
-<h2 data-number="4.2" data-anchor-id="one-training-instance"><span class="header-section-number">4.2</span> One training instance</h2>
-<p>Your repository always holds <strong>one</strong> training instance: the current one. What is on <strong>main</strong> is what is online: every change you push is published. When you give your training again, you don’t make a copy: you update the same files for the next training instance, and its website replaces the previous one (see <a href="./training-instances.html#start-the-next-training-instance">Training instances</a>).</p>
-<section id="an-example" class="level3 unnumbered">
-<h3 class="unnumbered" data-anchor-id="an-example">An example</h3>
-<p>This is what a repository looks like for a training that was given in May 2027, and is now being prepared for November 2027:</p>
-<pre class="text"><code>Your repository
-│
-├── main               What you work on, and what is online.
-│   ├── landing/       The landing page, with a link to the current
-│   │                  training instance.
-│   └── (the rest)     The training instance of November 2027.
-│
-└── gh-pages           The published website: the landing page and the
-                       current training instance. Updated automatically.</code></pre>
-<p>In this repository, you would work on these parts:</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>I want to…</th>
-<th>I work on…</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Change the landing page</td>
-<td>The <code>landing</code> folder</td>
-</tr>
-<tr class="even">
-<td>Prepare the November 2027 training</td>
-<td>The main folder</td>
-</tr>
-</tbody>
-</table>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -333,9 +284,8 @@ Important
 </div>
 </div>
 </section>
-</section>
-<section id="three-kinds-of-files" class="level2" data-number="4.3">
-<h2 data-number="4.3" data-anchor-id="three-kinds-of-files"><span class="header-section-number">4.3</span> Three kinds of files</h2>
+<section id="three-kinds-of-files" class="level2" data-number="4.2">
+<h2 data-number="4.2" data-anchor-id="three-kinds-of-files"><span class="header-section-number">4.2</span> Three kinds of files</h2>
 <p>When you open your repository in VS Code, you see many files and folders. Most of these you never have to edit, you only have to work with a few of them. The files fall into three groups:</p>
 <table class="caption-top table">
 <colgroup>
@@ -382,69 +332,9 @@ Tip
 </div>
 </div>
 </section>
-<section id="files-of-the-landing-page" class="level2" data-number="4.4">
-<h2 data-number="4.4" data-anchor-id="files-of-the-landing-page"><span class="header-section-number">4.4</span> Files of the landing page</h2>
-<p>Everything for your training’s landing page lives in the <code>landing</code> folder. The table below explains what each file and folder is for, and whether you edit it ✏️, it’s updated automatically 🔄, or you can leave it alone 🔒.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 52%">
-<col style="width: 15%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>File or folder</th>
-<th>What it contains</th>
-<th style="text-align: center;">Kind of file</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><code>landing/data/course.yml</code></td>
-<td>The title, description, learning outcomes, etc. of your training as a whole</td>
-<td style="text-align: center;">✏️</td>
-</tr>
-<tr class="even">
-<td><code>landing/data/team.yml</code></td>
-<td>The people behind the training: its founders and contributors</td>
-<td style="text-align: center;">✏️</td>
-</tr>
-<tr class="odd">
-<td><code>landing/data/website.yml</code></td>
-<td>The logos, button texts and footer of the landing page</td>
-<td style="text-align: center;">✏️</td>
-</tr>
-<tr class="even">
-<td><code>landing/img/</code></td>
-<td>The images and logos used on the landing page</td>
-<td style="text-align: center;">✏️</td>
-</tr>
-<tr class="odd">
-<td><code>landing/_generated/</code></td>
-<td>The sections of the landing page, built from your data files</td>
-<td style="text-align: center;">🔄</td>
-</tr>
-<tr class="even">
-<td><code>landing/index.qmd</code>, <code>landing/_sections/</code></td>
-<td>The building blocks that put the landing page together</td>
-<td style="text-align: center;">🔒</td>
-</tr>
-<tr class="odd">
-<td><code>landing/styles.css</code></td>
-<td>The look of the landing page: colours, fonts and layout</td>
-<td style="text-align: center;">🔒</td>
-</tr>
-<tr class="even">
-<td><code>landing/_quarto.yml</code></td>
-<td>Settings for Quarto</td>
-<td style="text-align: center;">🔒</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="files-of-the-training-instance" class="level2" data-number="4.5">
-<h2 data-number="4.5" data-anchor-id="files-of-the-training-instance"><span class="header-section-number">4.5</span> Files of the training instance</h2>
-<p>Everything outside the <code>landing</code> folder belongs to the training instance: its information pages, your training materials, notes for instructors who teach or reuse the training, and the files that describe your repository on GitHub and Zenodo.</p>
+<section id="files-and-folders" class="level2" data-number="4.3">
+<h2 data-number="4.3" data-anchor-id="files-and-folders"><span class="header-section-number">4.3</span> Files and folders</h2>
+<p>Your repository holds the pages of your website, your training materials, notes for instructors who teach or reuse the training, and the files that describe your repository on GitHub and Zenodo.</p>
 <p>The table below explains what each one is for, and whether you edit it ✏️, it’s updated automatically 🔄, or you can leave it alone 🔒.</p>
 <table class="caption-top table">
 <colgroup>
@@ -462,12 +352,12 @@ Tip
 <tbody>
 <tr class="odd">
 <td><code>data/course.yml</code></td>
-<td>The title, dates, location and description of this training instance, and how others may reuse and cite it (required)</td>
+<td>The title, dates, location, description, learning outcomes and topics of the training, and how others may reuse and cite it (required)</td>
 <td style="text-align: center;">✏️</td>
 </tr>
 <tr class="even">
 <td><code>data/team.yml</code></td>
-<td>The organisers, instructors and helpers (required)</td>
+<td>The founders, training leads, instructors and contributors (required)</td>
 <td style="text-align: center;">✏️</td>
 </tr>
 <tr class="odd">
@@ -547,7 +437,7 @@ Tip
 </tr>
 <tr class="even">
 <td><code>scripts/</code>, <code>tests/</code></td>
-<td>The scripts that build the website (also the landing page), and the tests that check them</td>
+<td>The scripts that build the website, and the tests that check them</td>
 <td style="text-align: center;">🔒</td>
 </tr>
 <tr class="odd">
@@ -572,22 +462,22 @@ Tip
 </tr>
 </tbody>
 </table>
-<p>When you preview your website, a few more folders appear on your computer: <code>_site/</code> and <code>landing/_site/</code> (the websites themselves), <code>.quarto/</code> and <code>.venv/</code> (your environment). They are listed in <code>.gitignore</code>, so they are never uploaded to GitHub, and you can ignore them.</p>
+<p>When you preview your website, a few more folders appear on your computer: <code>_site/</code> (the website itself), <code>.quarto/</code> and <code>.venv/</code> (your environment). They are listed in <code>.gitignore</code>, so they are never uploaded to GitHub, and you can ignore them.</p>
 </section>
-<section id="data-files" class="level2" data-number="4.6">
-<h2 data-number="4.6" data-anchor-id="data-files"><span class="header-section-number">4.6</span> Data files</h2>
-<p>As the tables above show, most of the files you edit, for the landing page as well as for the training instance, are <strong>data files</strong>: the files ending in <code>.yml</code> in the <code>data</code> folders.</p>
+<section id="data-files" class="level2" data-number="4.4">
+<h2 data-number="4.4" data-anchor-id="data-files"><span class="header-section-number">4.4</span> Data files</h2>
+<p>As the table above shows, most of the files you edit are <strong>data files</strong>: the files ending in <code>.yml</code> in the <code>data</code> folder.</p>
 <section id="what-you-see-in-a-data-file" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="what-you-see-in-a-data-file">What you see in a data file</h3>
-<p>When you open a data file, for example <code>landing/data/course.yml</code>, you see three kinds of text. VS Code shows each in its own colour:</p>
-<p><a href="images/structure-06-courseyml.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/structure-06-courseyml.png" class="img-fluid" style="width:90.0%" alt="The top of data/course.yml in VS Code, with explanations in grey, field names in green and values in blue."></a></p>
+<p>When you open a data file, for example <code>data/course.yml</code>, you see three kinds of text. VS Code shows each in its own colour:</p>
+<p><a href="images/structure-06-courseyml.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/structure-06-courseyml.png" class="img-fluid" style="width:90.0%" alt="The top of data/course.yml in VS Code, with explanations in grey, field names in green and values in blue."></a></p>
 <ul>
 <li><strong>Explanations</strong> (grey in the screenshot): lines that start with <code>#</code>. They explain how the file works and what each field does, and don’t appear on your website. You can delete them if you prefer a shorter file, but they are useful to keep while you are getting to know the template.</li>
 <li><strong>Field names</strong> (green): the word before the colon, for example <code>title:</code>. They tell the template where each piece of information goes on your website. <strong>Never change field names.</strong> If you do, the template can’t find that information any more.</li>
 <li><strong>Values</strong> (blue): the text after the colon, usually between quotation marks. <strong>This is what you change.</strong> It is the information that appears on your website.</li>
 </ul>
 <p>For example, in this line:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Training title"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Training title"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><code>title</code> is the field name: leave it as it is. <code>"Training title"</code> is the value: replace it with the title of your training.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -609,23 +499,23 @@ Note
 <ul>
 <li><strong>A single line of text</strong>, between quotation marks:</li>
 </ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Introduction to R"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Introduction to R"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><strong>Several paragraphs</strong>, after <code>|</code>. Start each line with the same number of spaces, and separate paragraphs with an empty line:</li>
 </ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">description</span><span class="kw">: </span><span class="ch">|</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  This training introduces R, a free and widely used programming</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  language for data analysis.</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  Through short demonstrations and hands-on exercises, you learn how to</span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  read, clean, summarise and plot your data.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">description</span><span class="kw">: </span><span class="ch">|</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  This training introduces R, a free and widely used programming</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  language for data analysis.</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  Through short demonstrations and hands-on exercises, you learn how to</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  read, clean, summarise and plot your data.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><strong>A list</strong>: each line starting with <code>-</code> is one item. To add an item, copy a whole line, paste it below, and change the text. To remove an item, delete its whole line:</li>
 </ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">keywords</span><span class="kw">:</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"R"</span></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"Data analysis"</span></span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"Data visualisation"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">keywords</span><span class="kw">:</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"R"</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"Data analysis"</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="kw">-</span><span class="at"> </span><span class="st">"Data visualisation"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="keep-the-layout-as-it-is" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="keep-the-layout-as-it-is">Keep the layout as it is</h3>
@@ -1164,8 +1054,8 @@ document.addEventListener("DOMContentLoaded", function () {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./landing-page.html" class="pagination-link" aria-label="Landing page">
-        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Landing page</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./training-instances.html" class="pagination-link" aria-label="Training instances">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Training instances</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

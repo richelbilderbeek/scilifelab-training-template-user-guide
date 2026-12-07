@@ -183,32 +183,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./landing-page.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Landing page</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./training-instances.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Training instances</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Training instances</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./instance-pages-data-files.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Instance pages - Data files</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Instance pages - Data files</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./instance-pages-content.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Instance pages - Content</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Instance pages - Content</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fairification.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">FAIRification</span></span></a>
   </div>
 </li>
     </ul>
@@ -268,16 +262,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><a href="images/workflow-03-synchronizechanges.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="images/workflow-03-synchronizechanges.png" class="img-fluid" style="width:40.0%" alt="Screenshot: VS Code status bar with the branch name and the Synchronize Changes arrows."></a></p>
 <p>Before you start editing, <strong>always</strong> sync changes so you are working on the lastest version of your repository.</p></li>
 </ol>
-<section id="which-part" class="level3 unnumbered">
-<h3 class="unnumbered" data-anchor-id="which-part">Which part of your website are you working on?</h3>
-<p>Apart from having the latest version, you also need to know which part of your website you’re working on. Your website has two kinds of parts, and your repository keeps each one in its own place:</p>
-<ul>
-<li><strong>The <code>landing</code> folder</strong>: the landing page of your training.</li>
-<li><strong>The main folder</strong> (everything outside <code>landing</code>): the training instance you’re preparing. Your copy of the template comes with an example training instance: <strong>000000</strong>.</li>
-</ul>
-<p>Both are in the same branch of your repository, <strong>main</strong>, so you never have to switch between them: you just open the files in the right folder. The parts are explained in more detail in <a href="./repository-structure.html#two-parts">Repository structure</a>.</p>
-<p>For your first change below, you work on the landing page.</p>
-</section>
 </section>
 <section id="preview-your-website" class="level2" data-number="3.2">
 <h2 data-number="3.2" data-anchor-id="preview-your-website"><span class="header-section-number">3.2</span> Preview your website</h2>
@@ -285,34 +269,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>The preview runs on your own computer, so only you can see it. Nothing is published until you decide to, so you can check every change before your collaborators or training participants see it.</p>
 <section id="start-the-preview" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="start-the-preview">Start the preview</h3>
-<p>To start the preview, open a terminal (<strong>Terminal → New Terminal</strong>, see <a href="./setup.html#open-a-terminal">Open a terminal</a>) and run the command for the part you’re working on:</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 40%">
-<col style="width: 60%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>To preview…</th>
-<th>Run</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>The landing page</td>
-<td><code>python scripts/preview_landing.py</code></td>
-</tr>
-<tr class="even">
-<td>The training instance</td>
-<td><code>python scripts/preview.py</code></td>
-</tr>
-</tbody>
-</table>
-<p>For your first change, preview the landing page:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/preview_landing.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To start the preview, open a terminal (<strong>Terminal → New Terminal</strong>, see <a href="./setup.html#open-a-terminal">Open a terminal</a>) and run:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/preview.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><a href="images/workflow-05-quartopreview.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="images/workflow-05-quartopreview.png" class="img-fluid" alt="Terminal displaying command 'quarto preview'"></a></p>
 <p>Quarto now builds your website. After a few seconds, it automatically opens in your web browser.</p>
-<p><a href="images/workflow-06-previewinbrowser.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="images/workflow-06-previewinbrowser.png" class="img-fluid" style="width:75.0%" alt="Landing page displayed locally in a web browser using Quarto preview."></a></p>
+<p><a href="images/workflow-06-previewinbrowser.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="images/workflow-06-previewinbrowser.png" class="img-fluid" style="width:75.0%" alt="The training website displayed locally in a web browser using Quarto preview."></a></p>
 <p>If it doesn’t open by itself, copy the address shown in the terminal, for example <code>http://localhost:4123/</code>, and paste it into your browser.</p>
 </section>
 <section id="work-with-the-preview-on" class="level3 unnumbered">
@@ -365,10 +326,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="make-a-change" class="level2" data-number="3.3">
 <h2 data-number="3.3" data-anchor-id="make-a-change"><span class="header-section-number">3.3</span> Make a change</h2>
 <p>With the preview running, you will now make your first change: adding the title of your training. You will then publish this change.</p>
-<p>Almost everything on your website comes from the files in the <code>data</code> folders: the training title, dates, team, schedule, and so on. The landing page has its own <code>data</code> folder, inside the <code>landing</code> folder. You change your website by changing these files, without touching any code. How these files are organised is explained in <a href="./repository-structure.html">Repository structure</a>.</p>
+<p>Almost everything on your website comes from the files in the <code>data</code> folder: the training title, dates, team, schedule, and so on. You change your website by changing these files, without touching any code. How these files are organised is explained in <a href="./repository-structure.html">Repository structure</a>.</p>
 <p>To change the title of your training:</p>
 <ol type="1">
-<li><p>In the Explorer panel, open the <code>landing</code> folder, then its <code>data</code> folder, and click <code>course.yml</code>.</p></li>
+<li><p>In the Explorer panel, open the <code>data</code> folder and click <code>course.yml</code>.</p></li>
 <li><p>Scroll down a bit and find the line:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Training title"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>Change the text between the quotation marks to your training’s title, for example:</p>
@@ -400,7 +361,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>You changed only <code>course.yml</code>, but you probably see more files, for example in the <code>landing/_generated</code> folder. That’s expected: while the preview runs, the template updates these files automatically from your data files. Depending on what you change, you may also see <code>README.md</code>, <code>CITATION.cff</code> or <code>.zenodo.json</code>.</p>
+<p>You changed only <code>course.yml</code>, but you probably see more files, for example in the <code>_generated</code> folder. That’s expected: while the preview runs, the template updates these files automatically from your data files. Depending on what you change, you may also see <code>README.md</code>, <code>CITATION.cff</code> or <code>.zenodo.json</code>.</p>
 <p>Always commit <strong>all</strong> changed files together.</p>
 </div>
 </div></li>
@@ -439,25 +400,25 @@ Note
 <div class="callout-body-container callout-body">
 <p><strong>Before</strong> you commit, you can undo all changes to a file: in the Source Control panel, hover over the file and click the curved arrow (<strong>Discard Changes</strong>). The file goes back to how it was at your last commit.</p>
 <p><a href="images/workflow-16-discardchanges.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img src="images/workflow-16-discardchanges.png" class="img-fluid" style="width:35.0%" alt="Screenshot: Discard Changes button."></a></p>
-<p>You only need to do this for the files you changed yourself, such as <code>data/course.yml</code>. The files the template updates automatically, for example in the <code>landing/_generated</code> folder, go back by themselves: as soon as you discard your own change, the preview rebuilds them, and they disappear from the list after a few seconds.</p>
-<p>This only works while the preview is running. If they are still listed, start the preview (<code>python scripts/preview_landing.py</code> or <code>python scripts/preview.py</code>) and wait a few seconds.</p>
+<p>You only need to do this for the files you changed yourself, such as <code>data/course.yml</code>. The files the template updates automatically, for example in the <code>_generated</code> folder, go back by themselves: as soon as you discard your own change, the preview rebuilds them, and they disappear from the list after a few seconds.</p>
+<p>This only works while the preview is running. If they are still listed, start the preview (<code>python scripts/preview.py</code>) and wait a few seconds.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="check-the-published-website" class="level2" data-number="3.5">
 <h2 data-number="3.5" data-anchor-id="check-the-published-website"><span class="header-section-number">3.5</span> Check the published website</h2>
-<p>After you push your changes to GitHub, GitHub rebuilds your website and publishes it by itself. This usually takes one or two minutes. What is on <strong>main</strong> is what is online: this goes for the landing page as well as the training instance.</p>
+<p>After you push your changes to GitHub, GitHub rebuilds your website and publishes it by itself. This usually takes one or two minutes. What is on <strong>main</strong> is what is online.</p>
 <p>To follow it on GitHub:</p>
 <ol type="1">
 <li><p>Open your repository on GitHub and click the <strong>Actions</strong> tab.</p>
 <p><a href="images/workflow-17-githubactionstab.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img src="images/workflow-17-githubactionstab.png" class="img-fluid" style="width:75.0%" alt="Screenshot: Github actions tab."></a></p></li>
 <li><p>Wait until both of these show a green checkmark:</p>
 <ul>
-<li><strong>deploy-landing</strong> (or <strong>deploy-instance</strong>, when you changed a training instance): builds your website;</li>
+<li><strong>deploy</strong>: builds your website;</li>
 <li><strong>pages build and deployment</strong>: publishes it.</li>
 </ul>
-<p><a href="images/workflow-18-pagesbuilddeployment.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="images/workflow-18-pagesbuilddeployment.png" class="img-fluid" style="width:75.0%" alt="Screenshot: Actions tab with deploy-landing and pages build and deployment both green."></a></p>
+<p><a href="images/workflow-18-pagesbuilddeployment.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="images/workflow-18-pagesbuilddeployment.png" class="img-fluid" style="width:75.0%" alt="Screenshot: Actions tab with the deploy workflow and pages build and deployment both green."></a></p>
 <p>A yellow dot means it is still running.</p></li>
 <li><p>Open your website with the link under <strong>About</strong> on your repository’s main page, see <a href="./setup.html#about-link">Add the website link to your repository</a>. Still seeing the old version? Wait a minute and refresh the page. Browsers sometimes show an older copy for a short while.</p></li>
 </ol>
@@ -490,42 +451,37 @@ Note
 <td>Click the circular ‘sync changes’ arrows next to <strong>main</strong></td>
 </tr>
 <tr class="odd">
-<td>3. Choose the part</td>
-<td>Explorer panel</td>
-<td>The <code>landing</code> folder for the landing page, the main folder for the training instance</td>
+<td>3. Start the preview</td>
+<td>Terminal (<strong>Terminal → New Terminal</strong>)</td>
+<td>Type <code>python scripts/preview.py</code> and press <strong>Enter</strong></td>
 </tr>
 <tr class="even">
-<td>4. Start the preview</td>
-<td>Terminal (<strong>Terminal → New Terminal</strong>)</td>
-<td>Type <code>python scripts/preview_landing.py</code> (landing page) or <code>python scripts/preview.py</code> (training instance) and press <strong>Enter</strong></td>
+<td>4. Make your changes</td>
+<td>Explorer panel</td>
+<td>Open a file, usually in the <code>data</code> folder. Change only the text after the colon, and save with <strong>Cmd+S</strong> or <strong>Ctrl+S</strong></td>
 </tr>
 <tr class="odd">
-<td>5. Make your changes</td>
-<td>Explorer panel</td>
-<td>Open a file, usually in a <code>data</code> folder. Change only the text after the colon, and save with <strong>Cmd+S</strong> or <strong>Ctrl+S</strong></td>
-</tr>
-<tr class="even">
-<td>6. Stage your changes</td>
+<td>5. Stage your changes</td>
 <td>Source Control panel (left side)</td>
 <td>Hover over <strong>Changes</strong> and click <strong>+</strong> to stage all changed files, including files you didn’t change yourself</td>
 </tr>
-<tr class="odd">
-<td>7. Commit</td>
+<tr class="even">
+<td>6. Commit</td>
 <td>Source Control panel</td>
 <td>Type a short description in <strong>Message</strong> and click <strong>Commit</strong></td>
 </tr>
-<tr class="even">
-<td>8. Push</td>
+<tr class="odd">
+<td>7. Push</td>
 <td>Source Control panel</td>
 <td>Click <strong>Sync Changes</strong></td>
 </tr>
-<tr class="odd">
-<td>9. Check</td>
+<tr class="even">
+<td>8. Check</td>
 <td>GitHub, <strong>Actions</strong> tab</td>
 <td>Wait for the green checkmarks</td>
 </tr>
-<tr class="even">
-<td>10. Stop the preview</td>
+<tr class="odd">
+<td>9. Stop the preview</td>
 <td>Terminal running the preview</td>
 <td>Press <strong>Ctrl+C</strong></td>
 </tr>
