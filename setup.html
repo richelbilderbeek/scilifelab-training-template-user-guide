@@ -379,7 +379,7 @@ Note
 <section id="publish-your-website" class="level2" data-number="2.3">
 <h2 data-number="2.3" data-anchor-id="publish-your-website"><span class="header-section-number">2.3</span> Publish your website</h2>
 <p>Your new repository contains a full copy of the template website. From the files in your repository, GitHub automatically builds your training website, and publishes it at its own web address.</p>
-<p>In this step, you check two settings to make sure your website can be updated and is online, and you add the link to your website to the main page of your repository.</p>
+<p>In this step, you check that your website can be updated, switch it on, and add the link to your website to the main page of your repository.</p>
 <section id="check-that-your-website-can-be-updated" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="check-that-your-website-can-be-updated">Check that your website can be updated</h3>
 <p>Every time you send a change to GitHub, GitHub runs a small automatic process that rebuilds your website. This process needs permission to update the website. The first time, it also creates the <strong>gh-pages</strong> branch, where your published website is kept.</p>
@@ -406,13 +406,17 @@ Note
 </div>
 </div>
 </section>
-<section id="check-that-your-website-is-online" class="level3 unnumbered">
-<h3 class="unnumbered" data-anchor-id="check-that-your-website-is-online">Check that your website is online</h3>
+<section id="switch-on-your-website" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="switch-on-your-website">Switch on your website</h3>
+<p>GitHub has built your website, but doesn’t show it yet: you switch it on once.</p>
 <ol type="1">
 <li><p>In your repository, click <strong>Settings</strong>, then <strong>Pages</strong> in the menu on the left.</p>
 <p><a href="images/setup-04-settings.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/setup-04-settings.png" class="img-fluid" alt="The top of a GitHub repository page, with the Settings tab."></a></p></li>
-<li><p>At the top of the page, look for <strong>Your site is live at</strong>, followed by your website address. It looks like <code>https://ORGANISATION.github.io/REPOSITORY-NAME/</code>, with your organisation (or user name) and repository name filled in.</p>
-<p><a href="images/setup-07-websitelive.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="images/setup-07-websitelive.png" class="img-fluid" alt="The Pages settings of a GitHub repository, with the message Your site is live at, followed by the website address."></a></p></li>
+<li><p>Under <strong>Source</strong>, choose <strong>Deploy from a branch</strong>.</p></li>
+<li><p>Under <strong>Branch</strong>, choose <strong>gh-pages</strong> and <strong>/ (root)</strong>, and click <strong>Save</strong>.</p>
+<p><a href="images/setup-08-deploy.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="images/setup-08-deploy.png" class="img-fluid" alt="The Build and deployment settings on the Pages settings of GitHub, with Deploy from a branch as the source, and the branch gh-pages and the folder / (root) selected."></a></p></li>
+<li><p>Wait a minute or two and refresh the page. At the top, you now see <strong>Your site is live at</strong>, followed by your website address. It looks like <code>https://ORGANISATION.github.io/REPOSITORY-NAME/</code>, with your organisation (or user name) and repository name filled in.</p>
+<p><a href="images/setup-07-websitelive.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/setup-07-websitelive.png" class="img-fluid" alt="The Pages settings of a GitHub repository, with the message Your site is live at, followed by the website address."></a></p></li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
@@ -420,20 +424,29 @@ Note
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Don’t see “Your site is live at”?
+<span class="screen-reader-only">Note</span>No gh-pages in the list?
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Sometimes GitHub doesn’t switch on publishing by itself. You can do it yourself:</p>
-<ol type="1">
-<li><p>On the same page, under <strong>Source</strong>, choose <strong>Deploy from a branch</strong>.</p></li>
-<li><p>Under <strong>Branch</strong>, choose <strong>gh-pages</strong> and <strong>/ (root)</strong>, and click <strong>Save</strong>.</p>
-<p><a href="images/setup-08-deploy.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/setup-08-deploy.png" class="img-fluid" alt="The Build and deployment settings on the Pages settings of GitHub, with Deploy from a branch as the source, and the branch gh-pages and the folder / (root) selected."></a></p></li>
-<li><p>Wait a minute or two and refresh the page. <strong>Your site is live at</strong> now appears at the top.</p></li>
-</ol>
-<p><strong>No gh-pages in the list?</strong> Then your website hasn’t been built yet, for example because the permissions above weren’t set yet. Click <strong>Actions</strong>, choose <strong>deploy-landing</strong> in the list on the left, click <strong>Run workflow</strong>, and then <strong>Run workflow</strong> again. Do the same for <strong>deploy-instance</strong>. When both have a green check, try again.</p>
+<p>Then your website hasn’t been built yet, for example because the permissions above weren’t set yet. Click <strong>Actions</strong>, choose <strong>deploy-landing</strong> in the list on the left, click <strong>Run workflow</strong>, and then <strong>Run workflow</strong> again. Do the same for <strong>deploy-instance</strong>. When both have a green check, try again.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Is the repository in an organisation, and can’t you change this?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Changing the <strong>Pages</strong> settings needs the admin role on the repository. Ask an owner of the organisation to do these steps, or to give you the admin role.</p>
 </div>
 </div>
 </div>
@@ -469,7 +482,7 @@ Note
 <p>If VS Code suggests installing <strong>recommended extensions</strong>, click <strong>Install</strong>. They help VS Code understand the files used in the template.</p>
 <p><a href="images/setup-15-VScodeexplorerpanel.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img src="images/setup-15-VScodeexplorerpanel.png" class="img-fluid" alt="Screenshot: VS Code Explorer with the repository open."></a></p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -478,7 +491,7 @@ Note
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ~/Documents/GitHub</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/ORGANISATION/REPOSITORY-NAME.git</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
