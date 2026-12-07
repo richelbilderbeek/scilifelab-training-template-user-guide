@@ -515,7 +515,7 @@ Empty them before you make a release of your new instance:
      this: `version_doi: ""` and `release_date: ""`.
    - **Empty** `version` too, if you filled it in for the earlier
      instance. The template then uses `instance` from
-     `data/website.yml`, for example `2711`.
+     `data/website.yml`, for example `202711`.
 
    ![](images/fair-23-emptydois.png){width=90% fig-alt="The reuse part of data/course.yml of a new training instance, with doi filled in, and version_doi and release_date empty."}
 
@@ -547,7 +547,7 @@ connected to your repository, so you can skip the first two steps of
    it as a new version of your training, at the top of the list in the
    **Versions** box.
 
-   ![](images/fair-24-zenodonewinstance.png){fig-alt="The Versions box on the Zenodo record of Introduction to R, with two versions: 2711 at the top, and 2706 below it. Under Cite all versions, the DOI of all versions is the same as before."}
+   ![](images/fair-24-zenodonewinstance.png){fig-alt="The Versions box on the Zenodo record of Introduction to R, with two versions: 202711 at the top, and 202706 below it. Under Cite all versions, the DOI of all versions is the same as before."}
 
 4. Add the DOI of this version and the release date to
    `data/course.yml`, as described in step 5. Keep the DOI of all

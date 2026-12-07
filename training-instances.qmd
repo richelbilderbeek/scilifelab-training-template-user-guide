@@ -139,17 +139,18 @@ need its own website, or do the cohorts share one?
 ### Choose a name {#choose-a-name .unnumbered}
 
 Each training instance is named after the year and month in which it is
-given, written as YYMM. For example:
+given, written as YYYYMM: the year in four digits, followed by the
+month in two digits. For example:
 
 | Training instance | Name | Its first release tag |
 |---|---|---|
-| May 2027 | `2705` | `v2027.05.1` |
-| November 2027 | `2711` | `v2027.11.1` |
+| May 2027 | `202705` | `v2027.05.1` |
+| November 2027 | `202711` | `v2027.11.1` |
 
 : {tbl-colwidths="[34,26,40]"}
 
-The four digits also become the address of its website, for example
-`https://ORGANISATION.github.io/REPOSITORY-NAME/2705/`.
+The six digits also become the address of its website, for example
+`https://ORGANISATION.github.io/REPOSITORY-NAME/202705/`.
 
 For self-paced training and training in cohorts (see
 [What is a training instance?](#what-is-a-training-instance)), use these
@@ -157,9 +158,9 @@ year and month:
 
 | Your training | Year and month | Example |
 |---|---|---|
-| Self-paced | When the version is released | `2705` for a version released in May 2027 |
-| One training instance per cohort | When the cohort starts | `2702` for a cohort starting in February 2027, `2709` for the next one in September |
-| One training instance for several cohorts | When the materials are released | `2702` for materials released in February 2027 |
+| Self-paced | When the version is released | `202705` for a version released in May 2027 |
+| One training instance per cohort | When the cohort starts | `202702` for a cohort starting in February 2027, `202709` for the next one in September |
+| One training instance for several cohorts | When the materials are released | `202702` for materials released in February 2027 |
 
 : {tbl-colwidths="[30,30,40]"}
 
@@ -169,15 +170,15 @@ cohorts can't start in the same month.
 ### Set the year and month {.unnumbered}
 
 Your copy of the template comes with an example training instance,
-named **0000**. You turn it into your own first training instance:
+named **000000**. You turn it into your own first training instance:
 
 1. Open `data/website.yml`, in the `data` folder of the main folder (not
    the one in `landing`).
-2. Find the line `instance: "0000"`, and change `0000` to the name of
+2. Find the line `instance: "000000"`, and change `000000` to the name of
    your training instance, for example:
 
    ```yaml
-   instance: "2706"
+   instance: "202706"
    ```
 
    Keep the quotation marks.
@@ -200,7 +201,7 @@ time with the next number, for example `v2027.06.1`, then `v2027.06.2`. Each
 time, its website is replaced by the version at the new tag.
 
 Publishing a training instance also removes the website of any other
-training instance, such as the example **0000** or the training
+training instance, such as the example **000000** or the training
 instance before it: only the current training instance is online.
 
 ::: {.callout-note}
@@ -230,7 +231,7 @@ To publish your training instance:
    deployment**, have a green check.
 
 Your training instance is now online, at
-`https://ORGANISATION.github.io/REPOSITORY-NAME/2706/`.
+`https://ORGANISATION.github.io/REPOSITORY-NAME/202706/`.
 
 ::: {.callout-tip collapse="true"}
 ## Prefer the terminal?
@@ -247,7 +248,7 @@ git push origin v2027.06.1
 
 Click the run to see the error message. Most often, the year and month
 in the release tag don't match `instance` in `data/website.yml`, for
-example the tag `v2027.07.1` for the training instance `"2706"`. A tag for
+example the tag `v2027.07.1` for the training instance `"202706"`. A tag for
 an earlier training instance is refused too, because only the current
 one is published. Delete the tag, and make a new one with the right
 name:
@@ -283,7 +284,7 @@ To add your first training instance to the landing page:
    ![](images/instance-09-instancesoverview.png){width=80% fig-alt="Screenshot: all instances listed in instances.yml."}
 
 2. The list contains example training instances. Change the first one,
-   with `slug: "0000"`, into your own training instance: change its
+   with `slug: "000000"`, into your own training instance: change its
    `slug`, `label`, `instance_url` and `sort_key`. The `slug` is the
    name of your training instance, the same as `instance` in
    `data/website.yml`. If registration is open, add the link to the
@@ -296,7 +297,7 @@ To add your first training instance to the landing page:
    ![](images/instance-10-june27instance.png){width=25% fig-alt="Screenshot: one instance filled out for a training instance in june 2027."}
 
 
-3. Delete the other examples, **2505** and **2411**: each whole entry,
+3. Delete the other examples, **202505** and **202411**: each whole entry,
    from `- slug:` to `sort_key:`. They are only there to show how the
    list works in the template, and link to websites that don't exist in your repository.
 4. Save the file, and check the preview of the landing page
@@ -309,7 +310,7 @@ To add your first training instance to the landing page:
    away.
 
 ::: {.callout-note}
-The website of the example training instance **0000** is removed by
+The website of the example training instance **000000** is removed by
 itself when you publish your own first training instance. You can
 still look up how something was set up in the template, in the
 [template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template).
@@ -331,7 +332,7 @@ the next release tag is for the new training instance.
 :::
 
 1. In `data/website.yml`, change `instance` to the name of the new
-   training instance, for example `"2711"`.
+   training instance, for example `"202711"`.
 2. Update the information of the new training instance, such as its
    dates, schedule and team: see [Instance pages - Data files](instance-pages-data-files.qmd).
 
@@ -365,7 +366,7 @@ the next release tag is for the new training instance.
    ![](images/instance-15-nexttraininginstance.png){width=45% fig-alt="Screenshot: landing/data/instances.yml with a new november 2027 training instance added."}
 
    ::: {.callout-note}
-   The training instance with `status: current` is the one the 'take me to the current instance' hero button leads to. Every other instance in the list needs to have `status: previous`, and a link to its release tag. If a previous instance still links to `./YYMM/`, the preview stops with an error that says so. 
+   The training instance with `status: current` is the one the 'take me to the current instance' hero button leads to. Every other instance in the list needs to have `status: previous`, and a link to its release tag. If a previous instance still links to `./YYYYMM/`, the preview stops with an error that says so. 
    :::
 
 8. Save the file, check the preview, and commit and push.
@@ -383,10 +384,10 @@ they were.
 
 | To... | Where | What to do |
 |---|---|---|
-| Set the year and month of a training instance | `data/website.yml` | Set `instance`, for example `"2706"` |
+| Set the year and month of a training instance | `data/website.yml` | Set `instance`, for example `"202706"` |
 | Publish a training instance | VS Code, Command Palette (**Cmd/Ctrl+Shift+P**) | Sync changes, then **Git: Create Tag** with a tag such as `v2027.06.1`, then **Git: Push Tags** |
 | Publish it again after a change | VS Code, Command Palette | Create and push the next tag, for example `v2027.06.2` |
-| Add your first instance to the landing page | `landing/data/instances.yml` | Change the `"0000"` entry to your training instance, and delete the example instances |
+| Add your first instance to the landing page | `landing/data/instances.yml` | Change the `"000000"` entry to your training instance, and delete the example instances |
 | Prepare the next training instance | `data/website.yml`, `data/course.yml` | Change `instance`, and empty `version_doi` and `release_date` |
 | Add another instance to the landing page | `landing/data/instances.yml` | Copy the entry of the current training instance to the top, and change `slug`, `label`, `instance_url` and `sort_key` |
 | Make a new instance the current one | `landing/data/instances.yml` | For the previous instance, set `status: previous`, `show_in_hero: false`, and `instance_url` to its latest release tag on GitHub |

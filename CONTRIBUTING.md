@@ -62,8 +62,8 @@ or Quarto. Please keep to these conventions.
 ### Examples
 
 The User Guide uses one example training throughout: **Introduction to R**,
-with the training instances **2706** (June 2027, release tag `v2027.06.1`)
-and **2711** (November 2027, release tag `v2027.11.1`). Use these in new examples, so the
+with the training instances **202706** (June 2027, release tag `v2027.06.1`)
+and **202711** (November 2027, release tag `v2027.11.1`). Use these in new examples, so the
 screenshots and text match.
 
 ### Structure of a chapter

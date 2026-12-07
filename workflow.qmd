@@ -46,7 +46,7 @@ and your repository keeps each one in its own place:
 - **The `landing` folder**: the landing page of your training.
 - **The main folder** (everything outside `landing`): the training
   instance you're preparing. Your copy of the template comes with an
-  example training instance: **0000**.
+  example training instance: **000000**.
 
 Both are in the same branch of your repository, **main**, so you never
 have to switch between them: you just open the files in the right

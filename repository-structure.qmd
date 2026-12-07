@@ -31,7 +31,7 @@ the same branch, **main**, so everything you work on is in one place:
   website for one time the training is given, with its dates, schedule,
   practical information, team and training materials. A new repository
   made from the template comes with an example training instance,
-  **0000**.
+  **000000**.
 
   ![](images/structure-03-instancepage.png){width=60% fig-alt="Screenshot: training instance page."}
 
@@ -84,7 +84,7 @@ example:
 
 The year and month (`2027.05`) must be the same as the year and month
 you set for the training instance in `data/website.yml`, where they are
-written shorter, as `"2705"`: see
+written without the dot, as `"202705"`: see
 [Training instances](training-instances.qmd#choose-a-name). For
 self-paced training and training in cohorts, the year and month may mean
 something slightly different: see the same section.
