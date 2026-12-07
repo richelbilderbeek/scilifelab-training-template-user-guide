@@ -56,14 +56,13 @@ or Quarto. Please keep to these conventions.
   Chapter numbers change when chapters are added.
 - **Folders by their full path**, for example `data/course.yml` for the
   training instance or `landing/data/course.yml` for the landing page,
-  so it is always clear which part a step happens in. Release tags in
-  code, for example `v2027.06.1`.
+  so it is always clear which part a step happens in.
 
 ### Examples
 
 The User Guide uses one example training throughout: **Introduction to R**,
-with the training instances **202706** (June 2027, release tag `v2027.06.1`)
-and **202711** (November 2027, release tag `v2027.11.1`). Use these in new examples, so the
+with the training instances **202706** (June 2027) and **202711**
+(November 2027). Use these in new examples, so the
 screenshots and text match.
 
 ### Structure of a chapter

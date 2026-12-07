@@ -63,7 +63,7 @@ describe the template instead of your training.
 ::: {.callout-note}
 Do this once, for your **first** training instance. Later training
 instances are prepared in the same folder (see
-[Prepare the next training instance](training-instances.qmd#prepare-the-next-training-instance)),
+[Start the next training instance](training-instances.qmd#start-the-next-training-instance)),
 so template mode stays switched off.
 
 You replaced the README already, for the landing page (see
@@ -128,7 +128,7 @@ information.
 
 ![](images/ipdatafiles-08-websiteymloverviewpage.png){width=80% fig-alt="Screenshot: overview page with all the values for the mock course."}
 
-There are three additional fields in `data/website.yml`: `instance`, `footer` and `content`. `instance` is the year and month of your training instance, which you set in [Training instances](training-instances.qmd#set-up-your-first-training-instance). Leave `footer` and `content` as they are for now. The boxes below explain what they are for.
+There are three additional fields in `data/website.yml`: `instance`, `footer` and `content`. `instance` is the year and month of your training instance, which you set in [Training instances](training-instances.qmd#set-up-your-training-instance). Leave `footer` and `content` as they are for now. The boxes below explain what they are for.
 
 ::: {.callout-note collapse="true"}
 ## About the footer
@@ -393,9 +393,8 @@ come from the required files `team.yml` and `course.yml`.
 ::: {.callout-tip}
 Deleted a file, and changed your mind later? Every data file is still in the
 [template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template/tree/main/data).
-Copy it from there, or from the release tag of one of your earlier
-training instances: on GitHub, click **Tags**, choose the tag, and open
-the `data` folder.
+Copy it from there, or from an earlier version of your own repository
+on GitHub.
 :::
 
 ### Example: Introduction to R {.unnumbered}

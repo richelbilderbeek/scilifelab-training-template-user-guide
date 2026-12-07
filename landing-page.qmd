@@ -14,8 +14,8 @@ In this chapter, you will learn how to:
 
 - [Switch off template mode](#switch-off-template-mode): replace the
   README and remove the template banner.
-- [Customise the look](#customise-the-look): the organisation logos,
-  the button texts, and banner image.
+- [Customise the look](#customise-the-look): the organisation logos
+  and the button texts.
 - [Describe your training](#describe-your-training): the title,
   subtitle, information cards, footer, and how others may
   reuse your training.
@@ -154,7 +154,7 @@ change them.
 
 ## Customise the look
 
-You can make the landing page your own by changing the organisation logos, the button texts and the banner image. All of these are in `landing/data/website.yml`. Open it, and work through the parts below.
+You can make the landing page your own by changing the organisation logos and the button texts. Both are in `landing/data/website.yml`. Open it, and work through the parts below.
 
 ### Logos {.unnumbered}
 
@@ -219,8 +219,7 @@ Your other logos appear to its left, in the same order as in the list.
 
 ### Button texts {.unnumbered}
 
-You can change the text on the two hero buttons, and the heading of the
-**All training instances** banner:
+You can change the text on the two hero buttons:
 
 1. In `landing/data/website.yml`, find the `labels` part:
 
@@ -228,7 +227,6 @@ You can change the text on the two hero buttons, and the heading of the
    labels:
      hero_view_current_label: "Take me to the current instance"
      hero_registration_open_label: "Register now"
-     instances_band_title: "All training instances"
    ```
 
 2. Change the text between the quotation marks. For example:
@@ -240,64 +238,7 @@ You can change the text on the two hero buttons, and the heading of the
    ![](images/landing-12-buttontextlandingpage.png){width=60% fig-alt="Screenshot: landing page with changed buttons text."}
 
 Note that this only changes the texts. Where the buttons lead, and when they are
-shown, is set in `landing/data/instances.yml`: see [Training instances](training-instances.qmd#add-an-instance-to-the-landing-page).
-
-### Banner image {.unnumbered}
-
-The **All training instances** banner shows a decorative image next to
-the buttons. You can replace it with an image that fits your training.
-
-1. Copy your image into the `landing/img/images` folder: drag it from your
-   computer onto the folder in the Explorer panel in VS Code.
-
-   ![](images/landing-13-bannerimage.png){width=80% fig-alt="Screenshot: add banner image from computer into img/images folder."}
-
-   ::: {.callout-tip}
-   Use a landscape image. The image is cropped automatically to fill
-   the space, so keep the important part near the middle.
-   :::
-
-2. In `landing/data/website.yml`, find:
-
-   ```yaml
-   instances_band:
-     image: "img/images/navet-band.png"
-   ```
-
-3. Replace `navet-band.png` with the file name of your image, for
-   example:  
-
-   ![](images/landing-14-addimgfile.png){width=80% fig-alt="Screenshot: add a new banner path in website.yml."}
-
-4. Save the file, and check the preview at different widths of your
-   browser window.
-
-   ![](images/landing-15-newbannerimage.png){fig-alt="Screenshot: landing page with changed banner image."}
-
-To show no image at all, change it to `image: ""`.
-
-::: {.callout-tip collapse="true"}
-## Is the important part of your image cut off?
-
-You can choose which part of the image stays visible. This is the only
-change in this guide in `styles.css`, the file that controls the look of
-the website, so make it carefully:
-
-1. Open `styles.css` and search for `.instances-band__image`
-   (**Cmd+F** or **Ctrl+F**).
-2. In that block, find:
-
-   ```css
-   object-position: center;
-   ```
-   ![](images/landing-16-imagecentering.png){fig-alt="Screenshot: css file with .instances-band__image properties."}
-
-3. Change `center` to the part you want to keep. For example,
-   `center top` keeps the top of the image, and `30% center` moves the
-   visible part to the left.
-
-4. Save your change and check the result in the preview. 
-:::
+shown, follows from the training instance by itself: see [Training instances](training-instances.qmd#set-up-your-training-instance).
 
 ## Describe your training
 
@@ -437,9 +378,6 @@ landing page show the new team:
 | Change the size of a logo | `landing/data/website.yml` | `height` of the logo, in pixels |
 | Remove a logo | `landing/data/website.yml` | Delete all lines of the logo |
 | Change the button texts | `landing/data/website.yml` | `hero_view_current_label` and `hero_registration_open_label` under `labels` |
-| Change the heading of the banner | `landing/data/website.yml` | `instances_band_title` under `labels` |
-| Change the banner image | `landing/img/images/` and `landing/data/website.yml` | Copy the image into the img folder, and change `image` under `instances_band` |
-| Show no banner image | `landing/data/website.yml` | Set `image: ""` under `instances_band` |
 
 ### Describe your training {.unnumbered .unlisted}
 

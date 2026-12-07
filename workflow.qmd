@@ -247,14 +247,7 @@ start the preview (`python scripts/preview_landing.py` or
 
 ## Check the published website
 
-After you push your changes to GitHub, GitHub rebuilds your website by itself. This usually takes one or two minutes. What happens next depends on the part you changed:
-
-- **The landing page** is published straight away.
-- **A training instance** is built and checked, but not published yet.
-  You decide when it is ready, and publish it with a **release tag**:
-  see [Publish a training instance](training-instances.qmd#publish).
-  That way, you can prepare your training instance step by step, without
-  visitors seeing a half-finished website.
+After you push your changes to GitHub, GitHub rebuilds your website and publishes it by itself. This usually takes one or two minutes. What is on **main** is what is online: this goes for the landing page as well as the training instance.
 
 To follow it on GitHub:
 
@@ -265,9 +258,7 @@ To follow it on GitHub:
 2. Wait until both of these show a green checkmark:
    - **deploy-landing** (or **deploy-instance**, when you changed a
      training instance): builds your website;
-   - **pages build and deployment**: publishes it. It doesn't appear
-     when you only changed a training instance that isn't published
-     yet.  
+   - **pages build and deployment**: publishes it.  
 
    ![](images/workflow-18-pagesbuilddeployment.png){width=75% fig-alt="Screenshot: Actions tab with deploy-landing and pages build and deployment both green."}
    
@@ -292,7 +283,7 @@ Every time you work on your training, follow these steps in this order.
 | 6. Stage your changes | Source Control panel (left side) | Hover over **Changes** and click **+** to stage all changed files, including files you didn't change yourself | 
 | 7. Commit | Source Control panel | Type a short description in **Message** and click **Commit** | 
 | 8. Push | Source Control panel | Click **Sync Changes** |
-| 9. Check | GitHub, **Actions** tab | Wait for the green checkmarks. A training instance is only published when you push a release tag: see [Publish a training instance](training-instances.qmd#publish) | 
+| 9. Check | GitHub, **Actions** tab | Wait for the green checkmarks | 
 | 10. Stop the preview | Terminal running the preview | Press **Ctrl+C** | 
 
 : {tbl-colwidths="[28,24,48]"}

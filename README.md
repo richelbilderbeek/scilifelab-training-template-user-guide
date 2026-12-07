@@ -14,10 +14,11 @@ citable and easy to reuse.
 > guide, its structure, examples and screenshots. **By far the most work
 > in this repository is hers.**
 >
-> This fork, by Richel Bilderbeek with the help of Claude (an AI
+> This fork, by Richèl Bilderbeek with the help of Claude (an AI
 > assistant by Anthropic), only rewrites the parts about publishing
-> training instances, to match a fork of the template that uses release
-> tags instead of `release-YYMM` branches. See the commit history for
+> training instances, to match a fork of the template that has no
+> `release-YYMM` branches and keeps only the current training instance
+> on `main` online. See the commit history for
 > the exact changes. Please cite the original User Guide.
 
 ## Read the User Guide

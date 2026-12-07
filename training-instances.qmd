@@ -3,20 +3,17 @@ title: "Training instances"
 ---
 
 Your landing page now introduces your training as a whole. The next step
-is to add the times your training is actually given, each with its own
-website and training materials. These are the **training instances**,
+is to set up the time your training is actually given, with its own
+website and training materials. This is the **training instance**,
 which learners reach from the landing page.
 
 In this chapter, you will learn how to:
 
 - [Define a training instance](#what-is-a-training-instance), also
    for self-paced training and training in cohorts.
-- [Set up your first training instance](#set-up-your-first-training-instance):
+- [Set up your training instance](#set-up-your-training-instance):
   give it its year and month.
-- [Publish a training instance](#publish) with a release tag.
-- [Add an instance to the landing page](#add-an-instance-to-the-landing-page): list it in
-  the **All training instances** banner, and link it in the hero buttons.
-- [Prepare the next training instance](#prepare-the-next-training-instance),
+- [Start the next training instance](#start-the-next-training-instance),
   the next time your training is given.
 
 ::: {.before-you-start #before-you-start}
@@ -26,9 +23,8 @@ In this chapter, you will learn how to:
 [Where]{.bys-label}
 
 ::: {}
-In `data/website.yml`, for the training instance, and in
-`landing/data/instances.yml`, for the landing page. Publishing takes
-place in VS Code and on GitHub.
+In `data/website.yml`, in the `data` folder of the main folder of your
+repository (not the one in `landing`).
 :::
 :::
 
@@ -55,26 +51,21 @@ instances.
 ## What is a training instance?
 
 A **training instance** is one time your training is given, for example
-in May 2027. Each training instance has its own dates, schedule, team
-and materials. You prepare it in the main folder of your repository,
-and publish it with a **release tag** (see
-[Repository structure](repository-structure.qmd#release-tags)).
+in May 2027, with its own dates, schedule, team and materials.
 
-Only one training instance is online at a time: the current one. When
-you publish the next training instance, its website replaces the
-previous one. Earlier training instances stay available on GitHub, as
-their release tags. The landing page links to the training instances in
-two places:
+Your repository holds **one** training instance: the current one, in
+the main folder of your repository. What is on the **main** branch is
+what is online: every change you push is published (see
+[Regular workflow](workflow.qmd)). When you give your training again,
+you update the same files for the next training instance, and its
+website replaces the previous one.
 
-- the **current** training instance, in the hero;
+The landing page links to the training instance with the
+**Take me to the current instance** button in the hero. It finds the
+address by itself: you don't need to change anything on the landing
+page.
 
-   ![](images/instance-01-herobutton.png){fig-alt="Screenshot: current instance button in landing page hero."}
-
-- **all** training instances, in the **All training instances** banner:
-  the current one to its website, earlier ones to their release tag on
-  GitHub.
-
-   ![](images/instance-02-instancebanner.png){fig-alt="Screenshot: instance banner on landing page."}
+![](images/instance-01-herobutton.png){fig-alt="Screenshot: current instance button in landing page hero."}
 
 Is your training **self-paced**, or given to several **cohorts**? The template works for those too: open the matching box below.
 
@@ -87,12 +78,9 @@ as a **version** of your materials:
 
 - **Start a new training instance when you update the materials
   substantially**, for example a new module or a revised structure.
-  Small fixes, such as typos, go into the current training instance:
-  publish it again with the next release tag, for example `v2027.05.2`.
-- **Earlier versions stay available.** Only the latest version is
-  online, but participants who started with an earlier version can
-  still find the materials they began with, as its release tag on
-  GitHub, linked from the landing page.
+  Small fixes, such as typos, go into the current training instance.
+- **Only the latest version is online.** Participants always see the
+  current materials.
 :::
 
 ::: {.callout-note collapse="true"}
@@ -106,17 +94,15 @@ need its own website, or do the cohorts share one?
 **Option 1: one training instance per cohort**
 
 - **When:** each cohort has its own dates, schedule, team or
-  announcements.
-- **What it represents:** one cohort, with its own website. Each new
-  cohort starts from the previous one, as described in
-  [Prepare the next training instance](#prepare-the-next-training-instance).
-  Only one cohort's website is online at a time, so this works best
-  when cohorts don't overlap.
+  announcements, and the cohorts don't overlap.
+- **What it represents:** one cohort. Each new cohort starts from the
+  previous one, as described in
+  [Start the next training instance](#start-the-next-training-instance).
 
 **Option 2: one training instance for several cohorts**
 
 - **When:** the cohorts follow the same materials and website, and
-  only their start dates differ.
+  only their start dates differ, or the cohorts overlap.
 - **What it represents:** a version of your materials. List the cohorts
   and their dates on the website, for example in the announcements or
   practicalities (see
@@ -124,30 +110,20 @@ need its own website, or do the cohorts share one?
   a new training instance only when the materials change substantially.
 :::
 
-## Set up your first training instance
-
-::: {.callout-important}
-## Adding a training instance always takes three steps!
-
-1. **Give it its year and month**, in `data/website.yml`: this decides
-   the address of its website.
-2. **Publish it** with a release tag: this puts its website online.
-3. **Add it to the landing page**, in `landing/data/instances.yml`: this
-   makes the website findable.
-:::
+## Set up your training instance
 
 ### Choose a name {#choose-a-name .unnumbered}
 
-Each training instance is named after the year and month in which it is
+A training instance is named after the year and month in which it is
 given, written as YYYYMM: the year in four digits, followed by the
 month in two digits. For example:
 
-| Training instance | Name | Its first release tag |
-|---|---|---|
-| May 2027 | `202705` | `v2027.05.1` |
-| November 2027 | `202711` | `v2027.11.1` |
+| Training instance | Name |
+|---|---|
+| May 2027 | `202705` |
+| November 2027 | `202711` |
 
-: {tbl-colwidths="[34,26,40]"}
+: {tbl-colwidths="[50,50]"}
 
 The six digits also become the address of its website, for example
 `https://ORGANISATION.github.io/REPOSITORY-NAME/202705/`.
@@ -164,18 +140,15 @@ year and month:
 
 : {tbl-colwidths="[30,30,40]"}
 
-Each name must be unique. So with one training instance per cohort, two
-cohorts can't start in the same month.
-
 ### Set the year and month {.unnumbered}
 
 Your copy of the template comes with an example training instance,
-named **000000**. You turn it into your own first training instance:
+named **000000**. You turn it into your own training instance:
 
 1. Open `data/website.yml`, in the `data` folder of the main folder (not
    the one in `landing`).
-2. Find the line `instance: "000000"`, and change `000000` to the name of
-   your training instance, for example:
+2. Find the line `instance: "000000"`, and change `000000` to the name
+   of your training instance, for example:
 
    ```yaml
    instance: "202706"
@@ -184,152 +157,34 @@ named **000000**. You turn it into your own first training instance:
    Keep the quotation marks.
 3. Save the file, and commit and push your change.
 
+Your training instance is now online, at
+`https://ORGANISATION.github.io/REPOSITORY-NAME/202706/`, and the
+**Take me to the current instance** button on the landing page leads
+there. The website of the example training instance **000000** is
+removed by itself.
+
 You can now fill in the rest of the training instance: its dates,
 schedule and team, and your training materials. See
 [Instance pages - Data files](instance-pages-data-files.qmd) and
-[Instance pages - Content](instance-pages-content.qmd).
+[Instance pages - Content](instance-pages-content.qmd). Every change you
+push is published straight away.
 
-## Publish a training instance {#publish}
+::: {.callout-tip}
+## Register now
 
-When you push a change to a training instance, GitHub builds it to check
-that it works, but doesn't publish it yet. You decide when your training
-instance is ready to be seen, for example when you open registration,
-and publish it with a **release tag**.
-
-You can publish the same training instance as often as you like: each
-time with the next number, for example `v2027.06.1`, then `v2027.06.2`. Each
-time, its website is replaced by the version at the new tag.
-
-Publishing a training instance also removes the website of any other
-training instance, such as the example **000000** or the training
-instance before it: only the current training instance is online.
-
-::: {.callout-note}
-Publishing with a release tag puts your website online. It doesn't
-publish anything on Zenodo: that only happens when you also make a
-**release** on GitHub, see [FAIRification](fairification.qmd#publish-on-zenodo).
+If your training instance has registration (see
+[Instance pages - Data files](instance-pages-data-files.qmd)), the
+landing page also shows a **Register now** button while registration
+is open. The landing page checks this each time it is published, so
+the button may stay a little after registration closes, until your
+next change.
 :::
 
-To publish your training instance:
+## Start the next training instance
 
-1. Commit and push all your changes, and wait until GitHub has finished
-   building them: on GitHub, under **Actions**, the last run of
-   **deploy-instance** has a green check.
-2. In VS Code, click **Synchronize Changes** in the bottom-left corner.
-   GitHub updates a few files by itself after each change, such as
-   `CITATION.cff`. This way, your release tag includes them.
-3. Press **Cmd+Shift+P** (macOS) or **Ctrl+Shift+P** (Windows and
-   Linux), type `Git: Create Tag`, and press **Enter**.
-4. Type the release tag, for example `v2027.06.1`, and press **Enter**.
-   VS Code then asks for a message: type a short description, such as
-   `June 2027`, or leave it empty, and press **Enter**.
-5. Press **Cmd+Shift+P** or **Ctrl+Shift+P** again, type
-   `Git: Push Tags`, and press **Enter**. This sends the release tag to
-   GitHub.
-6. On GitHub, under **Actions**, wait until the run of
-   **deploy-instance** for your tag, and then **pages build and
-   deployment**, have a green check.
-
-Your training instance is now online, at
-`https://ORGANISATION.github.io/REPOSITORY-NAME/202706/`.
-
-::: {.callout-tip collapse="true"}
-## Prefer the terminal?
-
-```bash
-git pull
-git tag v2027.06.1
-git push origin v2027.06.1
-```
-:::
-
-::: {.callout-tip collapse="true"}
-## The run for the tag has a red cross?
-
-Click the run to see the error message. Most often, the year and month
-in the release tag don't match `instance` in `data/website.yml`, for
-example the tag `v2027.07.1` for the training instance `"202706"`. A tag for
-an earlier training instance is refused too, because only the current
-one is published. Delete the tag, and make a new one with the right
-name:
-
-1. In VS Code, press **Cmd+Shift+P** or **Ctrl+Shift+P**, type
-   `Git: Delete Tag`, and choose the wrong tag.
-2. On GitHub, click **Tags** on your repository's main page (next to
-   the branch name), click the wrong tag, and delete it.
-3. Create and push the right tag, as described above.
-:::
-
-## Add an instance to the landing page
-
-You've now published the website of your new training instance. Visitors
-can't find that website yet: the landing page doesn't link to it. To add
-the landing page links, you edit `landing/data/instances.yml`. The
-landing page then links to your new training instance in two places:
-
-- the **Take me to the current instance** button in the hero;
-- the **All training instances** banner.
-
-You can do this before or after you publish the training instance, but
-only push it once the training instance is published: otherwise, the
-links lead to a page that doesn't exist yet.
-
-To add your first training instance to the landing page:
-
-1. Open `landing/data/instances.yml`. It lists the training instances
-   the landing page links to: one entry per training instance, from
-   `- slug:` to `sort_key:`. The comments at the top of the file explain
-   each field.
-
-   ![](images/instance-09-instancesoverview.png){width=80% fig-alt="Screenshot: all instances listed in instances.yml."}
-
-2. The list contains example training instances. Change the first one,
-   with `slug: "000000"`, into your own training instance: change its
-   `slug`, `label`, `instance_url` and `sort_key`. The `slug` is the
-   name of your training instance, the same as `instance` in
-   `data/website.yml`. If registration is open, add the link to the
-   registration page or form under `registration_url`. Without
-   registration, keep `registration_url: ""` and the registration button
-   will disappear.
-
-   For example, for a June 2027 training instance with no registration:
-
-   ![](images/instance-10-june27instance.png){width=25% fig-alt="Screenshot: one instance filled out for a training instance in june 2027."}
-
-
-3. Delete the other examples, **202505** and **202411**: each whole entry,
-   from `- slug:` to `sort_key:`. They are only there to show how the
-   list works in the template, and link to websites that don't exist in your repository.
-4. Save the file, and check the preview of the landing page
-   (`python scripts/preview_landing.py`): the hero button and the
-   **All training instances** banner now show your training instance.
-
-   ![](images/instance-11-instanceonlandingpage.png){width=75% fig-alt="Screenshot: landing page showing the june 2027 training instance."}
-
-   Commit and push your changes. The landing page is published straight
-   away.
-
-::: {.callout-note}
-The website of the example training instance **000000** is removed by
-itself when you publish your own first training instance. You can
-still look up how something was set up in the template, in the
-[template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template).
-:::
-
-## Prepare the next training instance
-
-The next time your training is given, you keep working in the main
-folder. Everything you prepared last time is already there: your
-materials, instructor notes, team and settings. The previous training
-instance stays online until you publish the new one. After that,
-participants can still find its materials as they were, as its release
-tags on GitHub.
-
-::: {.callout-important}
-Before you start, make sure the previous training instance is
-published with its final release tag: once you change the main folder,
-the next release tag is for the new training instance.
-:::
+The next time your training is given, you keep working in the same
+files. Everything you prepared last time is already there: your
+materials, instructor notes, team and settings.
 
 1. In `data/website.yml`, change `instance` to the name of the new
    training instance, for example `"202711"`.
@@ -344,52 +199,23 @@ the next release tag is for the new training instance.
    :::
 
 3. Commit and push your changes.
-4. When the new training instance is ready, publish it with its first
-   release tag, for example `v2027.11.1`, as described in
-   [Publish a training instance](#publish). Its website replaces the
-   website of the previous training instance.
-5. Open `landing/data/instances.yml`.
-6. Add the new training instance: copy the entry of the current one,
-   paste it at the top of the list, and change `slug`, `label`,
-   `instance_url` and `sort_key`. Add a registration URL if registration is open.
-7. Make the new training instance the current one. In the entry of the
-   previous training instance:
-   - change `status: current` to `status: previous`, and
-     `show_in_hero: true` to `show_in_hero: false`;
-   - change `instance_url` to its latest release tag on GitHub, for
-     example
-     `"https://github.com/ORGANISATION/REPOSITORY-NAME/tree/v2027.06.2"`:
-     its website is no longer online. You find the address on GitHub:
-     click **Tags**, click the tag, and copy the address from your
-     browser.
 
-   ![](images/instance-15-nexttraininginstance.png){width=45% fig-alt="Screenshot: landing/data/instances.yml with a new november 2027 training instance added."}
+The website of the new training instance replaces the previous one,
+and the landing page links to it by itself.
 
-   ::: {.callout-note}
-   The training instance with `status: current` is the one the 'take me to the current instance' hero button leads to. Every other instance in the list needs to have `status: previous`, and a link to its release tag. If a previous instance still links to `./YYYYMM/`, the preview stops with an error that says so. 
-   :::
-
-8. Save the file, check the preview, and commit and push.
-
-## Earlier training instances
-
-Once the next training instance is published, an earlier training
-instance is no longer online, and its release tags never change. So you
-don't correct an earlier training instance: corrections go into the
-current one. Anyone who wants to look up the materials of an earlier
-training can still browse them on GitHub, under **Tags**, exactly as
-they were.
+::: {.callout-note}
+As soon as you push the new `instance`, the website shows the new
+training instance, with whatever you have filled in so far. Prefer to
+keep the previous training instance online until the new one is ready?
+Then prepare everything in one go, and commit and push it all at once.
+:::
 
 ## Cheat sheet
 
 | To... | Where | What to do |
 |---|---|---|
-| Set the year and month of a training instance | `data/website.yml` | Set `instance`, for example `"202706"` |
-| Publish a training instance | VS Code, Command Palette (**Cmd/Ctrl+Shift+P**) | Sync changes, then **Git: Create Tag** with a tag such as `v2027.06.1`, then **Git: Push Tags** |
-| Publish it again after a change | VS Code, Command Palette | Create and push the next tag, for example `v2027.06.2` |
-| Add your first instance to the landing page | `landing/data/instances.yml` | Change the `"000000"` entry to your training instance, and delete the example instances |
-| Prepare the next training instance | `data/website.yml`, `data/course.yml` | Change `instance`, and empty `version_doi` and `release_date` |
-| Add another instance to the landing page | `landing/data/instances.yml` | Copy the entry of the current training instance to the top, and change `slug`, `label`, `instance_url` and `sort_key` |
-| Make a new instance the current one | `landing/data/instances.yml` | For the previous instance, set `status: previous`, `show_in_hero: false`, and `instance_url` to its latest release tag on GitHub |
+| Set the year and month of the training instance | `data/website.yml` | Set `instance`, for example `"202706"` |
+| Publish a change | VS Code, Source Control panel | Commit and push: every push to **main** is published |
+| Start the next training instance | `data/website.yml`, `data/course.yml` | Change `instance`, and empty `version_doi` and `release_date` |
 
 : {tbl-colwidths="[28,24,48]"}

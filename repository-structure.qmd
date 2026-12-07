@@ -8,9 +8,8 @@ This chapter shows where each part of your website lives in the repository, so y
 You will learn about:
 
 - the **two parts** of your repository: the landing page, and the
-  training instance you're preparing;
-- **release tags**: how each training instance is published, and kept
-  as it was;
+  training instance;
+- **one training instance**: why only the current one is online;
 - the **files and folders** of each part: which ones you change,
   which ones are updated automatically, and which ones to leave alone;
 - the **data files**: the files you fill in to build your website.
@@ -22,13 +21,13 @@ the same branch, **main**, so everything you work on is in one place:
 
 - The **`landing` folder** holds the **landing page**: the general page
   about your training, with its description, learning outcomes and
-  team, and links to every training instance.
+  team, and a link to the current training instance.
 
   ![](images/structure-02-landingpage.png){width=60% fig-alt="Screenshot: landing page."}
 
 - **Everything outside the `landing` folder** (the main folder of your
-  repository) holds the **training instance** you're preparing: the
-  website for one time the training is given, with its dates, schedule,
+  repository) holds the **training instance**: the website for the
+  current time the training is given, with its dates, schedule,
   practical information, team and training materials. A new repository
   made from the template comes with an example training instance,
   **000000**.
@@ -44,71 +43,27 @@ Never edit the **gh-pages** branch yourself. GitHub updates it
 automatically.
 :::
 
-## Release tags {#release-tags}
+## One training instance {#one-training-instance}
 
-The main folder always holds **one** training instance: the one you're
-preparing. So what happens to the training instances you've already
-given? Each one is kept as a **release tag**.
-
-A **tag** is a name for your repository as it was at one moment, like a
-bookmark. A tag never changes: whatever you change afterwards, the tag
-still points to the files as they were. When you push a release tag to
-GitHub, GitHub publishes the training instance as it is at that tag.
-
-Only **one** training instance is online at a time: the current one.
-So you prepare a training instance in the main folder, and when it is
-ready, you publish it with a release tag. Its website replaces the
-website of the training instance before it.
-
-Earlier training instances are not online any more, but they aren't
-lost: each one is kept as its release tags on GitHub. Anyone can browse
-the materials of an earlier training exactly as they were, on your
-repository's page on GitHub under **Tags**, or through the link on your
-landing page (see
-[Training instances](training-instances.qmd#prepare-the-next-training-instance)).
-
-### Tag names {.unnumbered}
-
-A release tag is named **v**, followed by the year of the training
-instance (four digits), a dot, the month (two digits), a dot, and a
-number that goes up each time you publish that training instance. For
-example:
-
-| Release tag | What it is |
-|---|---|
-| `v2027.05.1` | The training instance of May 2027, published for the first time |
-| `v2027.05.2` | The same training instance, published again after a correction. Its website replaces the one of `v2027.05.1` |
-| `v2027.11.1` | The training instance of November 2027, published for the first time. Its website replaces the one of May 2027 |
-
-: {tbl-colwidths="[25,75]"}
-
-The year and month (`2027.05`) must be the same as the year and month
-you set for the training instance in `data/website.yml`, where they are
-written without the dot, as `"202705"`: see
-[Training instances](training-instances.qmd#choose-a-name). For
-self-paced training and training in cohorts, the year and month may mean
-something slightly different: see the same section.
+Your repository always holds **one** training instance: the current
+one. What is on **main** is what is online: every change you push is
+published. When you give your training again, you don't make a copy:
+you update the same files for the next training instance, and its
+website replaces the previous one (see
+[Training instances](training-instances.qmd#start-the-next-training-instance)).
 
 ### An example {.unnumbered}
 
-This is what a repository looks like for a training that has been given
-in May 2026 and May 2027, and is now being prepared for November 2027:
+This is what a repository looks like for a training that was given in
+May 2027, and is now being prepared for November 2027:
 
 ```text
 Your repository
 │
-├── main               What you work on.
-│   ├── landing/       The landing page, with links to every training
-│   │                  instance.
-│   └── (the rest)     The training instance of November 2027, which
-│                      you're preparing.
-│
-├── tags
-│   ├── v2026.05.1        The training of May 2026.
-│   ├── v2027.05.1        The training of May 2027, first published.
-│   └── v2027.05.2        The training of May 2027, with a correction.
-│                      This is the version that is online now, until
-│                      November 2027 is published.
+├── main               What you work on, and what is online.
+│   ├── landing/       The landing page, with a link to the current
+│   │                  training instance.
+│   └── (the rest)     The training instance of November 2027.
 │
 └── gh-pages           The published website: the landing page and the
                        current training instance. Updated automatically.
@@ -119,8 +74,17 @@ In this repository, you would work on these parts:
 | I want to... | I work on... |
 |---|---|
 | Change the landing page | The `landing` folder |
-| Prepare the November 2027 training | The main folder, and publish it with the tag `v2027.11.1` when it is ready |
-| Look up the materials of May 2026 | The release tag `v2026.05.1` on GitHub, under **Tags** |
+| Prepare the November 2027 training | The main folder |
+
+::: {.callout-note}
+## What about tags?
+
+You may come across **tags** on GitHub: names for a version of your
+repository, such as `v2027.05.1`. Tags don't change what is online.
+You only use one to give a version a release number, when you publish
+your training on Zenodo (see
+[FAIRification](fairification.qmd#publish-on-zenodo)).
+:::
 
 ## Three kinds of files
 
@@ -155,7 +119,6 @@ it alone 🔒.
 | `landing/data/course.yml` | The title, description, learning outcomes, etc. of your training as a whole | ✏️ |
 | `landing/data/team.yml` | The people behind the training: its founders and contributors | ✏️ |
 | `landing/data/website.yml` | The logos, button texts and footer of the landing page | ✏️ |
-| `landing/data/instances.yml` | The list of training instances, with links to their websites | ✏️ |
 | `landing/img/` | The images and logos used on the landing page | ✏️ |
 | `landing/_generated/` | The sections of the landing page, built from your data files | 🔄 |
 | `landing/index.qmd`, `landing/_sections/` | The building blocks that put the landing page together | 🔒 |
@@ -166,8 +129,8 @@ it alone 🔒.
 
 ## Files of the training instance
 
-Everything outside the `landing` folder belongs to the training instance
-you're preparing: its information pages, your training materials, notes
+Everything outside the `landing` folder belongs to the training
+instance: its information pages, your training materials, notes
 for instructors who teach or reuse the training, and the files that
 describe your repository on GitHub and Zenodo.
 
@@ -178,7 +141,7 @@ The table below explains what each one is for, and whether you edit it
 |---|---|:---:|
 | `data/course.yml` | The title, dates, location and description of this training instance, and how others may reuse and cite it (required)| ✏️ |
 | `data/team.yml` | The organisers, instructors and helpers (required)| ✏️ |
-| `data/website.yml` | The year and month of the training instance, the logos, texts and sections of the overview page, and the footer (required)| ✏️ |
+| `data/website.yml` | The year and month of the training instance, the logos, texts and sections of the overview page, the registration, and the footer (required)| ✏️ |
 | `data/schedule.yml` | The schedule of the training (optional) | ✏️ |
 | `data/announcements.yml`, `practicalities.yml`, `preparation.yml`, `faq.yml`, `resources.yml` | The information pages, with extra information about the training instance: announcements, practicalities such as the venue and travel, preparation before the training, frequently asked questions, and further resources (all optional) | ✏️ |
 | `content/` | Your training materials | ✏️ |

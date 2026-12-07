@@ -14,10 +14,10 @@ by **Ineke Luijten, Nina Norgren and Dimitris Panouris**, all of the
 SciLifeLab Training Hub. **By far the most work in this guide and in the
 template is theirs.**
 
-This fork, by Richel Bilderbeek with the help of Claude (an AI assistant
-by Anthropic), only changes how training instances are published: with
-release tags instead of branches, with only the current training
-instance online.
+This fork, by Richèl Bilderbeek with the help of Claude (an AI assistant
+by Anthropic), only simplifies how training instances are published:
+there are no branches per training instance, and only the current
+training instance, on **main**, is online.
 :::
 
 This guide shows you, step by step, how to make an open-source,
