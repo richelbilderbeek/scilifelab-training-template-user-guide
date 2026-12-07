@@ -222,12 +222,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul class="collapse">
   <li><a href="#what-is-a-training-instance" id="toc-what-is-a-training-instance" class="nav-link active" data-scroll-target="#what-is-a-training-instance"><span class="header-section-number">6.1</span> What is a training instance?</a></li>
-  <li><a href="#set-up-your-first-training-instance" id="toc-set-up-your-first-training-instance" class="nav-link" data-scroll-target="#set-up-your-first-training-instance"><span class="header-section-number">6.2</span> Set up your first training instance</a></li>
-  <li><a href="#publish" id="toc-publish" class="nav-link" data-scroll-target="#publish"><span class="header-section-number">6.3</span> Publish a training instance</a></li>
-  <li><a href="#add-an-instance-to-the-landing-page" id="toc-add-an-instance-to-the-landing-page" class="nav-link" data-scroll-target="#add-an-instance-to-the-landing-page"><span class="header-section-number">6.4</span> Add an instance to the landing page</a></li>
-  <li><a href="#prepare-the-next-training-instance" id="toc-prepare-the-next-training-instance" class="nav-link" data-scroll-target="#prepare-the-next-training-instance"><span class="header-section-number">6.5</span> Prepare the next training instance</a></li>
-  <li><a href="#earlier-training-instances" id="toc-earlier-training-instances" class="nav-link" data-scroll-target="#earlier-training-instances"><span class="header-section-number">6.6</span> Earlier training instances</a></li>
-  <li><a href="#cheat-sheet" id="toc-cheat-sheet" class="nav-link" data-scroll-target="#cheat-sheet"><span class="header-section-number">6.7</span> Cheat sheet</a></li>
+  <li><a href="#set-up-your-training-instance" id="toc-set-up-your-training-instance" class="nav-link" data-scroll-target="#set-up-your-training-instance"><span class="header-section-number">6.2</span> Set up your training instance</a></li>
+  <li><a href="#start-the-next-training-instance" id="toc-start-the-next-training-instance" class="nav-link" data-scroll-target="#start-the-next-training-instance"><span class="header-section-number">6.3</span> Start the next training instance</a></li>
+  <li><a href="#cheat-sheet" id="toc-cheat-sheet" class="nav-link" data-scroll-target="#cheat-sheet"><span class="header-section-number">6.4</span> Cheat sheet</a></li>
   </ul>
 </nav>
     </div>
@@ -253,21 +250,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Your landing page now introduces your training as a whole. The next step is to add the times your training is actually given, each with its own website and training materials. These are the <strong>training instances</strong>, which learners reach from the landing page.</p>
+<p>Your landing page now introduces your training as a whole. The next step is to set up the time your training is actually given, with its own website and training materials. This is the <strong>training instance</strong>, which learners reach from the landing page.</p>
 <p>In this chapter, you will learn how to:</p>
 <ul>
 <li><a href="#what-is-a-training-instance">Define a training instance</a>, also for self-paced training and training in cohorts.</li>
-<li><a href="#set-up-your-first-training-instance">Set up your first training instance</a>: give it its year and month.</li>
-<li><a href="#publish">Publish a training instance</a> with a release tag.</li>
-<li><a href="#add-an-instance-to-the-landing-page">Add an instance to the landing page</a>: list it in the <strong>All training instances</strong> banner, and link it in the hero buttons.</li>
-<li><a href="#prepare-the-next-training-instance">Prepare the next training instance</a>, the next time your training is given.</li>
+<li><a href="#set-up-your-training-instance">Set up your training instance</a>: give it its year and month.</li>
+<li><a href="#start-the-next-training-instance">Start the next training instance</a>, the next time your training is given.</li>
 </ul>
 <div id="before-you-start" class="before-you-start">
 <p><span class="bys-title">Before you start</span></p>
 <div class="bys-row">
 <p><span class="bys-label">Where</span></p>
 <div>
-<p>In <code>data/website.yml</code>, for the training instance, and in <code>landing/data/instances.yml</code>, for the landing page. Publishing takes place in VS Code and on GitHub.</p>
+<p>In <code>data/website.yml</code>, in the <code>data</code> folder of the main folder of your repository (not the one in <code>landing</code>).</p>
 </div>
 </div>
 <div class="bys-row">
@@ -285,14 +280,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <section id="what-is-a-training-instance" class="level2" data-number="6.1">
 <h2 data-number="6.1" data-anchor-id="what-is-a-training-instance"><span class="header-section-number">6.1</span> What is a training instance?</h2>
-<p>A <strong>training instance</strong> is one time your training is given, for example in May 2027. Each training instance has its own dates, schedule, team and materials. You prepare it in the main folder of your repository, and publish it with a <strong>release tag</strong> (see <a href="./repository-structure.html#release-tags">Repository structure</a>).</p>
-<p>Only one training instance is online at a time: the current one. When you publish the next training instance, its website replaces the previous one. Earlier training instances stay available on GitHub, as their release tags. The landing page links to the training instances in two places:</p>
-<ul>
-<li><p>the <strong>current</strong> training instance, in the hero;</p>
-<p><a href="images/instance-01-herobutton.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/instance-01-herobutton.png" class="img-fluid" alt="Screenshot: current instance button in landing page hero."></a></p></li>
-<li><p><strong>all</strong> training instances, in the <strong>All training instances</strong> banner: the current one to its website, earlier ones to their release tag on GitHub.</p>
-<p><a href="images/instance-02-instancebanner.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/instance-02-instancebanner.png" class="img-fluid" alt="Screenshot: instance banner on landing page."></a></p></li>
-</ul>
+<p>A <strong>training instance</strong> is one time your training is given, for example in May 2027, with its own dates, schedule, team and materials.</p>
+<p>Your repository holds <strong>one</strong> training instance: the current one, in the main folder of your repository. What is on the <strong>main</strong> branch is what is online: every change you push is published (see <a href="./workflow.html">Regular workflow</a>). When you give your training again, you update the same files for the next training instance, and its website replaces the previous one.</p>
+<p>The landing page links to the training instance with the <strong>Take me to the current instance</strong> button in the hero. It finds the address by itself: you don’t need to change anything on the landing page.</p>
+<p><a href="images/instance-01-herobutton.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/instance-01-herobutton.png" class="img-fluid" alt="Screenshot: current instance button in landing page hero."></a></p>
 <p>Is your training <strong>self-paced</strong>, or given to several <strong>cohorts</strong>? The template works for those too: open the matching box below.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
@@ -308,8 +299,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="callout-body-container callout-body">
 <p>In self-paced training, participants start whenever they like, so there is no “time the training is given”. Instead, think of a training instance as a <strong>version</strong> of your materials:</p>
 <ul>
-<li><strong>Start a new training instance when you update the materials substantially</strong>, for example a new module or a revised structure. Small fixes, such as typos, go into the current training instance: publish it again with the next release tag, for example <code>v2027.05.2</code>.</li>
-<li><strong>Earlier versions stay available.</strong> Only the latest version is online, but participants who started with an earlier version can still find the materials they began with, as its release tag on GitHub, linked from the landing page.</li>
+<li><strong>Start a new training instance when you update the materials substantially</strong>, for example a new module or a revised structure. Small fixes, such as typos, go into the current training instance.</li>
+<li><strong>Only the latest version is online.</strong> Participants always see the current materials.</li>
 </ul>
 </div>
 </div>
@@ -329,63 +320,42 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>If your training runs in <strong>cohorts</strong>, groups of participants who follow the same training at different times, how you set up your training instances depends on how your training is organised: does each cohort need its own website, or do the cohorts share one?</p>
 <p><strong>Option 1: one training instance per cohort</strong></p>
 <ul>
-<li><strong>When:</strong> each cohort has its own dates, schedule, team or announcements.</li>
-<li><strong>What it represents:</strong> one cohort, with its own website. Each new cohort starts from the previous one, as described in <a href="#prepare-the-next-training-instance">Prepare the next training instance</a>. Only one cohort’s website is online at a time, so this works best when cohorts don’t overlap.</li>
+<li><strong>When:</strong> each cohort has its own dates, schedule, team or announcements, and the cohorts don’t overlap.</li>
+<li><strong>What it represents:</strong> one cohort. Each new cohort starts from the previous one, as described in <a href="#start-the-next-training-instance">Start the next training instance</a>.</li>
 </ul>
 <p><strong>Option 2: one training instance for several cohorts</strong></p>
 <ul>
-<li><strong>When:</strong> the cohorts follow the same materials and website, and only their start dates differ.</li>
+<li><strong>When:</strong> the cohorts follow the same materials and website, and only their start dates differ, or the cohorts overlap.</li>
 <li><strong>What it represents:</strong> a version of your materials. List the cohorts and their dates on the website, for example in the announcements or practicalities (see <a href="./instance-pages-data-files.html">Instance pages - Data files</a>). Start a new training instance only when the materials change substantially.</li>
 </ul>
 </div>
 </div>
 </div>
 </section>
-<section id="set-up-your-first-training-instance" class="level2" data-number="6.2">
-<h2 data-number="6.2" data-anchor-id="set-up-your-first-training-instance"><span class="header-section-number">6.2</span> Set up your first training instance</h2>
-<div class="callout callout-style-default callout-important callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Adding a training instance always takes three steps!
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ol type="1">
-<li><strong>Give it its year and month</strong>, in <code>data/website.yml</code>: this decides the address of its website.</li>
-<li><strong>Publish it</strong> with a release tag: this puts its website online.</li>
-<li><strong>Add it to the landing page</strong>, in <code>landing/data/instances.yml</code>: this makes the website findable.</li>
-</ol>
-</div>
-</div>
+<section id="set-up-your-training-instance" class="level2" data-number="6.2">
+<h2 data-number="6.2" data-anchor-id="set-up-your-training-instance"><span class="header-section-number">6.2</span> Set up your training instance</h2>
 <section id="choose-a-name" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="choose-a-name">Choose a name</h3>
-<p>Each training instance is named after the year and month in which it is given, written as YYYYMM: the year in four digits, followed by the month in two digits. For example:</p>
+<p>A training instance is named after the year and month in which it is given, written as YYYYMM: the year in four digits, followed by the month in two digits. For example:</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 34%">
-<col style="width: 26%">
-<col style="width: 40%">
+<col style="width: 50%">
+<col style="width: 50%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Training instance</th>
 <th>Name</th>
-<th>Its first release tag</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>May 2027</td>
 <td><code>202705</code></td>
-<td><code>v2027.05.1</code></td>
 </tr>
 <tr class="even">
 <td>November 2027</td>
 <td><code>202711</code></td>
-<td><code>v2027.11.1</code></td>
 </tr>
 </tbody>
 </table>
@@ -422,11 +392,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
-<p>Each name must be unique. So with one training instance per cohort, two cohorts can’t start in the same month.</p>
 </section>
 <section id="set-the-year-and-month" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="set-the-year-and-month">Set the year and month</h3>
-<p>Your copy of the template comes with an example training instance, named <strong>000000</strong>. You turn it into your own first training instance:</p>
+<p>Your copy of the template comes with an example training instance, named <strong>000000</strong>. You turn it into your own training instance:</p>
 <ol type="1">
 <li><p>Open <code>data/website.yml</code>, in the <code>data</code> folder of the main folder (not the one in <code>landing</code>).</p></li>
 <li><p>Find the line <code>instance: "000000"</code>, and change <code>000000</code> to the name of your training instance, for example:</p>
@@ -434,127 +403,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Keep the quotation marks.</p></li>
 <li><p>Save the file, and commit and push your change.</p></li>
 </ol>
-<p>You can now fill in the rest of the training instance: its dates, schedule and team, and your training materials. See <a href="./instance-pages-data-files.html">Instance pages - Data files</a> and <a href="./instance-pages-content.html">Instance pages - Content</a>.</p>
-</section>
-</section>
-<section id="publish" class="level2" data-number="6.3">
-<h2 data-number="6.3" data-anchor-id="publish"><span class="header-section-number">6.3</span> Publish a training instance</h2>
-<p>When you push a change to a training instance, GitHub builds it to check that it works, but doesn’t publish it yet. You decide when your training instance is ready to be seen, for example when you open registration, and publish it with a <strong>release tag</strong>.</p>
-<p>You can publish the same training instance as often as you like: each time with the next number, for example <code>v2027.06.1</code>, then <code>v2027.06.2</code>. Each time, its website is replaced by the version at the new tag.</p>
-<p>Publishing a training instance also removes the website of any other training instance, such as the example <strong>000000</strong> or the training instance before it: only the current training instance is online.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Note
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Publishing with a release tag puts your website online. It doesn’t publish anything on Zenodo: that only happens when you also make a <strong>release</strong> on GitHub, see <a href="./fairification.html#publish-on-zenodo">FAIRification</a>.</p>
-</div>
-</div>
-<p>To publish your training instance:</p>
-<ol type="1">
-<li>Commit and push all your changes, and wait until GitHub has finished building them: on GitHub, under <strong>Actions</strong>, the last run of <strong>deploy-instance</strong> has a green check.</li>
-<li>In VS Code, click <strong>Synchronize Changes</strong> in the bottom-left corner. GitHub updates a few files by itself after each change, such as <code>CITATION.cff</code>. This way, your release tag includes them.</li>
-<li>Press <strong>Cmd+Shift+P</strong> (macOS) or <strong>Ctrl+Shift+P</strong> (Windows and Linux), type <code>Git: Create Tag</code>, and press <strong>Enter</strong>.</li>
-<li>Type the release tag, for example <code>v2027.06.1</code>, and press <strong>Enter</strong>. VS Code then asks for a message: type a short description, such as <code>June 2027</code>, or leave it empty, and press <strong>Enter</strong>.</li>
-<li>Press <strong>Cmd+Shift+P</strong> or <strong>Ctrl+Shift+P</strong> again, type <code>Git: Push Tags</code>, and press <strong>Enter</strong>. This sends the release tag to GitHub.</li>
-<li>On GitHub, under <strong>Actions</strong>, wait until the run of <strong>deploy-instance</strong> for your tag, and then <strong>pages build and deployment</strong>, have a green check.</li>
-</ol>
-<p>Your training instance is now online, at <code>https://ORGANISATION.github.io/REPOSITORY-NAME/202706/</code>.</p>
+<p>Your training instance is now online, at <code>https://ORGANISATION.github.io/REPOSITORY-NAME/202706/</code>, and the <strong>Take me to the current instance</strong> button on the landing page leads there. The website of the example training instance <strong>000000</strong> is removed by itself.</p>
+<p>You can now fill in the rest of the training instance: its dates, schedule and team, and your training materials. See <a href="./instance-pages-data-files.html">Instance pages - Data files</a> and <a href="./instance-pages-content.html">Instance pages - Content</a>. Every change you push is published straight away.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Prefer the terminal?
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> tag v2027.06.1</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push origin v2027.06.1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>The run for the tag has a red cross?
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Click the run to see the error message. Most often, the year and month in the release tag don’t match <code>instance</code> in <code>data/website.yml</code>, for example the tag <code>v2027.07.1</code> for the training instance <code>"202706"</code>. A tag for an earlier training instance is refused too, because only the current one is published. Delete the tag, and make a new one with the right name:</p>
-<ol type="1">
-<li>In VS Code, press <strong>Cmd+Shift+P</strong> or <strong>Ctrl+Shift+P</strong>, type <code>Git: Delete Tag</code>, and choose the wrong tag.</li>
-<li>On GitHub, click <strong>Tags</strong> on your repository’s main page (next to the branch name), click the wrong tag, and delete it.</li>
-<li>Create and push the right tag, as described above.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="add-an-instance-to-the-landing-page" class="level2" data-number="6.4">
-<h2 data-number="6.4" data-anchor-id="add-an-instance-to-the-landing-page"><span class="header-section-number">6.4</span> Add an instance to the landing page</h2>
-<p>You’ve now published the website of your new training instance. Visitors can’t find that website yet: the landing page doesn’t link to it. To add the landing page links, you edit <code>landing/data/instances.yml</code>. The landing page then links to your new training instance in two places:</p>
-<ul>
-<li>the <strong>Take me to the current instance</strong> button in the hero;</li>
-<li>the <strong>All training instances</strong> banner.</li>
-</ul>
-<p>You can do this before or after you publish the training instance, but only push it once the training instance is published: otherwise, the links lead to a page that doesn’t exist yet.</p>
-<p>To add your first training instance to the landing page:</p>
-<ol type="1">
-<li><p>Open <code>landing/data/instances.yml</code>. It lists the training instances the landing page links to: one entry per training instance, from <code>- slug:</code> to <code>sort_key:</code>. The comments at the top of the file explain each field.</p>
-<p><a href="images/instance-09-instancesoverview.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/instance-09-instancesoverview.png" class="img-fluid" style="width:80.0%" alt="Screenshot: all instances listed in instances.yml."></a></p></li>
-<li><p>The list contains example training instances. Change the first one, with <code>slug: "000000"</code>, into your own training instance: change its <code>slug</code>, <code>label</code>, <code>instance_url</code> and <code>sort_key</code>. The <code>slug</code> is the name of your training instance, the same as <code>instance</code> in <code>data/website.yml</code>. If registration is open, add the link to the registration page or form under <code>registration_url</code>. Without registration, keep <code>registration_url: ""</code> and the registration button will disappear.</p>
-<p>For example, for a June 2027 training instance with no registration:</p>
-<p><a href="images/instance-10-june27instance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="images/instance-10-june27instance.png" class="img-fluid" style="width:25.0%" alt="Screenshot: one instance filled out for a training instance in june 2027."></a></p></li>
-<li><p>Delete the other examples, <strong>202505</strong> and <strong>202411</strong>: each whole entry, from <code>- slug:</code> to <code>sort_key:</code>. They are only there to show how the list works in the template, and link to websites that don’t exist in your repository.</p></li>
-<li><p>Save the file, and check the preview of the landing page (<code>python scripts/preview_landing.py</code>): the hero button and the <strong>All training instances</strong> banner now show your training instance.</p>
-<p><a href="images/instance-11-instanceonlandingpage.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="images/instance-11-instanceonlandingpage.png" class="img-fluid" style="width:75.0%" alt="Screenshot: landing page showing the june 2027 training instance."></a></p>
-<p>Commit and push your changes. The landing page is published straight away.</p></li>
-</ol>
-<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Note
+<span class="screen-reader-only">Tip</span>Register now
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The website of the example training instance <strong>000000</strong> is removed by itself when you publish your own first training instance. You can still look up how something was set up in the template, in the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template">template repository</a>.</p>
+<p>If your training instance has registration (see <a href="./instance-pages-data-files.html">Instance pages - Data files</a>), the landing page also shows a <strong>Register now</strong> button while registration is open. The landing page checks this each time it is published, so the button may stay a little after registration closes, until your next change.</p>
 </div>
 </div>
 </section>
-<section id="prepare-the-next-training-instance" class="level2" data-number="6.5">
-<h2 data-number="6.5" data-anchor-id="prepare-the-next-training-instance"><span class="header-section-number">6.5</span> Prepare the next training instance</h2>
-<p>The next time your training is given, you keep working in the main folder. Everything you prepared last time is already there: your materials, instructor notes, team and settings. The previous training instance stays online until you publish the new one. After that, participants can still find its materials as they were, as its release tags on GitHub.</p>
-<div class="callout callout-style-default callout-important callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Important
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Before you start, make sure the previous training instance is published with its final release tag: once you change the main folder, the next release tag is for the new training instance.</p>
-</div>
-</div>
+</section>
+<section id="start-the-next-training-instance" class="level2" data-number="6.3">
+<h2 data-number="6.3" data-anchor-id="start-the-next-training-instance"><span class="header-section-number">6.3</span> Start the next training instance</h2>
+<p>The next time your training is given, you keep working in the same files. Everything you prepared last time is already there: your materials, instructor notes, team and settings.</p>
 <ol type="1">
 <li><p>In <code>data/website.yml</code>, change <code>instance</code> to the name of the new training instance, for example <code>"202711"</code>.</p></li>
 <li><p>Update the information of the new training instance, such as its dates, schedule and team: see <a href="./instance-pages-data-files.html">Instance pages - Data files</a>.</p>
@@ -572,15 +440,8 @@ Important
 </div>
 </div></li>
 <li><p>Commit and push your changes.</p></li>
-<li><p>When the new training instance is ready, publish it with its first release tag, for example <code>v2027.11.1</code>, as described in <a href="#publish">Publish a training instance</a>. Its website replaces the website of the previous training instance.</p></li>
-<li><p>Open <code>landing/data/instances.yml</code>.</p></li>
-<li><p>Add the new training instance: copy the entry of the current one, paste it at the top of the list, and change <code>slug</code>, <code>label</code>, <code>instance_url</code> and <code>sort_key</code>. Add a registration URL if registration is open.</p></li>
-<li><p>Make the new training instance the current one. In the entry of the previous training instance:</p>
-<ul>
-<li>change <code>status: current</code> to <code>status: previous</code>, and <code>show_in_hero: true</code> to <code>show_in_hero: false</code>;</li>
-<li>change <code>instance_url</code> to its latest release tag on GitHub, for example <code>"https://github.com/ORGANISATION/REPOSITORY-NAME/tree/v2027.06.2"</code>: its website is no longer online. You find the address on GitHub: click <strong>Tags</strong>, click the tag, and copy the address from your browser.</li>
-</ul>
-<p><a href="images/instance-15-nexttraininginstance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="images/instance-15-nexttraininginstance.png" class="img-fluid" style="width:45.0%" alt="Screenshot: landing/data/instances.yml with a new november 2027 training instance added."></a></p>
+</ol>
+<p>The website of the new training instance replaces the previous one, and the landing page links to it by itself.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -591,18 +452,12 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The training instance with <code>status: current</code> is the one the ‘take me to the current instance’ hero button leads to. Every other instance in the list needs to have <code>status: previous</code>, and a link to its release tag. If a previous instance still links to <code>./YYYYMM/</code>, the preview stops with an error that says so.</p>
+<p>As soon as you push the new <code>instance</code>, the website shows the new training instance, with whatever you have filled in so far. Prefer to keep the previous training instance online until the new one is ready? Then prepare everything in one go, and commit and push it all at once.</p>
 </div>
-</div></li>
-<li><p>Save the file, check the preview, and commit and push.</p></li>
-</ol>
+</div>
 </section>
-<section id="earlier-training-instances" class="level2" data-number="6.6">
-<h2 data-number="6.6" data-anchor-id="earlier-training-instances"><span class="header-section-number">6.6</span> Earlier training instances</h2>
-<p>Once the next training instance is published, an earlier training instance is no longer online, and its release tags never change. So you don’t correct an earlier training instance: corrections go into the current one. Anyone who wants to look up the materials of an earlier training can still browse them on GitHub, under <strong>Tags</strong>, exactly as they were.</p>
-</section>
-<section id="cheat-sheet" class="level2" data-number="6.7">
-<h2 data-number="6.7" data-anchor-id="cheat-sheet"><span class="header-section-number">6.7</span> Cheat sheet</h2>
+<section id="cheat-sheet" class="level2" data-number="6.4">
+<h2 data-number="6.4" data-anchor-id="cheat-sheet"><span class="header-section-number">6.4</span> Cheat sheet</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 28%">
@@ -618,39 +473,19 @@ Note
 </thead>
 <tbody>
 <tr class="odd">
-<td>Set the year and month of a training instance</td>
+<td>Set the year and month of the training instance</td>
 <td><code>data/website.yml</code></td>
 <td>Set <code>instance</code>, for example <code>"202706"</code></td>
 </tr>
 <tr class="even">
-<td>Publish a training instance</td>
-<td>VS Code, Command Palette (<strong>Cmd/Ctrl+Shift+P</strong>)</td>
-<td>Sync changes, then <strong>Git: Create Tag</strong> with a tag such as <code>v2027.06.1</code>, then <strong>Git: Push Tags</strong></td>
+<td>Publish a change</td>
+<td>VS Code, Source Control panel</td>
+<td>Commit and push: every push to <strong>main</strong> is published</td>
 </tr>
 <tr class="odd">
-<td>Publish it again after a change</td>
-<td>VS Code, Command Palette</td>
-<td>Create and push the next tag, for example <code>v2027.06.2</code></td>
-</tr>
-<tr class="even">
-<td>Add your first instance to the landing page</td>
-<td><code>landing/data/instances.yml</code></td>
-<td>Change the <code>"000000"</code> entry to your training instance, and delete the example instances</td>
-</tr>
-<tr class="odd">
-<td>Prepare the next training instance</td>
+<td>Start the next training instance</td>
 <td><code>data/website.yml</code>, <code>data/course.yml</code></td>
 <td>Change <code>instance</code>, and empty <code>version_doi</code> and <code>release_date</code></td>
-</tr>
-<tr class="even">
-<td>Add another instance to the landing page</td>
-<td><code>landing/data/instances.yml</code></td>
-<td>Copy the entry of the current training instance to the top, and change <code>slug</code>, <code>label</code>, <code>instance_url</code> and <code>sort_key</code></td>
-</tr>
-<tr class="odd">
-<td>Make a new instance the current one</td>
-<td><code>landing/data/instances.yml</code></td>
-<td>For the previous instance, set <code>status: previous</code>, <code>show_in_hero: false</code>, and <code>instance_url</code> to its latest release tag on GitHub</td>
 </tr>
 </tbody>
 </table>

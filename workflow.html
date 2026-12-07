@@ -447,11 +447,7 @@ Note
 </section>
 <section id="check-the-published-website" class="level2" data-number="3.5">
 <h2 data-number="3.5" data-anchor-id="check-the-published-website"><span class="header-section-number">3.5</span> Check the published website</h2>
-<p>After you push your changes to GitHub, GitHub rebuilds your website by itself. This usually takes one or two minutes. What happens next depends on the part you changed:</p>
-<ul>
-<li><strong>The landing page</strong> is published straight away.</li>
-<li><strong>A training instance</strong> is built and checked, but not published yet. You decide when it is ready, and publish it with a <strong>release tag</strong>: see <a href="./training-instances.html#publish">Publish a training instance</a>. That way, you can prepare your training instance step by step, without visitors seeing a half-finished website.</li>
-</ul>
+<p>After you push your changes to GitHub, GitHub rebuilds your website and publishes it by itself. This usually takes one or two minutes. What is on <strong>main</strong> is what is online: this goes for the landing page as well as the training instance.</p>
 <p>To follow it on GitHub:</p>
 <ol type="1">
 <li><p>Open your repository on GitHub and click the <strong>Actions</strong> tab.</p>
@@ -459,7 +455,7 @@ Note
 <li><p>Wait until both of these show a green checkmark:</p>
 <ul>
 <li><strong>deploy-landing</strong> (or <strong>deploy-instance</strong>, when you changed a training instance): builds your website;</li>
-<li><strong>pages build and deployment</strong>: publishes it. It doesn’t appear when you only changed a training instance that isn’t published yet.</li>
+<li><strong>pages build and deployment</strong>: publishes it.</li>
 </ul>
 <p><a href="images/workflow-18-pagesbuilddeployment.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="images/workflow-18-pagesbuilddeployment.png" class="img-fluid" style="width:75.0%" alt="Screenshot: Actions tab with deploy-landing and pages build and deployment both green."></a></p>
 <p>A yellow dot means it is still running.</p></li>
@@ -526,7 +522,7 @@ Note
 <tr class="odd">
 <td>9. Check</td>
 <td>GitHub, <strong>Actions</strong> tab</td>
-<td>Wait for the green checkmarks. A training instance is only published when you push a release tag: see <a href="./training-instances.html#publish">Publish a training instance</a></td>
+<td>Wait for the green checkmarks</td>
 </tr>
 <tr class="even">
 <td>10. Stop the preview</td>
