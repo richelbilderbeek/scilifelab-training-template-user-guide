@@ -17,8 +17,8 @@ citable and easy to reuse.
 > This fork, by Richèl Bilderbeek with the help of Claude (an AI
 > assistant by Anthropic), only rewrites the parts about publishing
 > training instances, to match a fork of the template that has no
-> `release-YYMM` branches and keeps only the current training instance
-> on `main` online. See the commit history for
+> `release-YYMM` branches and no separate landing page: the current
+> training instance on `main` is the website. See the commit history for
 > the exact changes. Please cite the original User Guide.
 
 ## Read the User Guide
@@ -32,10 +32,10 @@ The guide explains, step by step, how to:
 - set up your own copy of the template, and publish it as a website;
 - make changes, preview them and publish them;
 - understand how the repository is organised;
-- fill in the landing page of your training;
-- create training instances, and add them to the landing page;
-- fill in the website of a training instance, and add your training
-  materials and instructor notes;
+- set up the training instance, and start the next one when you give
+  the training again;
+- fill in the website, and add your training materials and instructor
+  notes;
 - make your training FAIR, and optionally publish it on Zenodo.
 
 No experience with Git, Python or Quarto is needed.

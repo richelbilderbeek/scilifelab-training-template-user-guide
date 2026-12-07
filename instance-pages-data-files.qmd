@@ -3,15 +3,16 @@ title: "Instance pages - Data files"
 ---
 
 Now that you have set up your training instance, it's time to fill it
-with the information about your training. As on the
-[landing page](landing-page.qmd), you do this in several data files. For training instances, some of these data files are **required**: the website can't be built until
+with the information about your training. You do this in several data
+files. Some of these data files are **required**: the website can't be built until
 they are filled in. Others are **optional**: which ones you use is up to
 you, and depends on the type of training you give.
 
 In this chapter, you will learn how to:
 
-- [Switch off template mode](#switch-off-template-mode): remove the
-  template banner, and let the README and citation describe your training.
+- [Switch off template mode](#switch-off-template-mode): replace the
+  README, remove the template banner, and let the citation describe
+  your training.
 - [Fill in the required data files](#fill-in-the-required-data-files): the
   overview page, the training and the team.
 - [Fill in the optional data files](#fill-in-the-optional-data-files): the schedule,
@@ -24,9 +25,8 @@ In this chapter, you will learn how to:
 [Where]{.bys-label}
 
 ::: {}
-In the data files in the `data` folder of the main folder of your
-repository (not the one in `landing`). Preview the training instance
-with `python scripts/preview.py`.
+In the data files in the `data` folder. Preview your website with
+`python scripts/preview.py`.
 :::
 :::
 
@@ -55,33 +55,74 @@ instance website.
 
 ## Switch off template mode
 
-Just like the [landing page](landing-page.qmd#switch-off-template-mode),
-your training instance still presents itself as the template: it shows
-the template banner, and the README, `CITATION.cff` and `.zenodo.json`
-describe the template instead of your training.
+Your repository starts as a copy of the template, so it still presents
+itself as the template, in two places:
 
-::: {.callout-note}
-Do this once, for your **first** training instance. Later training
-instances are prepared in the same folder (see
-[Start the next training instance](training-instances.qmd#start-the-next-training-instance)),
-so template mode stays switched off.
+- the `README.md` file, the description shown on your repository's main
+  page on GitHub, which still describes the template instead of your
+  training;
+- the yellow [Want to use this template?]{.template-label} banner at the
+  top of the overview page.
 
-You replaced the README already, for the landing page (see
-[Replace the README](landing-page.qmd#switch-off-template-mode)). There
-is only one README, so you don't need to do that again.
-:::
+In this section, you replace the README and then switch off
+**template mode**, so your repository presents your own training. You
+only do this once: when you start the next training instance, template
+mode stays switched off.
 
-1. Open `data/website.yml`, in the `data` folder of the main folder.
+### Replace the README {.unnumbered}
+
+The template comes with a ready-made README for your training, in
+`docs/_template-README.md`. Copy it over the current README, which
+describes the template: 
+
+1. In the Explorer panel, open the `docs` folder and then
+   `_template-README.md`.
+
+   ![](images/landing-02-templatereadme.png){width=85% fig-alt="Screenshot: template-README.md file in docs/ folder"}
+
+2. Select all text (**Cmd+A** or **Ctrl+A**) and copy it.
+3. Open `README.md` in the main folder of your repository, select all
+   text, and paste, so the copied text replaces it.
+
+   ![](images/landing-03-readme.png){width=85% fig-alt="Screenshot: README.md file in repository root with template-README text copied and pasted into it"}
+
+4. Delete the note at the top of the file, between `<!--` and `-->`,
+   and the line starting with `> **Template:**`.
+5. Fill in the parts marked **Write this yourself**. The other parts,
+   between `<!-- generated:... -->` lines, are filled in automatically
+   from your data files.
+6. Save the file.
+
+   ![](images/landing-04-editreadme.png){#readme-sections width=70% fig-alt="Screenshot: the README, with the parts to write yourself marked."}
+
+### Remove the template banner {.unnumbered}
+
+1. Open `data/website.yml`.
 2. Change `template: true` to `template: false`.
 
    ![](images/ipdatafiles-04-templatefalse.png){width=60% fig-alt="Screenshot: changed template:true to template:false in data/website.yml."}
 
 3. Save the file.
 4. The yellow [Want to use this template?]{.template-label} banner
-disappears from the overview page, and all automatically generated files, such as the README and `CITATION.cff`, now describe your training instance's details.
+disappears from the overview page, and all automatically generated files, such as the README and `CITATION.cff`, now describe your training's details.
 
    ![](images/ipdatafiles-05-templatebannergone.png){width=80% fig-alt="Screenshot: template banner gone on overview page."}
 
+::: {.callout-note collapse="true"}
+## Optional: delete the template files you no longer need
+
+Now you have switched off template mode, two things are not needed any more:
+
+- The `docs/_template-README.md` file
+- The entire `_template` folder
+
+You can delete both: in the Explorer panel, right-click each and choose
+**Delete**. Keep the rest of the `docs` folder!
+
+Deleting these means you cannot switch template mode on again (by
+setting `template: true`): the preview will then stop with an error,
+because the `_template` folder is missing.
+:::
 
 ## Fill in the required data files
 
@@ -105,8 +146,6 @@ of the overview page come from other data files.
 The table below gives a general overview of what to change in
 `data/website.yml` to customize it for your training. **More detailed explanations are in the file itself:** the explanations in the lines starting with `#` give the rules for each
 field. **Read them carefully as you work through the file.**   
-Many of the changes work the same as on the landing page, so visit
-[Customise the look](landing-page.qmd#customise-the-look) for additional detailed info. 
 
 | Part of `website.yml` | What it sets | What to do |
 |---|---|---|
@@ -159,8 +198,7 @@ your own materials, as described in
 
 ### `course.yml`: the training {.unnumbered}
 
-`data/course.yml` describes your training instance, in the same way as
-on the landing page. The information appears on the overview page, the
+`data/course.yml` describes your training. The information appears on the overview page, the
 **Syllabus** page, the README and the citation of your training. It also
 helps people find your training on Zenodo and in training registries
 such as TeSS.
@@ -189,6 +227,7 @@ in two ways:
 | `language`**\*** | The Syllabus page, the README and the citation | For example `"English"` |
 | `target_audience`**\***, `expertise_level`, `prerequisites` | The Syllabus page | Who the training is for, and what they need to know or have before |
 | `learning_outcomes`**\***, `keywords`**\*** | The Syllabus page and the citation | What participants can do afterwards, and a few terms that describe the subject |
+| `topics` | The Syllabus page, under **Topics covered** | The main topics, as short phrases. Leave the list empty, `[]`, to leave the section out |
 | `credits`, `examination` | The Syllabus page | Credits, and how participants are assessed, if at all |
 | `organizers`**\***, `content_providers`, `funding` | The Syllabus page and the footer; `organizers` also in the citation | The organisations behind the training |
 | `contact` → `email`**\*** | The Syllabus page | The address participants send questions to |
@@ -252,9 +291,10 @@ It depends on how you set up your training instances (see
 
 ### The team: team.yml {.unnumbered}
 
-`data/team.yml` describes the team behind this specific instance of your training: the people who lead it, teach it, or contributed to it. The
-team can change from one training instance to the next, so each
-training instance has its own `team.yml`.
+`data/team.yml` describes the team behind your training: the people
+who started it, lead it, teach it, or contributed to it. The team can
+change from one training instance to the next: update it when you start
+the next one.
 
 The people in `data/team.yml` appear on the **Team** page, in the team
 preview on the overview page, and with the training leads on the
@@ -275,7 +315,7 @@ To **remove** a person, delete their whole entry.
 | Field | Where it appears | What to fill in |
 |---|---|---|
 | `given_names`**\***, `family_names`**\*** | Everywhere the person is shown | The person's name |
-| `roles`**\*** | The Team page, the overview page and the README | `Training lead`, `Instructor` or `Contributor` |
+| `roles`**\*** | The Team page, the overview page and the README | `Founder`, `Training lead`, `Instructor` or `Contributor`. Founders started the training and are listed first on the Team page. A person can have more than one role |
 | `affiliation`**\*** | The Team page, the overview page, the Syllabus page and the citation | The person's organisation |
 | `job_title`, `bio` | The Team page | Their job, and one or two sentences about them |
 | `email`, `course_contact` | The Team page and the Syllabus page | At least one person needs `course_contact: true` and an `email` |
@@ -441,7 +481,8 @@ And the **Announcements** page shows all of them, newest first:
 
 | To... | Where | What to do |
 |---|---|---|
-| Switch off template mode (first instance only) | `data/website.yml` | Set `template: false`. The README was already replaced for the landing page |
+| Replace the README | `README.md` | Replace its contents with `docs/_template-README.md`, and fill in the parts marked **Write this yourself** |
+| Switch off template mode | `data/website.yml` | Set `template: false` |
 | Set up the overview page | `data/website.yml` | `logos` under `navbar`, `welcome`, `registration` and `pages` |
 | Describe the training instance | `data/course.yml` | Fill in the required fields listed at the top of the file, and check the licence under `reuse` |
 | Add the team | `data/team.yml` | One entry per person. At least one person with `course_contact: true` and an `email` |

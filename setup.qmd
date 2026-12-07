@@ -178,10 +178,9 @@ on once.
 ## No gh-pages in the list?
 
 Then your website hasn't been built yet, for example because the
-permissions above weren't set yet. Click **Actions**, choose
-**deploy-landing** in the list on the left, click **Run workflow**, and
-then **Run workflow** again. Do the same for **deploy-instance**. When
-both have a green check, try again.
+permissions above weren't set yet. Click **Actions**, choose **deploy**
+in the list on the left, click **Run workflow**, and then
+**Run workflow** again. When it has a green check, try again.
 :::
 
 ::: {.callout-note collapse="true"}

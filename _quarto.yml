@@ -19,7 +19,6 @@ book:
     - setup.qmd
     - workflow.qmd
     - repository-structure.qmd
-    - landing-page.qmd
     - training-instances.qmd
     - instance-pages-data-files.qmd
     - instance-pages-content.qmd

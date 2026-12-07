@@ -25,8 +25,7 @@ In this chapter, you will learn:
 [Where]{.bys-label}
 
 ::: {}
-In the data files of your training instance, in `data`, and of your
-landing page, in `landing/data`.
+In the data files, in the `data` folder.
 
 Publishing on Zenodo takes place on GitHub and on
 [zenodo.org](https://zenodo.org).
@@ -99,7 +98,7 @@ FAIRification:
 | `CITATION.cff` | How to cite your training. GitHub shows it as a **Cite this repository** button, and reference managers such as Zotero can read it. |
 | `.zenodo.json` | The title, authors, licence, keywords and funding, for Zenodo. |
 | The generated parts of `README.md` | The training information, contributors, citation and licence. |
-| Bioschemas markup, hidden in the landing page and the training instance overview page | Lets training registries such as ELIXIR TeSS find your training. |
+| Bioschemas markup, hidden in the overview page | Lets training registries such as ELIXIR TeSS find your training. |
 
 : {tbl-colwidths="[35,65]"}
 
@@ -123,10 +122,7 @@ This chapter goes through these steps one by one.
 The generated files take their information from your data files (see [FAIRification: the automated part](#fairification-the-automated-part)), so
 it's important to fill these in and keep them up to date. You probably
 filled in most of the FAIR information already, when you set up your
-training. To complete FAIRification, check these fields for your
-**training instance**, in `data`. The fields that also appear on the
-landing page, such as the licence and keywords, should be the same in
-`landing/data`:
+training. To complete FAIRification, check these fields:
 
 | Information | Where | Good to know |
 |---|---|---|
@@ -429,12 +425,7 @@ the DOI.
 
    Leave the other fields under `reuse` as they are. Save the file.
 
-3. Open `landing/data/course.yml`. Add the DOI **of all versions** and
-   the release date. Save the file.
-
-   ![](images/fair-22-doitomain.png){width=90% fig-alt="The reuse part of landing/data/course.yml, with doi and release_date filled in."}
-
-4. Commit and push your changes. When the website has finished
+3. Commit and push your changes. When the website has finished
    building, the DOI shows up in `CITATION.cff`, in the README and on
    your website.
 

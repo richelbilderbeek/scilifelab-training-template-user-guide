@@ -30,10 +30,9 @@ teach your training, for everyone who teaches or reuses it.
 [Where]{.bys-label}
 
 ::: {}
-In the main folder of your repository, which holds your training
-instance. Your materials go in the `content` folder, and the notes for
-other instructors in the `instructors` folder. Preview the training
-instance with `python scripts/preview.py`.
+Your materials go in the `content` folder, and the notes for other
+instructors in the `instructors` folder. Preview your website with
+`python scripts/preview.py`.
 :::
 :::
 

@@ -54,9 +54,7 @@ or Quarto. Please keep to these conventions.
 - **Chapters by name, not by number:** write *see
   [Training instances](training-instances.qmd)*, not *see chapter 6*.
   Chapter numbers change when chapters are added.
-- **Folders by their full path**, for example `data/course.yml` for the
-  training instance or `landing/data/course.yml` for the landing page,
-  so it is always clear which part a step happens in.
+- **Files by their full path**, for example `data/course.yml`.
 
 ### Examples
 
@@ -100,8 +98,9 @@ the main steps stay short. Quarto has no `callout-info`.
 
 - Put images in `images/`, named after the chapter, a number and a short
   description: `fair-17-doibadge.png`. The prefixes in use are `index`,
-  `setup`, `workflow`, `structure`, `landing`, `instance`, `ipdatafiles`,
-  `ipcontent` and `fair`.
+  `setup`, `workflow`, `structure`, `instance`, `ipdatafiles`,
+  `ipcontent` and `fair`. Images of the removed landing page chapter
+  keep their `landing` prefix.
 - Give every image alt text with `fig-alt` that describes what it shows,
   for readers who can't see it: `![](images/fair-17-doibadge.png){fig-alt="…"}`.
 - Inside a numbered list, indent an image 3 spaces, with a blank line

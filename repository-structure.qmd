@@ -2,37 +2,32 @@
 title: "Repository structure"
 ---
 
-You now know how to make a change to your training website by changing data files in your training repository, and how to publish it. Before you replace all the template data with your training's data and add your training materials, it helps to know how your repository is organised.   
+You now know how to make a change to your training website by changing data files in your training repository, and how to publish it. Before you replace all the template data with your training's data and add your training materials, it helps to know how your repository is organised.
 This chapter shows where each part of your website lives in the repository, so you always know where to make a change.
 
 You will learn about:
 
-- the **two parts** of your repository: the landing page, and the
-  training instance;
-- **one training instance**: why only the current one is online;
-- the **files and folders** of each part: which ones you change,
-  which ones are updated automatically, and which ones to leave alone;
+- **one website, one training instance**: what your repository holds,
+  and what is online;
+- the **files and folders**: which ones you change, which ones are
+  updated automatically, and which ones to leave alone;
 - the **data files**: the files you fill in to build your website.
 
-## Two parts {#two-parts}
+## One website, one training instance {#one-training-instance}
 
-Your training repository holds two parts of your website. Both are in
-the same branch, **main**, so everything you work on is in one place:
+Your repository holds the website of your training. It shows **one**
+training instance: the current time your training is given, with its
+dates, schedule, practical information, team and training materials.
+A new repository made from the template comes with an example training
+instance, **000000**.
 
-- The **`landing` folder** holds the **landing page**: the general page
-  about your training, with its description, learning outcomes and
-  team, and a link to the current training instance.
+![](images/structure-03-instancepage.png){width=60% fig-alt="Screenshot: the overview page of the training website."}
 
-  ![](images/structure-02-landingpage.png){width=60% fig-alt="Screenshot: landing page."}
-
-- **Everything outside the `landing` folder** (the main folder of your
-  repository) holds the **training instance**: the website for the
-  current time the training is given, with its dates, schedule,
-  practical information, team and training materials. A new repository
-  made from the template comes with an example training instance,
-  **000000**.
-
-  ![](images/structure-03-instancepage.png){width=60% fig-alt="Screenshot: training instance page."}
+Everything you work on is in one branch, **main**, and what is on
+**main** is what is online: every change you push is published. When
+you give your training again, you don't make a copy: you update the
+same files for the next training instance (see
+[Training instances](training-instances.qmd#start-the-next-training-instance)).
 
 Your repository has one more branch, **gh-pages**. It holds the
 **published website**: the finished pages that visitors see. GitHub
@@ -42,39 +37,6 @@ builds them from **main** and updates this branch automatically.
 Never edit the **gh-pages** branch yourself. GitHub updates it
 automatically.
 :::
-
-## One training instance {#one-training-instance}
-
-Your repository always holds **one** training instance: the current
-one. What is on **main** is what is online: every change you push is
-published. When you give your training again, you don't make a copy:
-you update the same files for the next training instance, and its
-website replaces the previous one (see
-[Training instances](training-instances.qmd#start-the-next-training-instance)).
-
-### An example {.unnumbered}
-
-This is what a repository looks like for a training that was given in
-May 2027, and is now being prepared for November 2027:
-
-```text
-Your repository
-│
-├── main               What you work on, and what is online.
-│   ├── landing/       The landing page, with a link to the current
-│   │                  training instance.
-│   └── (the rest)     The training instance of November 2027.
-│
-└── gh-pages           The published website: the landing page and the
-                       current training instance. Updated automatically.
-```
-
-In this repository, you would work on these parts:
-
-| I want to... | I work on... |
-|---|---|
-| Change the landing page | The `landing` folder |
-| Prepare the November 2027 training | The main folder |
 
 ::: {.callout-note}
 ## What about tags?
@@ -107,40 +69,19 @@ together with your own changes, as described in
 [Commit and push your changes](workflow.qmd#commit-and-push-your-changes).
 :::
 
-## Files of the landing page
+## Files and folders
 
-Everything for your training's landing page lives in the `landing`
-folder. The table below explains what each file and folder is for, and
-whether you edit it ✏️, it's updated automatically 🔄, or you can leave
-it alone 🔒.
-
-| File or folder | What it contains | Kind of file |
-|---|---|:---:|
-| `landing/data/course.yml` | The title, description, learning outcomes, etc. of your training as a whole | ✏️ |
-| `landing/data/team.yml` | The people behind the training: its founders and contributors | ✏️ |
-| `landing/data/website.yml` | The logos, button texts and footer of the landing page | ✏️ |
-| `landing/img/` | The images and logos used on the landing page | ✏️ |
-| `landing/_generated/` | The sections of the landing page, built from your data files | 🔄 |
-| `landing/index.qmd`, `landing/_sections/` | The building blocks that put the landing page together | 🔒 |
-| `landing/styles.css` | The look of the landing page: colours, fonts and layout | 🔒 |
-| `landing/_quarto.yml` | Settings for Quarto | 🔒 |
-
-: {tbl-colwidths="[33,52,15]"}
-
-## Files of the training instance
-
-Everything outside the `landing` folder belongs to the training
-instance: its information pages, your training materials, notes
-for instructors who teach or reuse the training, and the files that
-describe your repository on GitHub and Zenodo.
+Your repository holds the pages of your website, your training
+materials, notes for instructors who teach or reuse the training, and
+the files that describe your repository on GitHub and Zenodo.
 
 The table below explains what each one is for, and whether you edit it
 ✏️, it's updated automatically 🔄, or you can leave it alone 🔒.
 
 | File or folder | What it contains | Kind of file |
 |---|---|:---:|
-| `data/course.yml` | The title, dates, location and description of this training instance, and how others may reuse and cite it (required)| ✏️ |
-| `data/team.yml` | The organisers, instructors and helpers (required)| ✏️ |
+| `data/course.yml` | The title, dates, location, description, learning outcomes and topics of the training, and how others may reuse and cite it (required)| ✏️ |
+| `data/team.yml` | The founders, training leads, instructors and contributors (required)| ✏️ |
 | `data/website.yml` | The year and month of the training instance, the logos, texts and sections of the overview page, the registration, and the footer (required)| ✏️ |
 | `data/schedule.yml` | The schedule of the training (optional) | ✏️ |
 | `data/announcements.yml`, `practicalities.yml`, `preparation.yml`, `faq.yml`, `resources.yml` | The information pages, with extra information about the training instance: announcements, practicalities such as the venue and travel, preparation before the training, frequently asked questions, and further resources (all optional) | ✏️ |
@@ -156,7 +97,7 @@ The table below explains what each one is for, and whether you edit it
 | `index.qmd`, `schedule.qmd`, `team.qmd` and the other `.qmd` files | The pages of the website. They collect their content from your data files | 🔒 |
 | `_sections/`, `js/`, `styles.css` | The building blocks, interactive parts and look of the website | 🔒 |
 | `_template/` | Information about the template itself, used only while template mode is on. You can delete it once you've switched template mode off | 🔒 |
-| `scripts/`, `tests/` | The scripts that build the website (also the landing page), and the tests that check them | 🔒 |
+| `scripts/`, `tests/` | The scripts that build the website, and the tests that check them | 🔒 |
 | `.github/` | The automatic processes that publish your website on GitHub, and that check once a week for broken links, typos and a new version of the template | 🔒 |
 | `.template-version` | The version of the template your training is based on. If a newer version comes out, an issue appears in your repository to tell you, with a link to what has changed and how to update your repository | 🔒 |
 | `.vscode/` | Settings for VS Code, such as the extensions it recommends when you open the repository | 🔒 |
@@ -165,19 +106,19 @@ The table below explains what each one is for, and whether you edit it
 : {tbl-colwidths="[30,55,15]"}
 
 When you preview your website, a few more folders appear on your
-computer: `_site/` and `landing/_site/` (the websites themselves),
-`.quarto/` and `.venv/` (your environment). They are listed in
+computer: `_site/` (the website itself), `.quarto/` and `.venv/`
+(your environment). They are listed in
 `.gitignore`, so they are never uploaded to GitHub, and you can ignore
 them.
 
 ## Data files
 
-As the tables above show, most of the files you edit, for the landing page as well as for the training instance, are **data files**:
-the files ending in `.yml` in the `data` folders.
+As the table above shows, most of the files you edit are **data files**:
+the files ending in `.yml` in the `data` folder.
 
 ### What you see in a data file {.unnumbered}
 
-When you open a data file, for example `landing/data/course.yml`, you
+When you open a data file, for example `data/course.yml`, you
 see three kinds of text. VS Code shows each in its
 own colour:
 

@@ -16,8 +16,8 @@ template is theirs.**
 
 This fork, by Richèl Bilderbeek with the help of Claude (an AI assistant
 by Anthropic), only simplifies how training instances are published:
-there are no branches per training instance, and only the current
-training instance, on **main**, is online.
+there are no branches per training instance and no separate landing
+page: the current training instance, on **main**, is the website.
 :::
 
 This guide shows you, step by step, how to make an open-source,
@@ -31,7 +31,7 @@ recurring or one-off, self-paced or in cohorts.
 
 This is what a training website made with the template looks like:
 
-![](images/index-01-examplewebsite.png){fig-alt="The example training website made with the template. On the left is the landing page, which describes the training as a whole. An arrow goes from its list of all training instances to the overview page of one training instance on the right."}
+![](images/structure-03-instancepage.png){fig-alt="The overview page of the example training website made with the template."}
 
 Click any image in this guide to see it larger. 
 Want to look around more? Visit the [example training website](https://richelbilderbeek.github.io/scilifelab-training-template).
@@ -71,8 +71,8 @@ account. You don't need any experience with Git, Python or Quarto: the
 guide explains every step.
 
 The chapters follow the order in which you build your website: setting
-up your copy, the landing page, your training instances and materials,
-and finally making your training FAIR. Work through them in order, or go straight to the chapter you need.
+up your copy, your training instance and materials, and finally making
+your training FAIR. Work through them in order, or go straight to the chapter you need.
 
 [Start here →](setup.qmd){.btn .btn-primary}
 

@@ -2,10 +2,10 @@
 title: "Training instances"
 ---
 
-Your landing page now introduces your training as a whole. The next step
-is to set up the time your training is actually given, with its own
-website and training materials. This is the **training instance**,
-which learners reach from the landing page.
+Your website shows one **training instance**: the time your training
+is actually given, with its dates, team and training materials. In
+this chapter, you give it its name, and learn what to do when you give
+your training again.
 
 In this chapter, you will learn how to:
 
@@ -23,8 +23,7 @@ In this chapter, you will learn how to:
 [Where]{.bys-label}
 
 ::: {}
-In `data/website.yml`, in the `data` folder of the main folder of your
-repository (not the one in `landing`).
+In `data/website.yml`.
 :::
 :::
 
@@ -53,19 +52,12 @@ instances.
 A **training instance** is one time your training is given, for example
 in May 2027, with its own dates, schedule, team and materials.
 
-Your repository holds **one** training instance: the current one, in
-the main folder of your repository. What is on the **main** branch is
-what is online: every change you push is published (see
-[Regular workflow](workflow.qmd)). When you give your training again,
-you update the same files for the next training instance, and its
-website replaces the previous one.
-
-The landing page links to the training instance with the
-**Take me to the current instance** button in the hero. It finds the
-address by itself: you don't need to change anything on the landing
-page.
-
-![](images/instance-01-herobutton.png){fig-alt="Screenshot: current instance button in landing page hero."}
+Your website shows **one** training instance: the current one. What
+is on the **main** branch is what is online: every change you push is
+published (see [Regular workflow](workflow.qmd)). When you give your
+training again, you update the same files for the next training
+instance, and the website shows the new one. The address of your
+website stays the same.
 
 Is your training **self-paced**, or given to several **cohorts**? The template works for those too: open the matching box below.
 
@@ -125,8 +117,8 @@ month in two digits. For example:
 
 : {tbl-colwidths="[50,50]"}
 
-The six digits also become the address of its website, for example
-`https://ORGANISATION.github.io/REPOSITORY-NAME/202705/`.
+The name is used as the version of your training, for example in the
+citation and on Zenodo. It doesn't change the address of your website.
 
 For self-paced training and training in cohorts (see
 [What is a training instance?](#what-is-a-training-instance)), use these
@@ -145,8 +137,7 @@ year and month:
 Your copy of the template comes with an example training instance,
 named **000000**. You turn it into your own training instance:
 
-1. Open `data/website.yml`, in the `data` folder of the main folder (not
-   the one in `landing`).
+1. Open `data/website.yml`, in the `data` folder.
 2. Find the line `instance: "000000"`, and change `000000` to the name
    of your training instance, for example:
 
@@ -157,28 +148,14 @@ named **000000**. You turn it into your own training instance:
    Keep the quotation marks.
 3. Save the file, and commit and push your change.
 
-Your training instance is now online, at
-`https://ORGANISATION.github.io/REPOSITORY-NAME/202706/`, and the
-**Take me to the current instance** button on the landing page leads
-there. The website of the example training instance **000000** is
-removed by itself.
+The citation of your training, and the README, now show this as the
+version.
 
 You can now fill in the rest of the training instance: its dates,
 schedule and team, and your training materials. See
 [Instance pages - Data files](instance-pages-data-files.qmd) and
 [Instance pages - Content](instance-pages-content.qmd). Every change you
 push is published straight away.
-
-::: {.callout-tip}
-## Register now
-
-If your training instance has registration (see
-[Instance pages - Data files](instance-pages-data-files.qmd)), the
-landing page also shows a **Register now** button while registration
-is open. The landing page checks this each time it is published, so
-the button may stay a little after registration closes, until your
-next change.
-:::
 
 ## Start the next training instance
 
@@ -200,8 +177,7 @@ materials, instructor notes, team and settings.
 
 3. Commit and push your changes.
 
-The website of the new training instance replaces the previous one,
-and the landing page links to it by itself.
+Your website now shows the new training instance.
 
 ::: {.callout-note}
 As soon as you push the new `instance`, the website shows the new
