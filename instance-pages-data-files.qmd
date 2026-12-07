@@ -392,7 +392,7 @@ come from the required files `team.yml` and `course.yml`.
 
 ::: {.callout-tip}
 Deleted a file, and changed your mind later? Every data file is still in the
-[template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template/tree/main/data).
+[template repository](https://github.com/richelbilderbeek/scilifelab-training-template/tree/main/data).
 Copy it from there, or from an earlier version of your own repository
 on GitHub.
 :::

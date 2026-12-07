@@ -282,7 +282,7 @@ page's `.qmd` file, below the header, in **Markdown**: a simple way of
 formatting text.
 
 For help with Markdown, the template comes with its own guide: the
-[example content pages](https://scilifelab-training.github.io/scilifelab-training-template/0000/content/index.html).
+[example content pages](https://richelbilderbeek.github.io/scilifelab-training-template/000000/content/index.html).
 They show how to write headings, lists, tables, callout boxes, images,
 videos and links, each with the Markdown ready to copy and paste into
 your own pages.
@@ -295,7 +295,7 @@ files in the **`docs` folder** of your training instance:
 ![](images/ipcontent-14-docsfolder.png){width=40% fig-alt="Screenshot: the docs folder in the VS Code Explorer, with images, a PDF and a data file used on the content pages."}
 
 Then link to them from your pages: the example page
-[Images, presentations and videos](https://scilifelab-training.github.io/scilifelab-training-template/0000/content/module-3/images-presentations-videos.html)
+[Images, presentations and videos](https://richelbilderbeek.github.io/scilifelab-training-template/000000/content/module-3/images-presentations-videos.html)
 shows how.
 
 - Only the files you link to from a page are published on your website.
@@ -313,8 +313,8 @@ several options:
 
 | Option | Good to know |
 |---|---|
-| **Upload files to the repository**, for example PDF slides | Put the file in the `docs` folder, and link to it from your page: see [Linking to a file or resource within your training repository](https://scilifelab-training.github.io/scilifelab-training-template/0000/content/module-3/links.html). The file is kept in your repository, so it stays available as long as your repository does |
-| **Link to an online file**, such as Google Slides | See [Linking to resources hosted elsewhere](https://scilifelab-training.github.io/scilifelab-training-template/0000/content/module-3/links.html). Easy to make and update together, but the link can stop working, or need access rights that others don't have |
+| **Upload files to the repository**, for example PDF slides | Put the file in the `docs` folder, and link to it from your page: see [Linking to a file or resource within your training repository](https://richelbilderbeek.github.io/scilifelab-training-template/000000/content/module-3/links.html). The file is kept in your repository, so it stays available as long as your repository does |
+| **Link to an online file**, such as Google Slides | See [Linking to resources hosted elsewhere](https://richelbilderbeek.github.io/scilifelab-training-template/000000/content/module-3/links.html). Easy to make and update together, but the link can stop working, or need access rights that others don't have |
 | **Make presentations in Quarto** | Part of your training website, and archived with it. More technical, and takes some getting used to |
 
 : {tbl-colwidths="[35,65]"}

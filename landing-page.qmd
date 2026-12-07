@@ -2,7 +2,7 @@
 title: "Landing page"
 ---
 
-You are now ready to make the template your own. In this chapter, we start with customizing the [landing page](https://scilifelab-training.github.io/scilifelab-training-template/), which is the front door of your training. It introduces the training as a whole, and helps visitors decide whether to register, or which training
+You are now ready to make the template your own. In this chapter, we start with customizing the [landing page](https://richelbilderbeek.github.io/scilifelab-training-template/), which is the front door of your training. It introduces the training as a whole, and helps visitors decide whether to register, or which training
 instance to open.
 
 The figure below shows the parts of the landing page, and the names this

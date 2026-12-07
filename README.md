@@ -1,7 +1,7 @@
 # SciLifeLab Training Webpage Template User Guide
 
 This repository contains the User Guide for the
-**[SciLifeLab Training Webpage Template](https://scilifelab-training.github.io/scilifelab-training-template/)**:
+**[SciLifeLab Training Webpage Template](https://richelbilderbeek.github.io/scilifelab-training-template/)**:
 a ready-made, SciLifeLab-branded website for your training, built with
 Quarto and published with GitHub Pages. With the template, you create,
 publish and maintain a FAIR website for your training: findable,
@@ -44,7 +44,7 @@ No experience with Git, Python or Quarto is needed.
 
 The template itself is maintained in a separate repository:
 
-**[SciLifeLab Training Webpage Template](https://github.com/SciLifeLab-Training/scilifelab-training-template)**
+**[SciLifeLab Training Webpage Template](https://github.com/richelbilderbeek/scilifelab-training-template)**
 
 If you want to use the template, start with the published User Guide.
 
@@ -89,10 +89,10 @@ the repository it's about:
 
 - **The User Guide**, for example a step that is unclear, a screenshot
   that is out of date, or a broken link:
-  [issues of the User Guide](https://github.com/SciLifeLab-Training/scilifelab-training-template-user-guide/issues).
+  [issues of the User Guide](https://github.com/richelbilderbeek/scilifelab-training-template-user-guide/issues).
 - **The template itself**, for example a page that doesn't build, or a
   feature you'd like:
-  [issues of the template](https://github.com/SciLifeLab-Training/scilifelab-training-template/issues).
+  [issues of the template](https://github.com/richelbilderbeek/scilifelab-training-template/issues).
 
 Not sure which one? Either is fine, or email us at
 [training@scilifelab.se](mailto:training@scilifelab.se).

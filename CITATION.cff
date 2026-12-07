@@ -22,13 +22,13 @@ keywords:
   - FAIR
   - open educational resources
 license: CC-BY-4.0
-url: https://scilifelab-training.github.io/scilifelab-training-template-user-guide/
-repository-code: https://github.com/SciLifeLab-Training/scilifelab-training-template-user-guide
+url: https://richelbilderbeek.github.io/scilifelab-training-template-user-guide/
+repository-code: https://github.com/richelbilderbeek/scilifelab-training-template-user-guide
 version: 1.0.0-alpha
 references:
   - type: software
     title: SciLifeLab Training Webpage Template
     authors:
       - name: SciLifeLab Training Hub
-    url: https://scilifelab-training.github.io/scilifelab-training-template/
-    repository-code: https://github.com/SciLifeLab-Training/scilifelab-training-template
+    url: https://richelbilderbeek.github.io/scilifelab-training-template/
+    repository-code: https://github.com/richelbilderbeek/scilifelab-training-template

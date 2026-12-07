@@ -11,8 +11,8 @@ Open an issue in the repository your problem or idea is about:
 
 | About | For example | Where |
 |---|---|---|
-| The User Guide | A step that is unclear, a screenshot that is out of date, a broken link, or a missing explanation | [Issues of the User Guide](https://github.com/SciLifeLab-Training/scilifelab-training-template-user-guide/issues) |
-| The template | A website that doesn't build, an error message, or a feature you'd like | [Issues of the template](https://github.com/SciLifeLab-Training/scilifelab-training-template/issues) |
+| The User Guide | A step that is unclear, a screenshot that is out of date, a broken link, or a missing explanation | [Issues of the User Guide](https://github.com/richelbilderbeek/scilifelab-training-template-user-guide/issues) |
+| The template | A website that doesn't build, an error message, or a feature you'd like | [Issues of the template](https://github.com/richelbilderbeek/scilifelab-training-template/issues) |
 
 Not sure which one? Either is fine: we move issues to the right repository
 if needed. You can also email us at
