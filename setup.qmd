@@ -126,9 +126,8 @@ Your new repository contains a full copy of the template website. From
 the files in your repository, GitHub automatically builds your training
 website, and publishes it at its own web address.
 
-In this step, you check two settings to make sure your website can be
-updated and is online, and you add the link to your website to the main
-page of your repository.
+In this step, you check that your website can be updated, switch it on,
+and add the link to your website to the main page of your repository.
 
 ### Check that your website can be updated {.unnumbered}
 
@@ -152,40 +151,45 @@ organisation controls this setting. Ask an administrator of the
 organisation to allow it for your repository.
 :::
 
-### Check that your website is online {.unnumbered}
+### Switch on your website {.unnumbered}
+
+GitHub has built your website, but doesn't show it yet: you switch it
+on once.
 
 1. In your repository, click **Settings**, then **Pages** in the menu on
    the left.
 
    ![](images/setup-04-settings.png){fig-alt="The top of a GitHub repository page, with the Settings tab."}
 
-2. At the top of the page, look for **Your site is live at**, followed by
-   your website address. It looks like
-   `https://ORGANISATION.github.io/REPOSITORY-NAME/`, with your
+2. Under **Source**, choose **Deploy from a branch**.
+3. Under **Branch**, choose **gh-pages** and **/ (root)**, and click
+   **Save**.
+
+   ![](images/setup-08-deploy.png){fig-alt="The Build and deployment settings on the Pages settings of GitHub, with Deploy from a branch as the source, and the branch gh-pages and the folder / (root) selected."}
+
+4. Wait a minute or two and refresh the page. At the top, you now see
+   **Your site is live at**, followed by your website address. It looks
+   like `https://ORGANISATION.github.io/REPOSITORY-NAME/`, with your
    organisation (or user name) and repository name filled in.
 
    ![](images/setup-07-websitelive.png){fig-alt="The Pages settings of a GitHub repository, with the message Your site is live at, followed by the website address."}
 
 ::: {.callout-note collapse="true"}
-## Don't see "Your site is live at"?
+## No gh-pages in the list?
 
-Sometimes GitHub doesn't switch on publishing by itself. You can do it
-yourself:
+Then your website hasn't been built yet, for example because the
+permissions above weren't set yet. Click **Actions**, choose
+**deploy-landing** in the list on the left, click **Run workflow**, and
+then **Run workflow** again. Do the same for **deploy-instance**. When
+both have a green check, try again.
+:::
 
-1. On the same page, under **Source**, choose **Deploy from a branch**.
-2. Under **Branch**, choose **gh-pages** and **/ (root)**, and click
-   **Save**.
+::: {.callout-note collapse="true"}
+## Is the repository in an organisation, and can't you change this?
 
-   ![](images/setup-08-deploy.png){fig-alt="The Build and deployment settings on the Pages settings of GitHub, with Deploy from a branch as the source, and the branch gh-pages and the folder / (root) selected."}
-
-3. Wait a minute or two and refresh the page. **Your site is live at**
-   now appears at the top.
-
-**No gh-pages in the list?** Then your website hasn't been built yet,
-for example because the permissions above weren't set yet. Click
-**Actions**, choose **deploy-landing** in the list on the left, click
-**Run workflow**, and then **Run workflow** again. Do the same for
-**deploy-instance**. When both have a green check, try again.
+Changing the **Pages** settings needs the admin role on the repository.
+Ask an owner of the organisation to do these steps, or to give you the
+admin role.
 :::
 
 
