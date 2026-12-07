@@ -7,6 +7,19 @@ Quarto and published with GitHub Pages. With the template, you create,
 publish and maintain a FAIR website for your training: findable,
 citable and easy to reuse.
 
+> [!NOTE]
+> **This is a derived work.** This repository is a fork of the
+> [SciLifeLab Training Webpage Template User Guide](https://github.com/SciLifeLab-Training/scilifelab-training-template-user-guide)
+> by **Ineke Luijten** of the SciLifeLab Training Hub, who wrote the
+> guide, its structure, examples and screenshots. **By far the most work
+> in this repository is hers.**
+>
+> This fork, by Richel Bilderbeek with the help of Claude (an AI
+> assistant by Anthropic), only rewrites the parts about publishing
+> training instances, to match a fork of the template that uses release
+> tags instead of `release-YYMM` branches. See the commit history for
+> the exact changes. Please cite the original User Guide.
+
 ## Read the User Guide
 
 The published User Guide is available at:

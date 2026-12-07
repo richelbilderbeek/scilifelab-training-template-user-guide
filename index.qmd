@@ -5,6 +5,21 @@ body-classes: intro-page
 
 Welcome to the **SciLifeLab Training Webpage Template User Guide**!
 
+::: {.callout-note title="This is a derived work"}
+This is a fork of the
+[SciLifeLab Training Webpage Template User Guide](https://scilifelab-training.github.io/scilifelab-training-template-user-guide/)
+by **Ineke Luijten**, for the
+[SciLifeLab Training Webpage Template](https://github.com/SciLifeLab-Training/scilifelab-training-template)
+by **Ineke Luijten, Nina Norgren and Dimitris Panouris**, all of the
+SciLifeLab Training Hub. **By far the most work in this guide and in the
+template is theirs.**
+
+This fork, by Richel Bilderbeek with the help of Claude (an AI assistant
+by Anthropic), only changes how training instances are published: with
+release tags instead of branches, with only the current training
+instance online.
+:::
+
 This guide shows you, step by step, how to make an open-source,
 FAIR-*by-design* website for your training with the
 **[SciLifeLab Training Webpage Template](https://scilifelab-training.github.io/scilifelab-training-template/)**,
