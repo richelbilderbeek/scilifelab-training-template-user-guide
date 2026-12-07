@@ -330,13 +330,12 @@ Note
 <p><a href="images/setup-01-usethistemplate.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/setup-01-usethistemplate.png" class="img-fluid" alt="GitHub repository page showing the Use this template button."></a></p></li>
 <li><p>Fill in the form:</p>
 <ul>
-<li>Turn <strong>Include all branches</strong> <strong>on</strong>. This is required: it copies the <strong>gh-pages</strong> branch, which holds your published website.</li>
 <li>Under <strong>Owner</strong>, select the GitHub organisation or account where the repository should live, for example SciLifeLab-Training, NBISweden, or your personal account.</li>
 <li>Under <strong>Repository name</strong>, enter a short name in lowercase, with hyphens instead of spaces, for example <code>introduction-to-r</code>. The name becomes part of your website URL, so choose it carefully.</li>
 <li>Under <strong>Visibility</strong>, choose <strong>Public</strong>, so participants can see the website and materials.</li>
 </ul></li>
 <li><p>Click <strong>Create repository</strong>.</p>
-<p><a href="images/setup-02-createnewrepository.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/setup-02-createnewrepository.png" class="img-fluid" style="width:70.0%" alt="GitHub form for creating a repository from a template, including the owner, repository name, visibility and Include all branches options."></a></p></li>
+<p><a href="images/setup-02-createnewrepository.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/setup-02-createnewrepository.png" class="img-fluid" style="width:70.0%" alt="GitHub form for creating a repository from a template, including the owner, repository name and visibility options."></a></p></li>
 </ol>
 <p>GitHub now opens your new repository. Check the name at the top of the page: it should be the name you just chose, not the template’s name.</p>
 <p><a href="images/setup-03-opennewrepository.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="images/setup-03-opennewrepository.png" class="img-fluid" style="width:70.0%" alt="GitHub page showing a newly created repository based on the template."></a></p>
@@ -380,48 +379,17 @@ Note
 <section id="publish-your-website" class="level2" data-number="2.3">
 <h2 data-number="2.3" data-anchor-id="publish-your-website"><span class="header-section-number">2.3</span> Publish your website</h2>
 <p>Your new repository contains a full copy of the template website. From the files in your repository, GitHub automatically builds your training website, and publishes it at its own web address.</p>
-<p>In this step, you check two settings to make sure your website is online and can be updated, and you add the link to your website to the main page of your repository.</p>
-<section id="check-that-your-website-is-online" class="level3 unnumbered">
-<h3 class="unnumbered" data-anchor-id="check-that-your-website-is-online">Check that your website is online</h3>
-<ol type="1">
-<li><p>In your repository, click <strong>Settings</strong>, then <strong>Pages</strong> in the menu on the left.</p>
-<p><a href="images/setup-04-settings.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="images/setup-04-settings.png" class="img-fluid" alt="The top of a GitHub repository page, with the Settings tab."></a></p></li>
-<li><p>At the top of the page, look for <strong>Your site is live at</strong>, followed by your website address. It looks like <code>https://ORGANISATION.github.io/REPOSITORY-NAME/</code>, with your organisation (or user name) and repository name filled in.</p>
-<p><a href="images/setup-07-websitelive.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/setup-07-websitelive.png" class="img-fluid" alt="The Pages settings of a GitHub repository, with the message Your site is live at, followed by the website address."></a></p></li>
-</ol>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Don’t see “Your site is live at”?
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Sometimes GitHub doesn’t switch on publishing by itself. You can do it yourself:</p>
-<ol type="1">
-<li><p>On the same page, under <strong>Source</strong>, choose <strong>Deploy from a branch</strong>.</p></li>
-<li><p>Under <strong>Branch</strong>, choose <strong>gh-pages</strong> and <strong>/ (root)</strong>, and click <strong>Save</strong>.</p>
-<p><a href="images/setup-08-deploy.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="images/setup-08-deploy.png" class="img-fluid" alt="The Build and deployment settings on the Pages settings of GitHub, with Deploy from a branch as the source, and the branch gh-pages and the folder / (root) selected."></a></p></li>
-<li><p>Wait a minute or two and refresh the page. <strong>Your site is live at</strong> now appears at the top.</p></li>
-</ol>
-</div>
-</div>
-</div>
-</section>
+<p>In this step, you check two settings to make sure your website can be updated and is online, and you add the link to your website to the main page of your repository.</p>
 <section id="check-that-your-website-can-be-updated" class="level3 unnumbered">
 <h3 class="unnumbered" data-anchor-id="check-that-your-website-can-be-updated">Check that your website can be updated</h3>
-<p>Every time you send a change to GitHub, GitHub runs a small automatic process that rebuilds your website. This process needs permission to update the website.</p>
+<p>Every time you send a change to GitHub, GitHub runs a small automatic process that rebuilds your website. This process needs permission to update the website. The first time, it also creates the <strong>gh-pages</strong> branch, where your published website is kept.</p>
 <ol type="1">
 <li><p>Click <strong>Settings</strong>, then <strong>Actions → General</strong> in the menu on the left.</p></li>
 <li><p>Scroll down to <strong>Workflow permissions</strong>, and check that <strong>Read and write permissions</strong> is selected.</p>
-<p><a href="images/setup-09-workflowpermissions.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/setup-09-workflowpermissions.png" class="img-fluid" alt="GitHub settings page showing workflow permission settings"></a></p></li>
+<p><a href="images/setup-09-workflowpermissions.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="images/setup-09-workflowpermissions.png" class="img-fluid" alt="GitHub settings page showing workflow permission settings"></a></p></li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -430,10 +398,42 @@ Note
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Select <strong>Read and write permissions</strong> and click <strong>Save</strong>.</p>
 <p>If you can’t select it because the option is greyed out, your organisation controls this setting. Ask an administrator of the organisation to allow it for your repository.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="check-that-your-website-is-online" class="level3 unnumbered">
+<h3 class="unnumbered" data-anchor-id="check-that-your-website-is-online">Check that your website is online</h3>
+<ol type="1">
+<li><p>In your repository, click <strong>Settings</strong>, then <strong>Pages</strong> in the menu on the left.</p>
+<p><a href="images/setup-04-settings.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="images/setup-04-settings.png" class="img-fluid" alt="The top of a GitHub repository page, with the Settings tab."></a></p></li>
+<li><p>At the top of the page, look for <strong>Your site is live at</strong>, followed by your website address. It looks like <code>https://ORGANISATION.github.io/REPOSITORY-NAME/</code>, with your organisation (or user name) and repository name filled in.</p>
+<p><a href="images/setup-07-websitelive.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="images/setup-07-websitelive.png" class="img-fluid" alt="The Pages settings of a GitHub repository, with the message Your site is live at, followed by the website address."></a></p></li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Don’t see “Your site is live at”?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Sometimes GitHub doesn’t switch on publishing by itself. You can do it yourself:</p>
+<ol type="1">
+<li><p>On the same page, under <strong>Source</strong>, choose <strong>Deploy from a branch</strong>.</p></li>
+<li><p>Under <strong>Branch</strong>, choose <strong>gh-pages</strong> and <strong>/ (root)</strong>, and click <strong>Save</strong>.</p>
+<p><a href="images/setup-08-deploy.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="images/setup-08-deploy.png" class="img-fluid" alt="The Build and deployment settings on the Pages settings of GitHub, with Deploy from a branch as the source, and the branch gh-pages and the folder / (root) selected."></a></p></li>
+<li><p>Wait a minute or two and refresh the page. <strong>Your site is live at</strong> now appears at the top.</p></li>
+</ol>
+<p><strong>No gh-pages in the list?</strong> Then your website hasn’t been built yet, for example because the permissions above weren’t set yet. Click <strong>Actions</strong>, choose <strong>deploy-landing</strong> in the list on the left, click <strong>Run workflow</strong>, and then <strong>Run workflow</strong> again. Do the same for <strong>deploy-instance</strong>. When both have a green check, try again.</p>
 </div>
 </div>
 </div>
