@@ -53,14 +53,19 @@ given? Each one is kept as a **release tag**.
 A **tag** is a name for your repository as it was at one moment, like a
 bookmark. A tag never changes: whatever you change afterwards, the tag
 still points to the files as they were. When you push a release tag to
-GitHub, GitHub publishes the training instance as it is at that tag, on
-its own website.
+GitHub, GitHub publishes the training instance as it is at that tag.
 
+Only **one** training instance is online at a time: the current one.
 So you prepare a training instance in the main folder, and when it is
-ready, you publish it with a release tag. When you then start preparing
-the next training instance, the published one stays online, exactly as
-it was. Participants of earlier trainings can always go back to the
-materials as they were.
+ready, you publish it with a release tag. Its website replaces the
+website of the training instance before it.
+
+Earlier training instances are not online any more, but they aren't
+lost: each one is kept as its release tags on GitHub. Anyone can browse
+the materials of an earlier training exactly as they were, on your
+repository's page on GitHub under **Tags**, or through the link on your
+landing page (see
+[Training instances](training-instances.qmd#prepare-the-next-training-instance)).
 
 ### Tag names {.unnumbered}
 
@@ -71,8 +76,8 @@ each time you publish that training instance. For example:
 | Release tag | What it is |
 |---|---|
 | `v2705.1` | The training instance of May 2027, published for the first time |
-| `v2705.2` | The same training instance, published again after a correction |
-| `v2711.1` | The training instance of November 2027, published for the first time |
+| `v2705.2` | The same training instance, published again after a correction. Its website replaces the one of `v2705.1` |
+| `v2711.1` | The training instance of November 2027, published for the first time. Its website replaces the one of May 2027 |
 
 : {tbl-colwidths="[25,75]"}
 
@@ -100,9 +105,11 @@ Your repository
 │   ├── v2605.1        The training of May 2026.
 │   ├── v2705.1        The training of May 2027, first published.
 │   └── v2705.2        The training of May 2027, with a correction.
-│                      This is the version that is online now.
+│                      This is the version that is online now, until
+│                      November 2027 is published.
 │
-└── gh-pages           The published website. Updated automatically.
+└── gh-pages           The published website: the landing page and the
+                       current training instance. Updated automatically.
 ```
 
 In this repository, you would work on these parts:
@@ -111,7 +118,7 @@ In this repository, you would work on these parts:
 |---|---|
 | Change the landing page | The `landing` folder |
 | Prepare the November 2027 training | The main folder, and publish it with the tag `v2711.1` when it is ready |
-| Fix a typo on the May 2027 website | A copy of `v2705.2`: see [Correct a published training instance](training-instances.qmd#correct) |
+| Look up the materials of May 2026 | The release tag `v2605.1` on GitHub, under **Tags** |
 
 ## Three kinds of files
 
