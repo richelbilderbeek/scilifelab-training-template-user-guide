@@ -689,7 +689,7 @@ Note
 <ul>
 <li><strong>Keep</strong> <code>doi</code>, the DOI of all versions.</li>
 <li><strong>Empty</strong> <code>version_doi</code> and <code>release_date</code>, so they look like this: <code>version_doi: ""</code> and <code>release_date: ""</code>.</li>
-<li><strong>Empty</strong> <code>version</code> too, if you filled it in for the earlier instance. The template then uses <code>instance</code> from <code>data/website.yml</code>, for example <code>2711</code>.</li>
+<li><strong>Empty</strong> <code>version</code> too, if you filled it in for the earlier instance. The template then uses <code>instance</code> from <code>data/website.yml</code>, for example <code>202711</code>.</li>
 </ul>
 <p><a href="images/fair-23-emptydois.png" class="lightbox" data-gallery="quarto-lightbox-gallery-21"><img src="images/fair-23-emptydois.png" class="img-fluid" style="width:90.0%" alt="The reuse part of data/course.yml of a new training instance, with doi filled in, and version_doi and release_date empty."></a></p></li>
 <li><p>Check the rest of the FAIR information for this training instance, as described in <a href="#fairification-your-part">FAIRification: your part</a>. The team often changes between training instances, so check the authors and their ORCIDs in <code>data/team.yml</code> in particular.</p></li>
@@ -716,7 +716,7 @@ Important
 <li><p>Publish the new training instance with its release tag, for example <code>v2027.11.1</code>, as described in <a href="./training-instances.html#publish">Publish a training instance</a>.</p></li>
 <li><p>Create a release on GitHub, as described in step 3 of <a href="#publish-on-zenodo">Publish on Zenodo</a>. Choose the release tag of your new training instance, for example <code>v2027.11.1</code>.</p></li>
 <li><p>Check the release on Zenodo, as described in step 4. Zenodo adds it as a new version of your training, at the top of the list in the <strong>Versions</strong> box.</p>
-<p><a href="images/fair-24-zenodonewinstance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img src="images/fair-24-zenodonewinstance.png" class="img-fluid" alt="The Versions box on the Zenodo record of Introduction to R, with two versions: 2711 at the top, and 2706 below it. Under Cite all versions, the DOI of all versions is the same as before."></a></p></li>
+<p><a href="images/fair-24-zenodonewinstance.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img src="images/fair-24-zenodonewinstance.png" class="img-fluid" alt="The Versions box on the Zenodo record of Introduction to R, with two versions: 202711 at the top, and 202706 below it. Under Cite all versions, the DOI of all versions is the same as before."></a></p></li>
 <li><p>Add the DOI of this version and the release date to <code>data/course.yml</code>, as described in step 5. Keep the DOI of all versions as it is.</p>
 <p><a href="images/fair-25-adddois.png" class="lightbox" data-gallery="quarto-lightbox-gallery-23"><img src="images/fair-25-adddois.png" class="img-fluid" alt="The reuse part of data/course.yml of the November 2027 training instance, with doi unchanged, and version_doi and release_date filled in for the new release."></a></p></li>
 </ol>
